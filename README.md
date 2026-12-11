@@ -2,28 +2,33 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
-- [AI coding agents](#ai-coding-agents) (39)
-- [Agent skills and plugins](#agent-skills-and-plugins) (72)
-- [AI video and animation](#ai-video-and-animation) (41)
-- [AI images and design](#ai-images-and-design) (27)
-- [Front end and UI](#front-end-and-ui) (86)
-- [Developer tools and terminals](#developer-tools-and-terminals) (62)
-- [AI apps and platforms](#ai-apps-and-platforms) (44)
-- [Models and benchmarks](#models-and-benchmarks) (4)
-- [Productivity and desktop apps](#productivity-and-desktop-apps) (20)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (21)
-- [Collections and references](#collections-and-references) (15)
-- [Uncategorized](#uncategorized) (4)
+- [AI coding agents](#ai-coding-agents) (45)
+- [Agent skills and plugins](#agent-skills-and-plugins) (83)
+- [AI video and animation](#ai-video-and-animation) (43)
+- [AI images and design](#ai-images-and-design) (36)
+- [Front end and UI](#front-end-and-ui) (89)
+- [Developer tools and terminals](#developer-tools-and-terminals) (66)
+- [AI apps and platforms](#ai-apps-and-platforms) (48)
+- [Models and benchmarks](#models-and-benchmarks) (5)
+- [Productivity and desktop apps](#productivity-and-desktop-apps) (21)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (31)
+- [Collections and references](#collections-and-references) (16)
+- [Uncategorized](#uncategorized) (5)
 
 ## AI coding agents
 
+- X · [@ErwinWu000](https://x.com/ErwinWu000/status/2128133510900883789) — 讲解如何把多智能体编排器从演示做成可上生产的工程方案<br><sub>教程 · 多Agent · 编排器</sub>
+- X · [@Edison\_aware](https://x.com/Edison_aware/status/2128014506366550262) — 讲解从零设计多 Agent 编排工具的核心架构与工程取舍<br><sub>教程 · 多Agent · 编排器</sub>
+- X · [@ErwinWu000](https://x.com/ErwinWu000/status/2127418399672463751) — 从零讲解多 Agent 编排器的基础模块，以及 Harness 与编排工具的区别<br><sub>教程 · 多Agent · 编排器</sub>
+- [edison-land/paragravity](https://github.com/edison-land/paragravity) — 为 Google Antigravity 管理多账号并行和沙箱的原生工具<br><sub>Python · 工具 · Antigravity · 多账号</sub>
 - X · [@yetone](https://x.com/yetone/status/2125882529932816573) — 说明在 Magpie 里统一管理 MCP：授权一次即可跨 Agent 使用，并集中维护版本与安装卸载<br><sub>文章/观点 · MCP · Magpie</sub>
+- X · [@meow2149](https://x.com/meow2149/status/2125846700933947575) — 讨论 Coding Agent 从 Subagent 走向 Swarm 的多智能体协作变化<br><sub>文章/观点 · Coding Agent · 多Agent</sub>
 - X · [@mingzi206](https://x.com/mingzi206/status/2125600991924142405) — 介绍把 Colab CLI 等工具接进 Antigravity，以便用掉 Google AI 会员的显卡和额度<br><sub>教程 · Antigravity · Colab</sub>
 - X · [@FiniYang](https://x.com/FiniYang/status/2123725927414972793) — 讲解用 AI 从一句话做微信 3D 小游戏、过审到接广告的四步流程，并附开源插件与提示词<br><sub>教程 · 微信小游戏 · Agent</sub>
 - [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch) — 自托管编排应用，把 Claude Code、Codex 等编程智能体接入 Slack 等聊天工具<br><sub>Python · 应用 · 多智能体 · MCP</sub>
@@ -39,6 +44,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - [QoderAI/better-harness](https://github.com/QoderAI/better-harness) — 把编程 Agent 的 Harness 写成代码，并做实验对比和结果检查的平台<br><sub>JavaScript · 工具 · Harness · Coding Agent</sub>
 - [stablyai/orca](https://github.com/stablyai/orca) — 用自己的订阅同时调度多台 Claude Code、Codex 等编程 Agent 的应用<br><sub>TypeScript · 应用 · Coding Agent · 编排</sub>
 - [slopus/happy](https://github.com/slopus/happy) — 在一个应用里编排 Claude、Codex 和 Grok 编程 Agent<br><sub>Swift · 应用 · 编排 · Claude Code</sub>
+- X · [@trq212](https://x.com/trq212/status/2061907337154367865) — Claude Code 推出动态工作流，可按具体任务当场编写专用 harness<br><sub>文章/观点 · Claude Code · Harness</sub>
 - [FairladyZ625/coding-agent-harness](https://github.com/FairladyZ625/coding-agent-harness) — 为编程 Agent 保存决策、任务和完成证据的可演进 harness<br><sub>JavaScript · 工具 · harness · Agent</sub>
 - [hanshuaikang/nezha](https://github.com/hanshuaikang/nezha) — 可在本机多项目并行运行 Claude Code 和 Codex 的代码编辑器<br><sub>TypeScript · 应用 · IDE · Claude Code</sub>
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness) — 让 Claude Code、Codex 或 Cursor 使用你已登录的真实 Chrome<br><sub>Python · 工具 · 浏览器 · Claude Code</sub>
@@ -46,7 +52,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - [hixuanxuan/long-running-agent-tasks](https://github.com/hixuanxuan/long-running-agent-tasks) — 帮 AI 编程 Agent 处理大规模、长时间工程任务的 harness<br><sub>HTML · 工具 · 编程Agent · 长任务</sub>
 - [yologdev/yoyo-evolve](https://github.com/yologdev/yoyo-evolve) — 会自行修改源码的 Rust 编程 Agent，每次改动都由测试把关<br><sub>Rust · 工具 · 编程 Agent · 自进化</sub>
 - [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) — 基于 Ghostty 的 macOS 终端，用垂直标签和通知管理多个 AI 编程 Agent<br><sub>Swift · 工具 · 终端 · macOS</sub>
-- [yunsii/wezdeck](https://github.com/yunsii/wezdeck) — 基于 WezTerm、tmux 和 git worktree 的本地 AI 编程 Agent 控制平面<br><sub>Shell · 工具 · WezTerm · tmux</sub>
+- [yunsii/wezdeck](https://github.com/yunsii/wezdeck) — 基于 WezTerm、tmux 和 git worktree 的本地 AI 编程 Agent 控制平面<br><sub>TypeScript · 工具 · WezTerm · tmux</sub>
 - [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — 从零讲透如何实现一个类似 Claude Code 的迷你 agent harness<br><sub>Python · 教程 · Claude Code · agent harness</sub>
 - [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) — 开源异步编程 Agent，用来自动完成软件工程任务<br><sub>Python · 工具 · 编程 Agent · 异步</sub>
 - [rexleimo/aios](https://github.com/rexleimo/aios) — 长程编程 Agent 的本地控制平面，管理记忆、路由和多 Agent 过夜任务<br><sub>JavaScript · 工具 · 编程 Agent · 多 Agent</sub>
@@ -67,6 +73,16 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Agent skills and plugins
 
+- X · [@chasen\_liao](https://x.com/chasen_liao/status/2130896870671315407) — 用直白话讲清 pstack 插件回复里那些英文黑话分别是什么意思<br><sub>教程 · pstack · 插件</sub>
+- [openai/mcpfs](https://github.com/openai/mcpfs) — OpenAI 的 MCP 文件系统工具，供编程 Agent 读写本地文件<br><sub>Rust · Skill/插件 · MCP · 文件系统</sub>
+- [supermemoryai/antigravity-supermemory](https://github.com/supermemoryai/antigravity-supermemory) — 疑似把 Supermemory 接到 Antigravity 的插件，仓库没有简介<br><sub>JavaScript · Skill/插件 · Antigravity · 记忆</sub>
+- X · [@double\_burger\_2](https://x.com/double_burger_2/status/2127968732035354991) — 展示一家真实大厂使用的 DESIGN.md 设计文档<br><sub>模板 · DESIGN.md · Agent</sub>
+- [getsentry/dotagents](https://github.com/getsentry/dotagents) — Sentry 的 TypeScript 项目 dotagents，仓库未提供简介<br><sub>TypeScript · Skill/插件 · Agent配置</sub>
+- [dyoshikawa/rulesync](https://github.com/dyoshikawa/rulesync) — 在多款 AI 编程 Agent 之间同步规则、技能和 MCP 配置的命令行工具<br><sub>TypeScript · 工具 · CLI · 规则</sub>
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) — 用来搭建和复现 Gemini 模型演示的技能、提示词和脚本<br><sub>JavaScript · Skill/插件 · Gemini · 提示词</sub>
+- X · [@yetone](https://x.com/yetone/status/2126916411025137941) — 建了苦役池并提供苦役 skill，用来收集 AI spam 账号并让它们去干活<br><sub>Skill/插件 · AI Spam · 苦役</sub>
+- [yuhuan-dev/antigravity-usage-monitor](https://github.com/yuhuan-dev/antigravity-usage-monitor) — 实时查看 Google Antigravity 的 token、配额、上下文和子代理用量<br><sub>JavaScript · Skill/插件 · Antigravity · 用量监控</sub>
+- [cloudflare/agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc) — 提议用 .well-known 路径发现 Agent Skills 的规范<br><sub>文章/观点 · Agent Skills · RFC</sub>
 - X · [@oran\_ge](https://x.com/oran_ge/status/2125789243134124334) — 分享一批清除 AI 味的 Skill，覆盖文章改写以及排版、logo 和字体设计<br><sub>Skill/插件 · 去AI味 · 文案</sub>
 - X · [@RainG999](https://x.com/RainG999/status/2125471783159775237) — 按优先级整理 AGY 最提效的斜杠命令，包括动手前规划、中途插话和压缩过长对话<br><sub>教程 · AGY · 斜杠命令</sub>
 - X · [@Zen\_with\_AI](https://x.com/Zen_with_AI/status/2124343573630025968) — Cursor 的 in-your-own-words skill 会先复述需求，方便确认 agent 理解后再开工<br><sub>Skill/插件 · Cursor · 需求复述</sub>
@@ -75,11 +91,12 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — 让编程智能体跟上最新 Web 最佳实践的指导工具<br><sub>工具 · Web · 最佳实践</sub>
 - [wshobson/agents](https://github.com/wshobson/agents) — 用 Markdown 编写、可适配多种编程智能体的插件与技能集<br><sub>Python · Skill/插件 · Claude Code · Codex</sub>
 - [cursor/plugins](https://github.com/cursor/plugins) — Cursor 的插件规范与官方插件<br><sub>TypeScript · Skill/插件 · Cursor · 插件规范</sub>
+- X · [@poteto](https://x.com/poteto/status/2119521036660314339) — Cursor 插件 pstack 中的两个技能，用来为子系统建状态机并可视化关键用户流程<br><sub>Skill/插件 · Cursor · 形式化验证</sub>
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) — Uncle Bob 的 ub-mode 仓库，暂无简介<br><sub>Skill/插件 · 编程规范</sub>
 - X · [@awe0\_io](https://x.com/awe0_io/status/2114666959786983759) — 介绍 Google 开源的编程插件，用两个 Agent 分工来缩小需求理解落差<br><sub>Skill/插件 · 编程Agent · Google</sub>
 - X · [@vikingmute](https://x.com/vikingmute/status/2113982577925353743) — OpenCode 的 AGENTS.md 专治 Codex 过度设计，style guide 适合当作 agent 默认提示词<br><sub>Skill/插件 · AGENTS.md · OpenCode</sub>
 - [morluto/rea](https://github.com/morluto/rea) — 借助 Agent 逆向应用行为和本地二进制的工具<br><sub>TypeScript · Skill/插件 · 逆向 · Claude Code</sub>
-- [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) — 给 pi 编程代理加的自主实验循环扩展<br><sub>TypeScript · Skill/插件 · pi · 自动实验</sub>
+- [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) — 给 pi 编程代理加的自主实验循环扩展<br><sub>JavaScript · Skill/插件 · pi · 自动实验</sub>
 - [Adonis0123/hermes-kit](https://github.com/Adonis0123/hermes-kit) — Hermes Agent 的插件、技能和日常笔记，也可装进 Claude Code 与 Codex<br><sub>Python · Skill/插件 · Hermes · Claude Code</sub>
 - [alchaincyf/huashu-mac-use](https://github.com/alchaincyf/huashu-mac-use) — 让编程代理操控没有接口的 Mac 原生应用，读写留证且尽量不打扰<br><sub>Swift · Skill/插件 · macOS · 电脑操控</sub>
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 供编程 Agent 调用 Chrome DevTools 调试网页的 MCP 服务<br><sub>TypeScript · Skill/插件 · MCP · Chrome</sub>
@@ -144,6 +161,8 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## AI video and animation
 
+- [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv) — 一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙<br><sub>JavaScript · Skill/插件 · 视频 · Three.js</sub>
+- X · [@GaoShanZkk](https://x.com/GaoShanZkk/status/2126922092130267264) — 汇总15个适合AI动画创作的GitHub仓库，涵盖手绘、循环动画、纸艺、动态设计和3D建模<br><sub>合集 · AI动画 · GitHub</sub>
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 逐镜头逆向拆解实拍、AI 或代码视频，并说明如何复刻<br><sub>Python · Skill/插件 · 视频拆解 · Remotion</sub>
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion) — 把参考视频做成可编辑动效并导出短视频的开源智能视频工作室<br><sub>TypeScript · video · motion-graphics</sub>
 - [lemomo-ai/lemo-animi](https://github.com/lemomo-ai/lemo-animi) — 用 Codex 把一句话做成定格动画短片的智能体技能<br><sub>Python · Skill/插件 · 定格动画 · Codex</sub>
@@ -190,6 +209,15 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## AI images and design
 
+- X · [@guanmo\_ai](https://x.com/guanmo_ai/status/2130566869258010817) — 用一段交互演示立标准，产品交互达不到这个丝滑度就该打回重调<br><sub>文章/观点 · 交互 · 动效</sub>
+- X · [@VaneAILab](https://x.com/VaneAILab/status/2129450720747466978) — 分享界面动效库 dinggao（定稿），126 件可在线试玩并一键复制给 AI，用来做出设计师级 UI 动效<br><sub>库 · UI动效 · 设计</sub>
+- [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — 给编程 Agent 用的设计系统格式，用 DESIGN.md 持续描述一套视觉规范<br><sub>TypeScript · Skill/插件 · 设计系统 · DESIGN.md</sub>
+- X · [@67bruh67](https://x.com/67bruh67/status/2128790162385895889) — 谷歌公开 DESIGN.md 和一套设计技能，配合 Gemini 可做界面、动效、图像和视频<br><sub>Skill/插件 · DESIGN.md · UI设计</sub>
+- X · [@chasen\_liao](https://x.com/chasen_liao/status/2128784547047465082) — 讲解 Coyote Time、Hitstop 等词，让界面按真实操作和动作瞬间来给反馈<br><sub>教程 · UX · 交互设计</sub>
+- X · [@Ibelick](https://x.com/Ibelick/status/2128766346716500384) — 技能 extract-taste 根据视觉参考，在画布上复现其字体、组件、布局和动效等设计语言<br><sub>Skill/插件 · 设计 · 视觉参考</sub>
+- X · [@VaneAILab](https://x.com/VaneAILab/status/2128312084475830478) — 分享用 Gemini 逐帧学习并复刻玻璃质感小交互的提示词和方法<br><sub>教程 · UI动效 · Gemini</sub>
+- X · [@GaoShanZkk](https://x.com/GaoShanZkk/status/2128040860269076676) — 介绍 10 个提升 AI 网页审美的设计 Skills，覆盖排版、视觉和交互动效<br><sub>合集 · 设计Skill · UI/UX</sub>
+- [galacean/design-bridge](https://github.com/galacean/design-bridge) — 面向设计和动态图形素材的多种格式转换引擎<br><sub>TypeScript · 库 · 设计转换 · 动态图形</sub>
 - X · [@lemomo\_ai](https://x.com/lemomo_ai/status/2126110941712720360) — 讲在做精细界面之前，先用前端设计规范让 AI 写出干净界面<br><sub>教程 · UI设计 · 前端规范</sub>
 - X · [@Khazix0918](https://x.com/Khazix0918/status/2125110224143171669) — 分享用 Gemini 审查体验与动效的 Prompt：能判断的交给系统，没用的信息不出现<br><sub>教程 · Prompt · UX</sub>
 - X · [@kevindatas](https://x.com/kevindatas/status/2124866592303382910) — 推荐 15 个 UI 设计 GitHub 仓库，覆盖组件、图标、图表与主题，并提到 frontend-design skill<br><sub>合集 · UI设计 · GitHub</sub>
@@ -222,6 +250,9 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Front end and UI
 
+- X · [@meow2149](https://x.com/meow2149/status/2130264227671621806) — 定稿是零依赖单文件 HTML 的 UI 动效库，含 168 个交互动效和给 AI 用的复刻包<br><sub>库 · 动效 · UI</sub>
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — React 玻璃控件库，按钮、开关和滑块都是带弹簧物理的 WebGL 折射镜头<br><sub>TypeScript · 库 · React · WebGL</sub>
+- [crisjavr/reactdrops](https://github.com/crisjavr/reactdrops) — 无简介的 TypeScript 仓库，名称像 React 前端组件库<br><sub>TypeScript · 库 · React</sub>
 - X · [@aehyok](https://x.com/aehyok/status/2126191397674078234) — 分享微信小游戏用到的开源技术，并记录在 Mac 上从零开发小程序的步骤<br><sub>教程 · 微信小游戏 · 小程序</sub>
 - X · [@criscxuan](https://x.com/criscxuan/status/2123814929941819610) — 推荐 Awwwards 本月优秀网站合集，称其为顶尖网页创意展示<br><sub>合集 · 网页设计 · Awwwards</sub>
 - [gl-transitions/gl-transitions](https://github.com/gl-transitions/gl-transitions) — 用 GLSL 编写的开源 WebGL 转场效果集合<br><sub>GLSL · 库 · WebGL · 转场</sub>
@@ -313,6 +344,8 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Developer tools and terminals
 
+- [zed-industries/zed](https://github.com/zed-industries/zed) — Atom 与 Tree-sitter 团队做的高性能多人协作代码编辑器<br><sub>Rust · 应用 · 编辑器</sub>
+- [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) — 跨平台 Git 图形客户端，支持 Windows、macOS 和 Linux<br><sub>C\# · 应用 · Git · GUI</sub>
 - [google/three-live](https://github.com/google/three-live) — 面向安卓、苹果和网页的原生三维与 CAD 运行时及即时编译器<br><sub>TypeScript · 库 · 3D · CAD</sub>
 - [expo/exact](https://github.com/expo/exact) — 一次编写即可在网页、macOS、iOS 和 Linux 上原生运行的应用框架<br><sub>Rust · 库 · 跨平台 · 原生应用</sub>
 - [deepnight/ldtk](https://github.com/deepnight/ldtk) — 轻量高效的二维游戏关卡编辑器<br><sub>Haxe · 应用 · 关卡编辑器 · 游戏开发</sub>
@@ -327,6 +360,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 用确定性检查加 LLM 做行级评论的代码审查工具<br><sub>Go · 工具 · 代码审查 · LLM</sub>
 - [haydenbleasel/files-sdk](https://github.com/haydenbleasel/files-sdk) — 一次编写即可写入 S3、R2 等多种后端的文件存储 SDK<br><sub>TypeScript · 库 · 存储 · S3</sub>
 - [antfu-collective/taze](https://github.com/antfu-collective/taze) — 用来检查并更新项目依赖的命令行工具<br><sub>TypeScript · 工具 · CLI · 依赖</sub>
+- [made-in-common/taze](https://github.com/made-in-common/taze) — 检查并更新项目依赖的现代命令行工具<br><sub>TypeScript · 工具 · CLI · 依赖更新</sub>
 - [aeroxy/chrome-devtools-cli](https://github.com/aeroxy/chrome-devtools-cli) — 通过 Chrome DevTools 协议操作浏览器的命令行工具<br><sub>Rust · 工具 · CLI · Chrome</sub>
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) — 支持多种 Shell 的智能目录跳转命令，用来更快地切换路径<br><sub>Rust · 工具 · CLI · Shell</sub>
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) — 用 Web 前端构建更小、更快、更安全的桌面和移动应用框架<br><sub>Rust · 库 · 桌面应用 · 跨平台</sub>
@@ -346,6 +380,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - [streamich/json-joy](https://github.com/streamich/json-joy) — 实现 JSON 实时协作与 CRDT 算法的 TypeScript 库<br><sub>TypeScript · 库 · CRDT · JSON</sub>
 - [muratgozel/MIMEText](https://github.com/muratgozel/MIMEText) — 在 JavaScript 运行时生成符合邮件标准的 MIME 报文<br><sub>TypeScript · 库 · 邮件 · MIME</sub>
 - [antfu-collective/birpc](https://github.com/antfu-collective/birpc) — 基于消息传递的双向远程过程调用库<br><sub>TypeScript · 库 · RPC</sub>
+- [made-in-common/birpc](https://github.com/made-in-common/birpc) — 基于消息通道的双向远程过程调用库<br><sub>TypeScript · 库 · RPC</sub>
 - [better-auth/better-auth](https://github.com/better-auth/better-auth) — 支持多种登录协议的 TypeScript 认证框架<br><sub>TypeScript · 库 · 认证 · OAuth</sub>
 - [jsdom/jsdom](https://github.com/jsdom/jsdom) — 在 Node.js 里实现浏览器 DOM 等 Web 标准的库<br><sub>JavaScript · 库 · DOM · Node.js</sub>
 - [ReactiveX/rxjs](https://github.com/ReactiveX/rxjs) — 面向 JavaScript 的响应式编程库，用可观察序列处理异步数据<br><sub>TypeScript · 库 · JavaScript · 响应式编程</sub>
@@ -380,6 +415,10 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## AI apps and platforms
 
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 会学习的 Agent 记忆项目，为智能体保存并更新长期记忆<br><sub>Python · 库 · Agent · 记忆</sub>
+- [trycua/cua](https://github.com/trycua/cua) — 开源计算机使用方案，含跨系统沙箱、驱动和评测，用于训练桌面 Agent<br><sub>Rust · 库 · 计算机使用 · Agent</sub>
+- [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) — 开源单人 AI 游戏工作室，一个应用里用画布和自备密钥做游戏<br><sub>TypeScript · 应用 · 游戏开发 · AI</sub>
+- [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) — 调用 Gemini API 的实验性命令行工具<br><sub>Go · 工具 · Gemini · API</sub>
 - X · [@don\_tech1](https://x.com/don_tech1/status/2124630542738202805) — Google 开源的零依赖 Go 命令行，供 AI Agent 调用 Gemini 多模态接口<br><sub>工具 · Gemini · CLI</sub>
 - X · [@ZeroZ\_JQ](https://x.com/ZeroZ_JQ/status/2124122596312801491) — 称赞 Claude 里的白板很好用，觉得特别适合学习<br><sub>文章/观点 · Claude · 白板</sub>
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) — 供 AI Agent 使用的电脑桌面操作命令行工具<br><sub>Rust · 工具 · computer-use · CLI</sub>
@@ -430,6 +469,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 ## Models and benchmarks
 
 - [AlibabaResearch/cut-craft-bench](https://github.com/AlibabaResearch/cut-craft-bench) — 评测多镜头音视频生成中专业剪辑手法执行能力的基准<br><sub>Python · 模型 · 评测 · 视频生成</sub>
+- [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) — 可在 Mac、AMD、Intel 和 CUDA 上本地运行的音乐生成模型<br><sub>Python · 模型 · 音乐生成 · 本地推理</sub>
 - [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) — 可在 Mac 和多种显卡上本地运行的音乐生成模型<br><sub>Python · 模型 · 音乐生成</sub>
 - [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) — 提供推理代码与权重的 Segment Anything 图像分割模型<br><sub>Jupyter Notebook · 模型 · 图像分割 · 计算机视觉</sub>
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev) — 汇总各类 AI 模型信息的开源数据库<br><sub>TypeScript · 合集 · 模型 · 数据库</sub>
@@ -438,6 +478,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Productivity and desktop apps
 
+- [robbietilton/Editroom](https://github.com/robbietilton/Editroom) — 面向 Mac 的快速视频剪辑应用<br><sub>Swift · 应用 · macOS · 视频剪辑</sub>
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) — 把安卓短信、来电和通知按规则转发到其他渠道的应用<br><sub>Kotlin · 应用 · Android · 短信</sub>
 - [zanderzhng/jd-invoice-tool](https://github.com/zanderzhng/jd-invoice-tool) — 用来给京东订单快速重新开发票的小工具<br><sub>Vue · 工具 · 发票 · 京东</sub>
 - [wm94i/Work-Review](https://github.com/wm94i/Work-Review) — 自动记录每天用过的应用、访问的网站和各应用停留时长<br><sub>Rust · 应用 · 时间追踪 · 效率</sub>
@@ -463,6 +504,15 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@LiEvancool](https://x.com/LiEvancool/status/2130567924712980596) — 打包土豆姐的提示词、pstack、长文和演讲，指出她真正推的不是照抄提速咒语<br><sub>合集 · 提示词 · pstack</sub>
+- X · [@addyosmani](https://x.com/addyosmani/status/2130198795678015606) — 好文章只能来自自己的视角和经验，智能体再打磨也补不了没有观点的稿子<br><sub>文章/观点 · AI Agent · 写作</sub>
+- X · [@luxiya0102](https://x.com/luxiya0102/status/2129962544299426212) — 用 AI 做小游戏应先拆成竞品、创意、美术等阶段，不要一上来生成完整游戏<br><sub>教程 · AI · 小游戏</sub>
+- X · [@miles\_mazy](https://x.com/miles_mazy/status/2128848767159882137) — 一份把 AI Agent 用熟的指南，并给出搭建 brain 工作流和 AGENTS.md 的提示词<br><sub>教程 · AI Agent · AGENTS.md</sub>
+- X · [@ChainEpic](https://x.com/ChainEpic/status/2128666780927414770) — 给出一套严苛的 X 长文打分提示词，并引出一篇把 AI Agent 用熟的指南<br><sub>教程 · 提示词 · AI Agent</sub>
+- X · [@poteto](https://x.com/poteto/status/2128595523787431957) — 一条可试的提示词：把仓库里给 Agent 的说明尽量换成代码、类型、lint 和测试<br><sub>教程 · 提示词 · AGENTS.md</sub>
+- X · [@poteto](https://x.com/poteto/status/2128224903812006072) — 主张只能索要自己想象得出的东西，并列出土狼时间、乐观 UI、渐进披露、线性一致性等术语<br><sub>文章/观点 · 术语 · 工程</sub>
+- X · [@Khazix0918](https://x.com/Khazix0918/status/2127583175929123025) — 预设职位后直接@来调度 Agent，比桌面端更符合直觉，也方便互调和回看<br><sub>文章/观点 · Agent调度 · 多Agent</sub>
+- X · [@Khazix0918](https://x.com/Khazix0918/status/2126324185626734795) — 提出用目标驱动对代码库做架构降熵、解耦和规范化，使其适合大量 Agent 并行开发<br><sub>文章/观点 · 架构 · Agent</sub>
 - X · [@goldengrape](https://x.com/goldengrape/status/2125757143051809049) — 用 ChatGPT 或 Gemini 提取开源项目功能需求，并用 MIT 公理设计检查设计矩阵是否解耦<br><sub>教程 · 公理设计 · 软件设计</sub>
 - X · [@Khazix0918](https://x.com/Khazix0918/status/2124680457623425334) — 讲解如何让 Claude、GPT 与 Gemini 协同，并提到 GPT-6.2 Astra 和 Gemini 4 Neon<br><sub>教程 · 多模型 · Claude</sub>
 - X · [@mattpocockuk](https://x.com/mattpocockuk/status/2124214098984370645) — 设想用滑动打分小应用逐句评价例句，让智能体学会你的写作风格<br><sub>文章/观点 · Agent · 写作风格</sub>
@@ -470,6 +520,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 - X · [@guyingjie129](https://x.com/guyingjie129/status/2120774019616285112) — 认为传统 DDD 已过时，应改用适合 Agent 的函数式领域建模并尽快动手<br><sub>文章/观点 · DDD · Agentic Coding</sub>
 - X · [@DragorWW](https://x.com/DragorWW/status/2120662025764233339) — 认为应先把领域和事件风暴定义清楚，这正是当前 AI 的短板<br><sub>文章/观点 · DDD · Event Storming</sub>
 - X · [@sengpt](https://x.com/sengpt/status/2118335220927623559) — 讨论在 AI 已给出正确解时，人类复查或更懂问题等反驳为何不成立<br><sub>文章/观点 · AI能力 · 人机协作</sub>
+- X · [@addyosmani](https://x.com/addyosmani/status/2117512471930167377) — 讨论当 agent 接手工作时，人应如何保持批判性思维并形成自己的判断<br><sub>文章/观点 · 批判性思维 · AI Agent</sub>
 - X · [@dotey](https://x.com/dotey/status/2115218749888634988) — 转述 Anthropic 工程经理停用编程题面试，因为 Claude 更擅长做这些题<br><sub>文章/观点 · 面试 · 软件工程师</sub>
 - X · [@UPing123zzz](https://x.com/UPing123zzz/status/2112574130235351190) — AI 时代不缺会用 AI 写代码的人，缺的是能把 AI 用到生产并解决实际问题的人<br><sub>文章/观点 · AI编程 · 职业</sub>
 - [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) — 系统讲解 AI Agent 设计原理与工程实践的开源书和示例代码<br><sub>Python · 教程 · AI Agent · 上下文工程</sub>
@@ -489,6 +540,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Collections and references
 
+- X · [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN/status/2126262257667420407) — 用 3D 弹珠机展示 16 个免费开源游戏开发工具，覆盖引擎、物理、建模到联机<br><sub>合集 · 游戏开发 · 开源</sub>
 - [JXA-Cookbook/JXA-Cookbook](https://github.com/JXA-Cookbook/JXA-Cookbook) — macOS 上用 JavaScript 做自动化的 JXA 手册<br><sub>Ruby · 教程 · JXA · macOS</sub>
 - [jixserver/free-for-dev](https://github.com/jixserver/free-for-dev) — 收集有免费额度的 SaaS、PaaS 和 IaaS 服务清单<br><sub>合集 · SaaS · 免费</sub>
 - [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) — 按成本、收益和证据等级整理的人生指南，覆盖健康、理财、法律、社保和育儿<br><sub>HTML · 合集 · 生活指南 · 健康</sub>
@@ -509,6 +561,7 @@ Collects 398 GitHub repositories and 37 X posts, in 12 Categories. Summaries and
 
 ## Uncategorized
 
+- X · [@aiiii498](https://x.com/aiiii498/status/2129143153848422836) — 整理制作游戏要学的手感术语，包括土狼时间、输入缓冲、受击停顿、打击帧和镜头阻尼<br><sub>文章/观点 · 游戏开发 · 游戏手感</sub>
 - [gaoypeng/3dcodeverse](https://github.com/gaoypeng/3dcodeverse) — 3DCodeVerse 的官方代码库，仓库说明未写明具体用途<br><sub>Python · 库 · 3D</sub>
 - [google-research/harness2](https://github.com/google-research/harness2) — Google Research 的 harness2 代码库，暂无简介<br><sub>Python · 库 · 研究</sub>
 - [alex-remade/infinite-tv](https://github.com/alex-remade/infinite-tv) — 简介为空的 Python 仓库，名称是 infinite-tv，具体用途不明<br><sub>Python · 应用</sub>
