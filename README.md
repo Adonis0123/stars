@@ -2,27 +2,29 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
-- [AI coding agents](#ai-coding-agents) (45)
-- [Agent skills and plugins](#agent-skills-and-plugins) (83)
-- [AI video and animation](#ai-video-and-animation) (43)
-- [AI images and design](#ai-images-and-design) (36)
-- [Front end and UI](#front-end-and-ui) (89)
-- [Developer tools and terminals](#developer-tools-and-terminals) (66)
+- [AI coding agents](#ai-coding-agents) (47)
+- [Agent skills and plugins](#agent-skills-and-plugins) (85)
+- [AI video and animation](#ai-video-and-animation) (44)
+- [AI images and design](#ai-images-and-design) (37)
+- [Front end and UI](#front-end-and-ui) (90)
+- [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (48)
 - [Models and benchmarks](#models-and-benchmarks) (5)
-- [Productivity and desktop apps](#productivity-and-desktop-apps) (21)
+- [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
 - [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (31)
 - [Collections and references](#collections-and-references) (16)
 - [Uncategorized](#uncategorized) (5)
 
 ## AI coding agents
 
+- [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — 从任意电脑或手机控制 Claude Code、Codex 等编程 Agent<br><sub>TypeScript · 应用 · Claude Code · Codex</sub>
 - X · [@ErwinWu000](https://x.com/ErwinWu000/status/2128133510900883789) — 讲解如何把多智能体编排器从演示做成可上生产的工程方案<br><sub>教程 · 多Agent · 编排器</sub>
 - X · [@Edison\_aware](https://x.com/Edison_aware/status/2128014506366550262) — 讲解从零设计多 Agent 编排工具的核心架构与工程取舍<br><sub>教程 · 多Agent · 编排器</sub>
 - X · [@ErwinWu000](https://x.com/ErwinWu000/status/2127418399672463751) — 从零讲解多 Agent 编排器的基础模块，以及 Harness 与编排工具的区别<br><sub>教程 · 多Agent · 编排器</sub>
@@ -73,7 +75,9 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 
 ## Agent skills and plugins
 
+- [software-mansion/argent](https://github.com/software-mansion/argent) — 给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析<br><sub>TypeScript · Skill/插件 · MCP · 移动端测试</sub>
 - X · [@chasen\_liao](https://x.com/chasen_liao/status/2130896870671315407) — 用直白话讲清 pstack 插件回复里那些英文黑话分别是什么意思<br><sub>教程 · pstack · 插件</sub>
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) — 给 Claude Code、Codex 等用的技能与原则，讲如何做严谨的 AI 辅助工程<br><sub>TypeScript · Skill/插件 · Claude Code · Codex</sub>
 - [openai/mcpfs](https://github.com/openai/mcpfs) — OpenAI 的 MCP 文件系统工具，供编程 Agent 读写本地文件<br><sub>Rust · Skill/插件 · MCP · 文件系统</sub>
 - [supermemoryai/antigravity-supermemory](https://github.com/supermemoryai/antigravity-supermemory) — 疑似把 Supermemory 接到 Antigravity 的插件，仓库没有简介<br><sub>JavaScript · Skill/插件 · Antigravity · 记忆</sub>
 - X · [@double\_burger\_2](https://x.com/double_burger_2/status/2127968732035354991) — 展示一家真实大厂使用的 DESIGN.md 设计文档<br><sub>模板 · DESIGN.md · Agent</sub>
@@ -111,7 +115,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 供知识工作者在 Claude Cowork 里使用的开源插件<br><sub>Python · Skill/插件 · Claude · 知识工作</sub>
 - [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) — 涵盖网页设计、知识检索和图像生成的 Agent 技能合集<br><sub>JavaScript · Skill/插件 · 网页设计 · 图像生成</sub>
 - [smallnest/goal-workflow](https://github.com/smallnest/goal-workflow) — 用 /prd、/goal 等技能串起从需求到发布的 AI 开发工作流<br><sub>HTML · Skill/插件 · 工作流 · Claude Code</sub>
-- [study8677/Readme.skill](https://github.com/study8677/Readme.skill) — 把本地编程 Agent 历史做成可分享的匿名开发者简介和海报<br><sub>Skill/插件 · Claude Code · Codex</sub>
+- [study8677/Readme.skill](https://github.com/study8677/Readme.skill) — 把本地编程 Agent 历史做成可分享的匿名开发者简介和海报<br><sub>Python · Skill/插件 · Claude Code · Codex</sub>
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 记录编程 Agent 的会话，并在之后回注相关上下文<br><sub>TypeScript · Skill/插件 · Claude Code · 记忆</sub>
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — 给 AI 编程 Agent 用的一套生产级工程技能<br><sub>JavaScript · Skill/插件 · Claude Code · 工程实践</sub>
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — 一份依据 Karpathy 对大模型编程问题的观察写成的 CLAUDE.md<br><sub>Skill/插件 · Claude Code · CLAUDE.md</sub>
@@ -171,7 +175,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) — 用代码做插画、循环动效、发布片和配乐影片的创意编程技能<br><sub>TypeScript · Skill/插件 · 动画 · 动效</sub>
 - [threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) — 把主题或文章做成手绘讲解视频的制作工具<br><sub>Python · 工具 · 手绘视频 · 讲解</sub>
 - [lemomo-ai/lemo-wake](https://github.com/lemomo-ai/lemo-wake) — 把一张静图做成约五秒无缝循环动图的 Claude Code 插件<br><sub>Python · Skill/插件 · 循环动画 · Claude Code</sub>
-- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — 用 React 和 TypeScript 在本地 GPU 上渲染视频、动效、三维和游戏的引擎<br><sub>TypeScript · 工具 · 视频渲染 · 动效</sub>
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — 用 React 和 TypeScript 在本地 GPU 上渲染视频、动效、三维和游戏的引擎<br><sub>Rust · 工具 · 视频渲染 · 动效</sub>
 - X · [@chetaslua](https://x.com/chetaslua/status/2117169796290916732) — 展示 Fable 5.5 用纯代码一次生成的视频，并称其胜过视频和图像模型<br><sub>文章/观点 · Fable · 代码视频</sub>
 - [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) — Higgsfield 的 skills 仓库，暂无简介<br><sub>Python · Skill/插件 · 视频</sub>
 - X · [@Pluvio9yte](https://x.com/Pluvio9yte/status/2114717699549126739) — 从二十多款用代码做视频的 Skill 中选出三款，可做宣传片或起号<br><sub>合集 · 视频生成 · Skill</sub>
@@ -190,6 +194,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [JimLiu/baocut](https://github.com/JimLiu/baocut) — 带可编辑时间线的 AI 视频代理，能转写、字幕、翻译、配音和剪辑<br><sub>TypeScript · 应用 · 视频剪辑 · 字幕</sub>
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — 用 AI 代理整条复刻爆款视频，可换脸、换词、换素材并批量出片<br><sub>TypeScript · 工具 · AI视频 · 视频克隆</sub>
 - [huangbai-AI/RPG-game-cinematic](https://github.com/huangbai-AI/RPG-game-cinematic) — 主机游戏剧情运镜技能，覆盖跟随镜头、复杂 HUD、QTE 和可替换提示词<br><sub>Skill/插件 · 游戏运镜 · 提示词</sub>
+- [blixvip/MotionClone](https://github.com/blixvip/MotionClone) — 把参考视频还原成可编辑的 HyperFrames 项目，对照原片并导出 MP4<br><sub>Python · 工具 · HyperFrames · 视频</sub>
 - [vnve/vnve](https://github.com/vnve/vnve) — 在浏览器中用 AI 制作视觉小说视频的在线编辑器<br><sub>TypeScript · 应用 · 视频编辑 · 视觉小说</sub>
 - [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) — 把中文故事或图片做成手绘日记漫画动画的 Agent 技能<br><sub>HTML · Skill/插件 · 手绘动画 · 视频</sub>
 - [MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) — 创作者与 AI Agent 共用真实时间线的本地视频编辑器<br><sub>JavaScript · 应用 · 视频编辑 · 时间线</sub>
@@ -209,6 +214,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 
 ## AI images and design
 
+- [xikhar/papercraft](https://github.com/xikhar/papercraft) — 编程 Agent 技能，用手工立体纸艺风格做游戏、互动场景、网页和动画<br><sub>JavaScript · Skill/插件 · papercraft · 动画</sub>
 - X · [@guanmo\_ai](https://x.com/guanmo_ai/status/2130566869258010817) — 用一段交互演示立标准，产品交互达不到这个丝滑度就该打回重调<br><sub>文章/观点 · 交互 · 动效</sub>
 - X · [@VaneAILab](https://x.com/VaneAILab/status/2129450720747466978) — 分享界面动效库 dinggao（定稿），126 件可在线试玩并一键复制给 AI，用来做出设计师级 UI 动效<br><sub>库 · UI动效 · 设计</sub>
 - [google-labs-code/design.md](https://github.com/google-labs-code/design.md) — 给编程 Agent 用的设计系统格式，用 DESIGN.md 持续描述一套视觉规范<br><sub>TypeScript · Skill/插件 · 设计系统 · DESIGN.md</sub>
@@ -250,6 +256,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 
 ## Front end and UI
 
+- [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - X · [@meow2149](https://x.com/meow2149/status/2130264227671621806) — 定稿是零依赖单文件 HTML 的 UI 动效库，含 168 个交互动效和给 AI 用的复刻包<br><sub>库 · 动效 · UI</sub>
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — React 玻璃控件库，按钮、开关和滑块都是带弹簧物理的 WebGL 折射镜头<br><sub>TypeScript · 库 · React · WebGL</sub>
 - [crisjavr/reactdrops](https://github.com/crisjavr/reactdrops) — 无简介的 TypeScript 仓库，名称像 React 前端组件库<br><sub>TypeScript · 库 · React</sub>
@@ -344,6 +351,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 
 ## Developer tools and terminals
 
+- [gitkb/meta](https://github.com/gitkb/meta) — 多仓库管理工具，让多仓库架构用起来像 monorepo，又避开单体仓库的缺点<br><sub>Rust · 工具 · Git · monorepo</sub>
 - [zed-industries/zed](https://github.com/zed-industries/zed) — Atom 与 Tree-sitter 团队做的高性能多人协作代码编辑器<br><sub>Rust · 应用 · 编辑器</sub>
 - [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) — 跨平台 Git 图形客户端，支持 Windows、macOS 和 Linux<br><sub>C\# · 应用 · Git · GUI</sub>
 - [google/three-live](https://github.com/google/three-live) — 面向安卓、苹果和网页的原生三维与 CAD 运行时及即时编译器<br><sub>TypeScript · 库 · 3D · CAD</sub>
@@ -496,6 +504,7 @@ Collects 421 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — 界面美观的自托管服务可用性监控应用<br><sub>JavaScript · 应用 · 监控 · 自托管</sub>
 - [imbushuo/mac-precision-touchpad](https://github.com/imbushuo/mac-precision-touchpad) — 在 Windows 上为 MacBook 和妙控板提供 Precision Touchpad 触控板驱动<br><sub>C · 工具 · Windows · 触控板</sub>
 - [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理桌面应用<br><sub>Rust · 应用 · 剪贴板 · Tauri</sub>
+- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理应用，支持 macOS、Windows 和 Linux<br><sub>Rust · 应用 · 剪贴板 · Tauri</sub>
 - [RylanBot/melody-workshop](https://github.com/RylanBot/melody-workshop) — 基于 Web Audio API 的音频处理与混音工具<br><sub>TypeScript · 应用 · 音频 · Web Audio</sub>
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于 Tauri 的跨平台 Clash 代理图形客户端<br><sub>TypeScript · 应用 · 代理 · Tauri</sub>
 - [gkd-kit/gkd](https://github.com/gkd-kit/gkd) — 基于无障碍和订阅规则的安卓自动点击应用<br><sub>Kotlin · 应用 · Android · 无障碍</sub>
