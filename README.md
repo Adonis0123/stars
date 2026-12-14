@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -12,12 +12,12 @@ Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
 - [AI video and animation](#ai-video-and-animation) (44)
 - [AI images and design](#ai-images-and-design) (37)
-- [Front end and UI](#front-end-and-ui) (90)
+- [Front end and UI](#front-end-and-ui) (91)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (48)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (31)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (32)
 - [Collections and references](#collections-and-references) (16)
 - [Uncategorized](#uncategorized) (5)
 
@@ -62,7 +62,7 @@ Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [AsyncFuncAI/AsyncReview](https://github.com/AsyncFuncAI/AsyncReview) — 用递归语言模型做代码审查的开源 Agent 工具<br><sub>Python · 工具 · 代码审查 · Agent</sub>
 - [openai/symphony](https://github.com/openai/symphony) — 把项目工作变成隔离的自主编码任务，让团队管理编程 Agent 的执行<br><sub>Elixir · 工具 · 编程Agent · 任务编排</sub>
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — 在工作中编排和治理多个编程 Agent 的开源应用<br><sub>TypeScript · 应用 · 多Agent · 编排</sub>
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源的终端编程 Agent，用来在本地驱动模型写代码<br><sub>TypeScript · 工具 · 编程 Agent · CLI</sub>
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 开源的终端编程 Agent，用来在本地驱动模型写代码<br><sub>Rust · 工具 · 编程 Agent · TypeScript</sub>
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) — 驻留在终端里的智能编程代理，能理解代码库并协助完成开发任务<br><sub>TypeScript · 工具 · Claude Code · CLI</sub>
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — 为 Claude Code、Codex 等编程代理管理供应商与技能的桌面应用<br><sub>Rust · 应用 · Claude Code · Codex</sub>
 - [Wei-Shaw/claude-relay-service](https://github.com/Wei-Shaw/claude-relay-service) — 把 Claude、OpenAI、Gemini 等订阅统一接入的编程代理中转服务<br><sub>JavaScript · 工具 · Claude Code · 中转</sub>
@@ -175,7 +175,7 @@ Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 - [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) — 用代码做插画、循环动效、发布片和配乐影片的创意编程技能<br><sub>TypeScript · Skill/插件 · 动画 · 动效</sub>
 - [threerocks/sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) — 把主题或文章做成手绘讲解视频的制作工具<br><sub>Python · 工具 · 手绘视频 · 讲解</sub>
 - [lemomo-ai/lemo-wake](https://github.com/lemomo-ai/lemo-wake) — 把一张静图做成约五秒无缝循环动图的 Claude Code 插件<br><sub>Python · Skill/插件 · 循环动画 · Claude Code</sub>
-- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — 用 React 和 TypeScript 在本地 GPU 上渲染视频、动效、三维和游戏的引擎<br><sub>Rust · 工具 · 视频渲染 · 动效</sub>
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — 用 React 和 TypeScript 在本地 GPU 上渲染视频、动效、三维和游戏的引擎<br><sub>TypeScript · 工具 · 视频渲染 · 动效</sub>
 - X · [@chetaslua](https://x.com/chetaslua/status/2117169796290916732) — 展示 Fable 5.5 用纯代码一次生成的视频，并称其胜过视频和图像模型<br><sub>文章/观点 · Fable · 代码视频</sub>
 - [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) — Higgsfield 的 skills 仓库，暂无简介<br><sub>Python · Skill/插件 · 视频</sub>
 - X · [@Pluvio9yte](https://x.com/Pluvio9yte/status/2114717699549126739) — 从二十多款用代码做视频的 Skill 中选出三款，可做宣传片或起号<br><sub>合集 · 视频生成 · Skill</sub>
@@ -257,6 +257,7 @@ Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 ## Front end and UI
 
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
+- X · [@dotey](https://x.com/dotey/status/2131158240939422088) — TypeScript 库：用手绘或丢进图标，从上万个 SVG 里找出最相似的，全程不用 AI<br><sub>库 · TypeScript · SVG</sub>
 - X · [@meow2149](https://x.com/meow2149/status/2130264227671621806) — 定稿是零依赖单文件 HTML 的 UI 动效库，含 168 个交互动效和给 AI 用的复刻包<br><sub>库 · 动效 · UI</sub>
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — React 玻璃控件库，按钮、开关和滑块都是带弹簧物理的 WebGL 折射镜头<br><sub>TypeScript · 库 · React · WebGL</sub>
 - [crisjavr/reactdrops](https://github.com/crisjavr/reactdrops) — 无简介的 TypeScript 仓库，名称像 React 前端组件库<br><sub>TypeScript · 库 · React</sub>
@@ -513,6 +514,7 @@ Collects 430 GitHub repositories and 67 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@awefar\_ai](https://x.com/awefar_ai/status/2131257983556637037) — 在 Mac 上多开 Claude Code 等 Agent 时关闭代码目录的 Spotlight 索引，以免风扇狂转、机身发烫<br><sub>教程 · Mac · Spotlight</sub>
 - X · [@LiEvancool](https://x.com/LiEvancool/status/2130567924712980596) — 打包土豆姐的提示词、pstack、长文和演讲，指出她真正推的不是照抄提速咒语<br><sub>合集 · 提示词 · pstack</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2130198795678015606) — 好文章只能来自自己的视角和经验，智能体再打磨也补不了没有观点的稿子<br><sub>文章/观点 · AI Agent · 写作</sub>
 - X · [@luxiya0102](https://x.com/luxiya0102/status/2129962544299426212) — 用 AI 做小游戏应先拆成竞品、创意、美术等阶段，不要一上来生成完整游戏<br><sub>教程 · AI · 小游戏</sub>
