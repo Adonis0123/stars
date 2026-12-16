@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -10,14 +10,14 @@ Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and
 
 - [AI coding agents](#ai-coding-agents) (47)
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
-- [AI video and animation](#ai-video-and-animation) (44)
+- [AI video and animation](#ai-video-and-animation) (45)
 - [AI images and design](#ai-images-and-design) (37)
 - [Front end and UI](#front-end-and-ui) (91)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (48)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (32)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (33)
 - [Collections and references](#collections-and-references) (16)
 - [Uncategorized](#uncategorized) (5)
 
@@ -165,6 +165,7 @@ Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and
 
 ## AI video and animation
 
+- X · [@nana\_ai\_diary](https://x.com/nana_ai_diary/status/2131940146027303335) — 用 GPT 配合 Blender Cycles 和 AgX 提示词，做出电影级画面而不是卡通片<br><sub>教程 · 视频生成 · Blender</sub>
 - [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv) — 一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙<br><sub>JavaScript · Skill/插件 · 视频 · Three.js</sub>
 - X · [@GaoShanZkk](https://x.com/GaoShanZkk/status/2126922092130267264) — 汇总15个适合AI动画创作的GitHub仓库，涵盖手绘、循环动画、纸艺、动态设计和3D建模<br><sub>合集 · AI动画 · GitHub</sub>
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 逐镜头逆向拆解实拍、AI 或代码视频，并说明如何复刻<br><sub>Python · Skill/插件 · 视频拆解 · Remotion</sub>
@@ -505,7 +506,7 @@ Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — 界面美观的自托管服务可用性监控应用<br><sub>JavaScript · 应用 · 监控 · 自托管</sub>
 - [imbushuo/mac-precision-touchpad](https://github.com/imbushuo/mac-precision-touchpad) — 在 Windows 上为 MacBook 和妙控板提供 Precision Touchpad 触控板驱动<br><sub>C · 工具 · Windows · 触控板</sub>
 - [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理桌面应用<br><sub>Rust · 应用 · 剪贴板 · Tauri</sub>
-- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理应用，支持 macOS、Windows 和 Linux<br><sub>Rust · 应用 · 剪贴板 · Tauri</sub>
+- [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理应用，支持 macOS、Windows 和 Linux<br><sub>Go · 应用 · 剪贴板 · Tauri</sub>
 - [RylanBot/melody-workshop](https://github.com/RylanBot/melody-workshop) — 基于 Web Audio API 的音频处理与混音工具<br><sub>TypeScript · 应用 · 音频 · Web Audio</sub>
 - [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于 Tauri 的跨平台 Clash 代理图形客户端<br><sub>TypeScript · 应用 · 代理 · Tauri</sub>
 - [gkd-kit/gkd](https://github.com/gkd-kit/gkd) — 基于无障碍和订阅规则的安卓自动点击应用<br><sub>Kotlin · 应用 · Android · 无障碍</sub>
@@ -514,6 +515,7 @@ Collects 430 GitHub repositories and 69 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@addyosmani](https://x.com/addyosmani/status/2132737146096353512) — 讲怎么用 Claude Code 做应用：把太大的任务整段交给它，并让它自己跑起来验证<br><sub>教程 · Claude Code · 工作流</sub>
 - X · [@awefar\_ai](https://x.com/awefar_ai/status/2131257983556637037) — 在 Mac 上多开 Claude Code 等 Agent 时关闭代码目录的 Spotlight 索引，以免风扇狂转、机身发烫<br><sub>教程 · Mac · Spotlight</sub>
 - X · [@LiEvancool](https://x.com/LiEvancool/status/2130567924712980596) — 打包土豆姐的提示词、pstack、长文和演讲，指出她真正推的不是照抄提速咒语<br><sub>合集 · 提示词 · pstack</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2130198795678015606) — 好文章只能来自自己的视角和经验，智能体再打磨也补不了没有观点的稿子<br><sub>文章/观点 · AI Agent · 写作</sub>
