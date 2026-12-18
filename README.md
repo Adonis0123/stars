@@ -2,19 +2,19 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 71 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
-- [AI coding agents](#ai-coding-agents) (47)
+- [AI coding agents](#ai-coding-agents) (48)
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
-- [AI video and animation](#ai-video-and-animation) (45)
-- [AI images and design](#ai-images-and-design) (37)
-- [Front end and UI](#front-end-and-ui) (91)
+- [AI video and animation](#ai-video-and-animation) (46)
+- [AI images and design](#ai-images-and-design) (39)
+- [Front end and UI](#front-end-and-ui) (92)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
-- [AI apps and platforms](#ai-apps-and-platforms) (48)
+- [AI apps and platforms](#ai-apps-and-platforms) (49)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
 - [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (33)
@@ -23,6 +23,7 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 
 ## AI coding agents
 
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — 极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管<br><sub>Python · 工具 · Agent · CLI</sub>
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — 从任意电脑或手机控制 Claude Code、Codex 等编程 Agent<br><sub>TypeScript · 应用 · Claude Code · Codex</sub>
 - X · [@ErwinWu000](https://x.com/ErwinWu000/status/2128133510900883789) — 讲解如何把多智能体编排器从演示做成可上生产的工程方案<br><sub>教程 · 多Agent · 编排器</sub>
@@ -114,7 +115,7 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) — GSAP 官方技能，教编程 Agent 正确使用这个动画库<br><sub>Skill/插件 · GSAP · 动画</sub>
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — 供知识工作者在 Claude Cowork 里使用的开源插件<br><sub>Python · Skill/插件 · Claude · 知识工作</sub>
 - [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) — 涵盖网页设计、知识检索和图像生成的 Agent 技能合集<br><sub>JavaScript · Skill/插件 · 网页设计 · 图像生成</sub>
-- [smallnest/goal-workflow](https://github.com/smallnest/goal-workflow) — 用 /prd、/goal 等技能串起从需求到发布的 AI 开发工作流<br><sub>HTML · Skill/插件 · 工作流 · Claude Code</sub>
+- [smallnest/goal-workflow](https://github.com/smallnest/goal-workflow) — 用 /prd、/goal 等技能串起从需求到发布的 AI 开发工作流<br><sub>Python · Skill/插件 · 工作流 · Claude Code</sub>
 - [study8677/Readme.skill](https://github.com/study8677/Readme.skill) — 把本地编程 Agent 历史做成可分享的匿名开发者简介和海报<br><sub>Python · Skill/插件 · Claude Code · Codex</sub>
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 记录编程 Agent 的会话，并在之后回注相关上下文<br><sub>TypeScript · Skill/插件 · Claude Code · 记忆</sub>
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — 给 AI 编程 Agent 用的一套生产级工程技能<br><sub>JavaScript · Skill/插件 · Claude Code · 工程实践</sub>
@@ -165,6 +166,7 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 
 ## AI video and animation
 
+- [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — C++ 动画风格库，收录约 630 种风格和 15 部短片，可挑镜头并改代码做新场景<br><sub>C++ · 库 · 动画 · 3D</sub>
 - X · [@nana\_ai\_diary](https://x.com/nana_ai_diary/status/2131940146027303335) — 用 GPT 配合 Blender Cycles 和 AgX 提示词，做出电影级画面而不是卡通片<br><sub>教程 · 视频生成 · Blender</sub>
 - [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv) — 一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙<br><sub>JavaScript · Skill/插件 · 视频 · Three.js</sub>
 - X · [@GaoShanZkk](https://x.com/GaoShanZkk/status/2126922092130267264) — 汇总15个适合AI动画创作的GitHub仓库，涵盖手绘、循环动画、纸艺、动态设计和3D建模<br><sub>合集 · AI动画 · GitHub</sub>
@@ -215,6 +217,8 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 
 ## AI images and design
 
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
+- [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) — 两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图<br><sub>HTML · Skill/插件 · 配图 · draw.io</sub>
 - [xikhar/papercraft](https://github.com/xikhar/papercraft) — 编程 Agent 技能，用手工立体纸艺风格做游戏、互动场景、网页和动画<br><sub>JavaScript · Skill/插件 · papercraft · 动画</sub>
 - X · [@guanmo\_ai](https://x.com/guanmo_ai/status/2130566869258010817) — 用一段交互演示立标准，产品交互达不到这个丝滑度就该打回重调<br><sub>文章/观点 · 交互 · 动效</sub>
 - X · [@VaneAILab](https://x.com/VaneAILab/status/2129450720747466978) — 分享界面动效库 dinggao（定稿），126 件可在线试玩并一键复制给 AI，用来做出设计师级 UI 动效<br><sub>库 · UI动效 · 设计</sub>
@@ -258,6 +262,7 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 ## Front end and UI
 
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
+- [made-in-common/icones](https://github.com/made-in-common/icones) — 基于 Iconify 的图标浏览器，用 Vue 3 做即时搜索，方便查找大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - X · [@dotey](https://x.com/dotey/status/2131158240939422088) — TypeScript 库：用手绘或丢进图标，从上万个 SVG 里找出最相似的，全程不用 AI<br><sub>库 · TypeScript · SVG</sub>
 - X · [@meow2149](https://x.com/meow2149/status/2130264227671621806) — 定稿是零依赖单文件 HTML 的 UI 动效库，含 168 个交互动效和给 AI 用的复刻包<br><sub>库 · 动效 · UI</sub>
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — React 玻璃控件库，按钮、开关和滑块都是带弹簧物理的 WebGL 折射镜头<br><sub>TypeScript · 库 · React · WebGL</sub>
@@ -425,6 +430,7 @@ Collects 430 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 
 ## AI apps and platforms
 
+- [openai/plugins](https://github.com/openai/plugins) — OpenAI 的插件示例仓库，用来给 ChatGPT 一类对话助手接入第三方能力<br><sub>JavaScript · 合集 · ChatGPT · 插件</sub>
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 会学习的 Agent 记忆项目，为智能体保存并更新长期记忆<br><sub>Python · 库 · Agent · 记忆</sub>
 - [trycua/cua](https://github.com/trycua/cua) — 开源计算机使用方案，含跨系统沙箱、驱动和评测，用于训练桌面 Agent<br><sub>Rust · 库 · 计算机使用 · Agent</sub>
 - [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) — 开源单人 AI 游戏工作室，一个应用里用画布和自备密钥做游戏<br><sub>TypeScript · 应用 · 游戏开发 · AI</sub>
