@@ -514,7 +514,7 @@ Collects 436 GitHub repositories and 71 X posts, in 12 Categories. Summaries and
 - [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理桌面应用<br><sub>Rust · 应用 · 剪贴板 · Tauri</sub>
 - [ayangweb/EcoPaste](https://github.com/ayangweb/EcoPaste) — 基于 Tauri 的跨平台剪贴板管理应用，支持 macOS、Windows 和 Linux<br><sub>Go · 应用 · 剪贴板 · Tauri</sub>
 - [RylanBot/melody-workshop](https://github.com/RylanBot/melody-workshop) — 基于 Web Audio API 的音频处理与混音工具<br><sub>TypeScript · 应用 · 音频 · Web Audio</sub>
-- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于 Tauri 的跨平台 Clash 代理图形客户端<br><sub>TypeScript · 应用 · 代理 · Tauri</sub>
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — 基于 Tauri 的跨平台 Clash 代理图形客户端<br><sub>Rust · 应用 · 代理 · Tauri</sub>
 - [gkd-kit/gkd](https://github.com/gkd-kit/gkd) — 基于无障碍和订阅规则的安卓自动点击应用<br><sub>Kotlin · 应用 · Android · 无障碍</sub>
 
 [↑ Back to contents](#contents)
