@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 71 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 75 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
@@ -11,13 +11,13 @@
 - [AI 编程 Agent](#ai-编程-agent)（48）
 - [Agent 技能与插件](#agent-技能与插件)（85）
 - [AI 视频与动画](#ai-视频与动画)（46）
-- [AI 图像与设计](#ai-图像与设计)（39）
-- [前端与 UI](#前端与-ui)（92）
+- [AI 图像与设计](#ai-图像与设计)（40）
+- [前端与 UI](#前端与-ui)（93）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（49）
 - [模型与评测](#模型与评测)（5）
 - [效率与桌面应用](#效率与桌面应用)（22）
-- [AI 工程方法与观点](#ai-工程方法与观点)（33）
+- [AI 工程方法与观点](#ai-工程方法与观点)（35）
 - [资料合集](#资料合集)（16）
 - [未分类](#未分类)（5）
 
@@ -217,6 +217,7 @@
 
 ## AI 图像与设计
 
+- X · [@Ethanm876](https://x.com/Ethanm876/status/2134006663183212972) — 列出 2027 年值得收藏的设计资源站点，包括图标库和 UI 技能站<br><sub>合集 · 设计 · UI</sub>
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
 - [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) — 两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图<br><sub>HTML · Skill/插件 · 配图 · draw.io</sub>
 - [xikhar/papercraft](https://github.com/xikhar/papercraft) — 编程 Agent 技能，用手工立体纸艺风格做游戏、互动场景、网页和动画<br><sub>JavaScript · Skill/插件 · papercraft · 动画</sub>
@@ -261,6 +262,7 @@
 
 ## 前端与 UI
 
+- X · [@eliakuratli](https://x.com/eliakuratli/status/2134216687637737939) — 展示一套观感干净的工具栏界面，并给出 uiarc.dev<br><sub>库 · 前端 · UI</sub>
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - [made-in-common/icones](https://github.com/made-in-common/icones) — 基于 Iconify 的图标浏览器，用 Vue 3 做即时搜索，方便查找大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - X · [@dotey](https://x.com/dotey/status/2131158240939422088) — TypeScript 库：用手绘或丢进图标，从上万个 SVG 里找出最相似的，全程不用 AI<br><sub>库 · TypeScript · SVG</sub>
@@ -521,6 +523,8 @@
 
 ## AI 工程方法与观点
 
+- X · [@xiangxiang103](https://x.com/xiangxiang103/status/2133949826035544375) — 转述 Elad Gil 的 AI 加速长文，称未来两年 AI 会把人分成两个平行时空<br><sub>文章/观点 · AI · 行业</sub>
+- X · [@eladgil](https://x.com/eladgil/status/2133665154470683001) — 分享对 AI 持续加速的随想，并讨论 2027 年可能出现的十倍加速<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2132737146096353512) — 讲怎么用 Claude Code 做应用：把太大的任务整段交给它，并让它自己跑起来验证<br><sub>教程 · Claude Code · 工作流</sub>
 - X · [@awefar\_ai](https://x.com/awefar_ai/status/2131257983556637037) — 在 Mac 上多开 Claude Code 等 Agent 时关闭代码目录的 Spotlight 索引，以免风扇狂转、机身发烫<br><sub>教程 · Mac · Spotlight</sub>
 - X · [@LiEvancool](https://x.com/LiEvancool/status/2130567924712980596) — 打包土豆姐的提示词、pstack、长文和演讲，指出她真正推的不是照抄提速咒语<br><sub>合集 · 提示词 · pstack</sub>
