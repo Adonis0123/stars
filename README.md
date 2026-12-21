@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 75 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 76 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -10,7 +10,7 @@ Collects 436 GitHub repositories and 75 X posts, in 12 Categories. Summaries and
 
 - [AI coding agents](#ai-coding-agents) (48)
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
-- [AI video and animation](#ai-video-and-animation) (46)
+- [AI video and animation](#ai-video-and-animation) (47)
 - [AI images and design](#ai-images-and-design) (40)
 - [Front end and UI](#front-end-and-ui) (93)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
@@ -166,6 +166,7 @@ Collects 436 GitHub repositories and 75 X posts, in 12 Categories. Summaries and
 
 ## AI video and animation
 
+- X · [@simonxxoo](https://x.com/simonxxoo/status/2134247581077426198) — 分享用3D高斯泼溅把3D场景重绘成点云，并在切换时把部分粒子拉成颜料笔触，让过渡更丝滑<br><sub>文章/观点 · 3D · 高斯泼溅</sub>
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — C++ 动画风格库，收录约 630 种风格和 15 部短片，可挑镜头并改代码做新场景<br><sub>C++ · 库 · 动画 · 3D</sub>
 - X · [@nana\_ai\_diary](https://x.com/nana_ai_diary/status/2131940146027303335) — 用 GPT 配合 Blender Cycles 和 AgX 提示词，做出电影级画面而不是卡通片<br><sub>教程 · 视频生成 · Blender</sub>
 - [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv) — 一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙<br><sub>JavaScript · Skill/插件 · 视频 · Three.js</sub>
@@ -252,7 +253,7 @@ Collects 436 GitHub repositories and 75 X posts, in 12 Categories. Summaries and
 - [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) — 给 Claude Code 的设计顾问技能，覆盖去 AI 味界面和真实站点设计系统<br><sub>JavaScript · Skill/插件 · Claude Code · UI设计</sub>
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — 汇总知名品牌 DESIGN.md，让编程 Agent 按同一设计系统生成界面<br><sub>合集 · 设计系统 · DESIGN.md</sub>
 - [Nutlope/logocreator](https://github.com/Nutlope/logocreator) — 用 Flux 模型免费生成 Logo 的开源应用<br><sub>TypeScript · 应用 · Logo · Flux</sub>
-- [xianyu110/awesome-nanobananapro-prompts](https://github.com/xianyu110/awesome-nanobananapro-prompts) — Nano Banana Pro 图像提示词合集，收录九百多个案例和效果图<br><sub>HTML · 合集 · 提示词 · 图像生成</sub>
+- [xianyu110/awesome-nanobananapro-prompts](https://github.com/xianyu110/awesome-nanobananapro-prompts) — Nano Banana Pro 图像提示词合集，收录九百多个案例和效果图<br><sub>Python · 合集 · 提示词 · 图像生成</sub>
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — 给编程 Agent 的设计词汇技能，用来打磨界面并发现 AI 味<br><sub>Rust · Skill/插件 · 设计 · 界面</sub>
 - [yojahny55/duncan-ui-ux-demos](https://github.com/yojahny55/duncan-ui-ux-demos) — 基于 UI UX Pro Max 技能制作的一组界面体验演示页<br><sub>JavaScript · 合集 · UI/UX · 演示</sub>
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 为多平台界面提供专业 UI/UX 设计判断的 AI 技能<br><sub>Python · Skill/插件 · UI/UX · 设计</sub>
