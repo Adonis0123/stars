@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 76 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 77 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -12,7 +12,7 @@ Collects 436 GitHub repositories and 76 X posts, in 12 Categories. Summaries and
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
 - [AI video and animation](#ai-video-and-animation) (47)
 - [AI images and design](#ai-images-and-design) (40)
-- [Front end and UI](#front-end-and-ui) (93)
+- [Front end and UI](#front-end-and-ui) (94)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (49)
 - [Models and benchmarks](#models-and-benchmarks) (5)
@@ -263,6 +263,7 @@ Collects 436 GitHub repositories and 76 X posts, in 12 Categories. Summaries and
 
 ## Front end and UI
 
+- X · [@jackluos3lpo](https://x.com/jackluos3lpo/status/2134911869416808690) — 整理了 6 个前端 UI 开源库，涵盖水波纹、液态金属、流光边框、粒子加载、3D 卡片和果冻动画等效果<br><sub>合集 · 前端 · UI</sub>
 - X · [@eliakuratli](https://x.com/eliakuratli/status/2134216687637737939) — 展示一套观感干净的工具栏界面，并给出 uiarc.dev<br><sub>库 · 前端 · UI</sub>
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - [made-in-common/icones](https://github.com/made-in-common/icones) — 基于 Iconify 的图标浏览器，用 Vue 3 做即时搜索，方便查找大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>

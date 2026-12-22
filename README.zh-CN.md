@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 76 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 77 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
@@ -12,7 +12,7 @@
 - [Agent 技能与插件](#agent-技能与插件)（85）
 - [AI 视频与动画](#ai-视频与动画)（47）
 - [AI 图像与设计](#ai-图像与设计)（40）
-- [前端与 UI](#前端与-ui)（93）
+- [前端与 UI](#前端与-ui)（94）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（49）
 - [模型与评测](#模型与评测)（5）
@@ -263,6 +263,7 @@
 
 ## 前端与 UI
 
+- X · [@jackluos3lpo](https://x.com/jackluos3lpo/status/2134911869416808690) — 整理了 6 个前端 UI 开源库，涵盖水波纹、液态金属、流光边框、粒子加载、3D 卡片和果冻动画等效果<br><sub>合集 · 前端 · UI</sub>
 - X · [@eliakuratli](https://x.com/eliakuratli/status/2134216687637737939) — 展示一套观感干净的工具栏界面，并给出 uiarc.dev<br><sub>库 · 前端 · UI</sub>
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
 - [made-in-common/icones](https://github.com/made-in-common/icones) — 基于 Iconify 的图标浏览器，用 Vue 3 做即时搜索，方便查找大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
