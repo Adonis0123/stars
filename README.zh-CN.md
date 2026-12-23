@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 77 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 79 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
@@ -11,13 +11,13 @@
 - [AI 编程 Agent](#ai-编程-agent)（48）
 - [Agent 技能与插件](#agent-技能与插件)（85）
 - [AI 视频与动画](#ai-视频与动画)（47）
-- [AI 图像与设计](#ai-图像与设计)（40）
+- [AI 图像与设计](#ai-图像与设计)（41）
 - [前端与 UI](#前端与-ui)（94）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（49）
 - [模型与评测](#模型与评测)（5）
 - [效率与桌面应用](#效率与桌面应用)（22）
-- [AI 工程方法与观点](#ai-工程方法与观点)（35）
+- [AI 工程方法与观点](#ai-工程方法与观点)（36）
 - [资料合集](#资料合集)（16）
 - [未分类](#未分类)（5）
 
@@ -218,6 +218,7 @@
 
 ## AI 图像与设计
 
+- X · [@realchendahuang](https://x.com/realchendahuang/status/2134677260791935092) — 分享 Tone UI 的十一条产品设计原则，包括奥卡姆剃刀和关注点分离<br><sub>教程 · UI/UX · 设计原则</sub>
 - X · [@Ethanm876](https://x.com/Ethanm876/status/2134006663183212972) — 列出 2027 年值得收藏的设计资源站点，包括图标库和 UI 技能站<br><sub>合集 · 设计 · UI</sub>
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
 - [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) — 两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图<br><sub>HTML · Skill/插件 · 配图 · draw.io</sub>
@@ -525,6 +526,7 @@
 
 ## AI 工程方法与观点
 
+- X · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2135116570699657491) — 介绍把完整问题和自检方式交给 Opus 5.6 以承接更大任务的指南，并对比 5.5 与 5.6<br><sub>教程 · Claude · Opus</sub>
 - X · [@xiangxiang103](https://x.com/xiangxiang103/status/2133949826035544375) — 转述 Elad Gil 的 AI 加速长文，称未来两年 AI 会把人分成两个平行时空<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@eladgil](https://x.com/eladgil/status/2133665154470683001) — 分享对 AI 持续加速的随想，并讨论 2027 年可能出现的十倍加速<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2132737146096353512) — 讲怎么用 Claude Code 做应用：把太大的任务整段交给它，并让它自己跑起来验证<br><sub>教程 · Claude Code · 工作流</sub>

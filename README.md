@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 77 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 79 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -11,13 +11,13 @@ Collects 436 GitHub repositories and 77 X posts, in 12 Categories. Summaries and
 - [AI coding agents](#ai-coding-agents) (48)
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
 - [AI video and animation](#ai-video-and-animation) (47)
-- [AI images and design](#ai-images-and-design) (40)
+- [AI images and design](#ai-images-and-design) (41)
 - [Front end and UI](#front-end-and-ui) (94)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (49)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (35)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (36)
 - [Collections and references](#collections-and-references) (16)
 - [Uncategorized](#uncategorized) (5)
 
@@ -218,6 +218,7 @@ Collects 436 GitHub repositories and 77 X posts, in 12 Categories. Summaries and
 
 ## AI images and design
 
+- X · [@realchendahuang](https://x.com/realchendahuang/status/2134677260791935092) — 分享 Tone UI 的十一条产品设计原则，包括奥卡姆剃刀和关注点分离<br><sub>教程 · UI/UX · 设计原则</sub>
 - X · [@Ethanm876](https://x.com/Ethanm876/status/2134006663183212972) — 列出 2027 年值得收藏的设计资源站点，包括图标库和 UI 技能站<br><sub>合集 · 设计 · UI</sub>
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
 - [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) — 两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图<br><sub>HTML · Skill/插件 · 配图 · draw.io</sub>
@@ -525,6 +526,7 @@ Collects 436 GitHub repositories and 77 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2135116570699657491) — 介绍把完整问题和自检方式交给 Opus 5.6 以承接更大任务的指南，并对比 5.5 与 5.6<br><sub>教程 · Claude · Opus</sub>
 - X · [@xiangxiang103](https://x.com/xiangxiang103/status/2133949826035544375) — 转述 Elad Gil 的 AI 加速长文，称未来两年 AI 会把人分成两个平行时空<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@eladgil](https://x.com/eladgil/status/2133665154470683001) — 分享对 AI 持续加速的随想，并讨论 2027 年可能出现的十倍加速<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2132737146096353512) — 讲怎么用 Claude Code 做应用：把太大的任务整段交给它，并让它自己跑起来验证<br><sub>教程 · Claude Code · 工作流</sub>
