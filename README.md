@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 79 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 82 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
@@ -10,11 +10,11 @@ Collects 436 GitHub repositories and 79 X posts, in 12 Categories. Summaries and
 
 - [AI coding agents](#ai-coding-agents) (48)
 - [Agent skills and plugins](#agent-skills-and-plugins) (85)
-- [AI video and animation](#ai-video-and-animation) (47)
+- [AI video and animation](#ai-video-and-animation) (49)
 - [AI images and design](#ai-images-and-design) (41)
 - [Front end and UI](#front-end-and-ui) (94)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
-- [AI apps and platforms](#ai-apps-and-platforms) (49)
+- [AI apps and platforms](#ai-apps-and-platforms) (50)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
 - [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (36)
@@ -166,9 +166,11 @@ Collects 436 GitHub repositories and 79 X posts, in 12 Categories. Summaries and
 
 ## AI video and animation
 
+- X · [@VaneAILab](https://x.com/VaneAILab/status/2135884228453957890) — 介绍用手机拍摄动作驱动文字动画，减少手动调节节奏<br><sub>文章/观点 · 文字动画 · 动效</sub>
 - X · [@simonxxoo](https://x.com/simonxxoo/status/2134247581077426198) — 分享用3D高斯泼溅把3D场景重绘成点云，并在切换时把部分粒子拉成颜料笔触，让过渡更丝滑<br><sub>文章/观点 · 3D · 高斯泼溅</sub>
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — C++ 动画风格库，收录约 630 种风格和 15 部短片，可挑镜头并改代码做新场景<br><sub>C++ · 库 · 动画 · 3D</sub>
 - X · [@nana\_ai\_diary](https://x.com/nana_ai_diary/status/2131940146027303335) — 用 GPT 配合 Blender Cycles 和 AgX 提示词，做出电影级画面而不是卡通片<br><sub>教程 · 视频生成 · Blender</sub>
+- X · [@VaneAILab](https://x.com/VaneAILab/status/2130228591401251178) — 分享用 Gemini 4 Neon 制作苹果风格 UI 动效视频的做法<br><sub>教程 · Gemini · UI动效</sub>
 - [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv) — 一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙<br><sub>JavaScript · Skill/插件 · 视频 · Three.js</sub>
 - X · [@GaoShanZkk](https://x.com/GaoShanZkk/status/2126922092130267264) — 汇总15个适合AI动画创作的GitHub仓库，涵盖手绘、循环动画、纸艺、动态设计和3D建模<br><sub>合集 · AI动画 · GitHub</sub>
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — 逐镜头逆向拆解实拍、AI 或代码视频，并说明如何复刻<br><sub>Python · Skill/插件 · 视频拆解 · Remotion</sub>
@@ -435,6 +437,7 @@ Collects 436 GitHub repositories and 79 X posts, in 12 Categories. Summaries and
 
 ## AI apps and platforms
 
+- X · [@dogxii](https://x.com/dogxii/status/2135398896662925338) — 列出多家正在竞争的 AI 游戏创作与分发平台<br><sub>合集 · AI游戏 · 平台</sub>
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI 的插件示例仓库，用来给 ChatGPT 一类对话助手接入第三方能力<br><sub>JavaScript · 合集 · ChatGPT · 插件</sub>
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 会学习的 Agent 记忆项目，为智能体保存并更新长期记忆<br><sub>Python · 库 · Agent · 记忆</sub>
 - [trycua/cua](https://github.com/trycua/cua) — 开源计算机使用方案，含跨系统沙箱、驱动和评测，用于训练桌面 Agent<br><sub>Rust · 库 · 计算机使用 · Agent</sub>
