@@ -2,27 +2,28 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 82 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 94 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
 ## 目录
 
-- [AI 编程 Agent](#ai-编程-agent)（48）
-- [Agent 技能与插件](#agent-技能与插件)（85）
-- [AI 视频与动画](#ai-视频与动画)（49）
-- [AI 图像与设计](#ai-图像与设计)（41）
-- [前端与 UI](#前端与-ui)（94）
+- [AI 编程 Agent](#ai-编程-agent)（49）
+- [Agent 技能与插件](#agent-技能与插件)（86）
+- [AI 视频与动画](#ai-视频与动画)（50）
+- [AI 图像与设计](#ai-图像与设计)（44）
+- [前端与 UI](#前端与-ui)（96）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（50）
 - [模型与评测](#模型与评测)（5）
 - [效率与桌面应用](#效率与桌面应用)（22）
-- [AI 工程方法与观点](#ai-工程方法与观点)（36）
-- [资料合集](#资料合集)（16）
+- [AI 工程方法与观点](#ai-工程方法与观点)（38）
+- [资料合集](#资料合集)（18）
 - [未分类](#未分类)（5）
 
 ## AI 编程 Agent
 
+- X · [@vikingmute](https://x.com/vikingmute/status/2135730448018055315) — 推荐 Grok Build 技术博客《Bringing order to agents》，介绍用 Agent 大规模合并 PR 的实践<br><sub>文章/观点 · Grok Build · Agent</sub>
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — 极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管<br><sub>Python · 工具 · Agent · CLI</sub>
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — 从任意电脑或手机控制 Claude Code、Codex 等编程 Agent<br><sub>TypeScript · 应用 · Claude Code · Codex</sub>
@@ -76,6 +77,7 @@
 
 ## Agent 技能与插件
 
+- X · [@guochen622](https://x.com/guochen622/status/2136046223929053293) — 分享让 GPT 对项目做极限性能重构的提示词，目标是降内存、缩短加载并提速<br><sub>教程 · Prompt · 重构</sub>
 - [software-mansion/argent](https://github.com/software-mansion/argent) — 给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析<br><sub>TypeScript · Skill/插件 · MCP · 移动端测试</sub>
 - X · [@chasen\_liao](https://x.com/chasen_liao/status/2130896870671315407) — 用直白话讲清 pstack 插件回复里那些英文黑话分别是什么意思<br><sub>教程 · pstack · 插件</sub>
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) — 给 Claude Code、Codex 等用的技能与原则，讲如何做严谨的 AI 辅助工程<br><sub>TypeScript · Skill/插件 · Claude Code · Codex</sub>
@@ -167,6 +169,7 @@
 ## AI 视频与动画
 
 - X · [@VaneAILab](https://x.com/VaneAILab/status/2135884228453957890) — 介绍用手机拍摄动作驱动文字动画，减少手动调节节奏<br><sub>文章/观点 · 文字动画 · 动效</sub>
+- X · [@alexalbert\_\_](https://x.com/alexalbert__/status/2135109365401309225) — 分享一段加进 Opus 提示词的质量要求，用于一次生成更高质量的 3D 游戏和视频<br><sub>教程 · Prompt · 3D</sub>
 - X · [@simonxxoo](https://x.com/simonxxoo/status/2134247581077426198) — 分享用3D高斯泼溅把3D场景重绘成点云，并在切换时把部分粒子拉成颜料笔触，让过渡更丝滑<br><sub>文章/观点 · 3D · 高斯泼溅</sub>
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — C++ 动画风格库，收录约 630 种风格和 15 部短片，可挑镜头并改代码做新场景<br><sub>C++ · 库 · 动画 · 3D</sub>
 - X · [@nana\_ai\_diary](https://x.com/nana_ai_diary/status/2131940146027303335) — 用 GPT 配合 Blender Cycles 和 AgX 提示词，做出电影级画面而不是卡通片<br><sub>教程 · 视频生成 · Blender</sub>
@@ -220,6 +223,9 @@
 
 ## AI 图像与设计
 
+- X · [@noahduck283](https://x.com/noahduck283/status/2136340382929838274) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
+- X · [@Jackmudr](https://x.com/Jackmudr/status/2136139188940710142) — 指出可用苹果、谷歌、微软公开设计说明书，减少用 AI 做网页时反复改审美<br><sub>文章/观点 · 设计规范 · AI网页</sub>
+- X · [@noahduck283](https://x.com/noahduck283/status/2136002183866863973) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
 - X · [@realchendahuang](https://x.com/realchendahuang/status/2134677260791935092) — 分享 Tone UI 的十一条产品设计原则，包括奥卡姆剃刀和关注点分离<br><sub>教程 · UI/UX · 设计原则</sub>
 - X · [@Ethanm876](https://x.com/Ethanm876/status/2134006663183212972) — 列出 2027 年值得收藏的设计资源站点，包括图标库和 UI 技能站<br><sub>合集 · 设计 · UI</sub>
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
@@ -266,6 +272,8 @@
 
 ## 前端与 UI
 
+- X · [@guochen622](https://x.com/guochen622/status/2135738194922705379) — 推荐 Animate UI 动画组件，并给出让 Codex 只改指定组件、补交互动效的提示词<br><sub>库 · Animate UI · 动画组件</sub>
+- X · [@nmyx888](https://x.com/nmyx888/status/2135703131187007997) — 推荐 React Bits 的免费动态背景源码，如极光、流体、粒子，供 AI 做网站时参考<br><sub>库 · React Bits · 动态背景</sub>
 - X · [@jackluos3lpo](https://x.com/jackluos3lpo/status/2134911869416808690) — 整理了 6 个前端 UI 开源库，涵盖水波纹、液态金属、流光边框、粒子加载、3D 卡片和果冻动画等效果<br><sub>合集 · 前端 · UI</sub>
 - X · [@eliakuratli](https://x.com/eliakuratli/status/2134216687637737939) — 展示一套观感干净的工具栏界面，并给出 uiarc.dev<br><sub>库 · 前端 · UI</sub>
 - [antfu-collective/icones](https://github.com/antfu-collective/icones) — 基于 Iconify 的图标浏览器，可即时搜索大量图标集<br><sub>TypeScript · 应用 · Vue · 图标</sub>
@@ -529,6 +537,8 @@
 
 ## AI 工程方法与观点
 
+- X · [@dotey](https://x.com/dotey/status/2136185308425142331) — 推荐阅读 MiniMax 常驻 Agent Bunny 的 Harness 经验文，并对照 Anthropic 的 always-on agents<br><sub>文章/观点 · Agent Harness · MiniMax</sub>
+- X · [@AYi\_AInotes](https://x.com/AYi_AInotes/status/2135582193573679614) — 开源用 Astra 与 Meshy 做 3D 微信小游戏的教程和全套提示词，并介绍广告变现路径<br><sub>教程 · 微信小游戏 · 3D</sub>
 - X · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2135116570699657491) — 介绍把完整问题和自检方式交给 Opus 5.6 以承接更大任务的指南，并对比 5.5 与 5.6<br><sub>教程 · Claude · Opus</sub>
 - X · [@xiangxiang103](https://x.com/xiangxiang103/status/2133949826035544375) — 转述 Elad Gil 的 AI 加速长文，称未来两年 AI 会把人分成两个平行时空<br><sub>文章/观点 · AI · 行业</sub>
 - X · [@eladgil](https://x.com/eladgil/status/2133665154470683001) — 分享对 AI 持续加速的随想，并讨论 2027 年可能出现的十倍加速<br><sub>文章/观点 · AI · 行业</sub>
@@ -570,6 +580,8 @@
 
 ## 资料合集
 
+- X · [@vikingmute](https://x.com/vikingmute/status/2134998443856887905) — 推荐日常阅读 Cloudflare 与 Vercel 的工程博客，覆盖 Rust、Agent 应用和前端<br><sub>合集 · Cloudflare · Vercel</sub>
+- X · [@vikingmute](https://x.com/vikingmute/status/2134631660348191174) — 建议订阅 OpenAI 与 Anthropic 官方博客 Engineering 分类，学习大模型产品的工程落地<br><sub>合集 · OpenAI · Anthropic</sub>
 - X · [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN/status/2126262257667420407) — 用 3D 弹珠机展示 16 个免费开源游戏开发工具，覆盖引擎、物理、建模到联机<br><sub>合集 · 游戏开发 · 开源</sub>
 - [JXA-Cookbook/JXA-Cookbook](https://github.com/JXA-Cookbook/JXA-Cookbook) — macOS 上用 JavaScript 做自动化的 JXA 手册<br><sub>Ruby · 教程 · JXA · macOS</sub>
 - [jixserver/free-for-dev](https://github.com/jixserver/free-for-dev) — 收集有免费额度的 SaaS、PaaS 和 IaaS 服务清单<br><sub>合集 · SaaS · 免费</sub>
