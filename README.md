@@ -2,27 +2,28 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 94 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 97 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
-- [AI coding agents](#ai-coding-agents) (49)
+- [AI coding agents](#ai-coding-agents) (50)
 - [Agent skills and plugins](#agent-skills-and-plugins) (86)
 - [AI video and animation](#ai-video-and-animation) (50)
-- [AI images and design](#ai-images-and-design) (44)
+- [AI images and design](#ai-images-and-design) (45)
 - [Front end and UI](#front-end-and-ui) (96)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
 - [AI apps and platforms](#ai-apps-and-platforms) (50)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (38)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (39)
 - [Collections and references](#collections-and-references) (18)
 - [Uncategorized](#uncategorized) (5)
 
 ## AI coding agents
 
+- X · [@I\_am\_oil\_oil](https://x.com/I_am_oil_oil/status/2136730646139842960) — 讨论 Orca 中 Bot 把任务派给 Worker、自己只做协调，以及长期使用后可能暴露的问题<br><sub>文章/观点 · Orca · Bot</sub>
 - X · [@vikingmute](https://x.com/vikingmute/status/2135730448018055315) — 推荐 Grok Build 技术博客《Bringing order to agents》，介绍用 Agent 大规模合并 PR 的实践<br><sub>文章/观点 · Grok Build · Agent</sub>
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — 极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管<br><sub>Python · 工具 · Agent · CLI</sub>
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
@@ -223,6 +224,7 @@ Collects 436 GitHub repositories and 94 X posts, in 12 Categories. Summaries and
 
 ## AI images and design
 
+- X · [@caomaowang1](https://x.com/caomaowang1/status/2136460194364416431) — 拆解十款国产爆款小游戏，提供核心机制、配色和可直接给 AI 复刻的中文提示词<br><sub>合集 · 小游戏 · 提示词</sub>
 - X · [@noahduck283](https://x.com/noahduck283/status/2136340382929838274) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
 - X · [@Jackmudr](https://x.com/Jackmudr/status/2136139188940710142) — 指出可用苹果、谷歌、微软公开设计说明书，减少用 AI 做网页时反复改审美<br><sub>文章/观点 · 设计规范 · AI网页</sub>
 - X · [@noahduck283](https://x.com/noahduck283/status/2136002183866863973) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
@@ -537,6 +539,7 @@ Collects 436 GitHub repositories and 94 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@addyosmani](https://x.com/addyosmani/status/2136723307953262903) — 介绍如何把更大的工作交给 Claude Code，涉及验证、Projects、云端开发和智能体测试<br><sub>教程 · Claude Code · 工作流</sub>
 - X · [@dotey](https://x.com/dotey/status/2136185308425142331) — 推荐阅读 MiniMax 常驻 Agent Bunny 的 Harness 经验文，并对照 Anthropic 的 always-on agents<br><sub>文章/观点 · Agent Harness · MiniMax</sub>
 - X · [@AYi\_AInotes](https://x.com/AYi_AInotes/status/2135582193573679614) — 开源用 Astra 与 Meshy 做 3D 微信小游戏的教程和全套提示词，并介绍广告变现路径<br><sub>教程 · 微信小游戏 · 3D</sub>
 - X · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2135116570699657491) — 介绍把完整问题和自检方式交给 Opus 5.6 以承接更大任务的指南，并对比 5.5 与 5.6<br><sub>教程 · Claude · Opus</sub>
