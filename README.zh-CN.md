@@ -2,27 +2,28 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 94 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 97 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
 ## 目录
 
-- [AI 编程 Agent](#ai-编程-agent)（49）
+- [AI 编程 Agent](#ai-编程-agent)（50）
 - [Agent 技能与插件](#agent-技能与插件)（86）
 - [AI 视频与动画](#ai-视频与动画)（50）
-- [AI 图像与设计](#ai-图像与设计)（44）
+- [AI 图像与设计](#ai-图像与设计)（45）
 - [前端与 UI](#前端与-ui)（96）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（50）
 - [模型与评测](#模型与评测)（5）
 - [效率与桌面应用](#效率与桌面应用)（22）
-- [AI 工程方法与观点](#ai-工程方法与观点)（38）
+- [AI 工程方法与观点](#ai-工程方法与观点)（39）
 - [资料合集](#资料合集)（18）
 - [未分类](#未分类)（5）
 
 ## AI 编程 Agent
 
+- X · [@I\_am\_oil\_oil](https://x.com/I_am_oil_oil/status/2136730646139842960) — 讨论 Orca 中 Bot 把任务派给 Worker、自己只做协调，以及长期使用后可能暴露的问题<br><sub>文章/观点 · Orca · Bot</sub>
 - X · [@vikingmute](https://x.com/vikingmute/status/2135730448018055315) — 推荐 Grok Build 技术博客《Bringing order to agents》，介绍用 Agent 大规模合并 PR 的实践<br><sub>文章/观点 · Grok Build · Agent</sub>
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — 极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管<br><sub>Python · 工具 · Agent · CLI</sub>
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
@@ -223,6 +224,7 @@
 
 ## AI 图像与设计
 
+- X · [@caomaowang1](https://x.com/caomaowang1/status/2136460194364416431) — 拆解十款国产爆款小游戏，提供核心机制、配色和可直接给 AI 复刻的中文提示词<br><sub>合集 · 小游戏 · 提示词</sub>
 - X · [@noahduck283](https://x.com/noahduck283/status/2136340382929838274) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
 - X · [@Jackmudr](https://x.com/Jackmudr/status/2136139188940710142) — 指出可用苹果、谷歌、微软公开设计说明书，减少用 AI 做网页时反复改审美<br><sub>文章/观点 · 设计规范 · AI网页</sub>
 - X · [@noahduck283](https://x.com/noahduck283/status/2136002183866863973) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
@@ -537,6 +539,7 @@
 
 ## AI 工程方法与观点
 
+- X · [@addyosmani](https://x.com/addyosmani/status/2136723307953262903) — 介绍如何把更大的工作交给 Claude Code，涉及验证、Projects、云端开发和智能体测试<br><sub>教程 · Claude Code · 工作流</sub>
 - X · [@dotey](https://x.com/dotey/status/2136185308425142331) — 推荐阅读 MiniMax 常驻 Agent Bunny 的 Harness 经验文，并对照 Anthropic 的 always-on agents<br><sub>文章/观点 · Agent Harness · MiniMax</sub>
 - X · [@AYi\_AInotes](https://x.com/AYi_AInotes/status/2135582193573679614) — 开源用 Astra 与 Meshy 做 3D 微信小游戏的教程和全套提示词，并介绍广告变现路径<br><sub>教程 · 微信小游戏 · 3D</sub>
 - X · [@ClaudeDevs](https://x.com/ClaudeDevs/status/2135116570699657491) — 介绍把完整问题和自检方式交给 Opus 5.6 以承接更大任务的指南，并对比 5.5 与 5.6<br><sub>教程 · Claude · Opus</sub>
