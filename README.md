@@ -2,19 +2,19 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 436 GitHub repositories and 97 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 436 GitHub repositories and 99 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
 - [AI coding agents](#ai-coding-agents) (50)
-- [Agent skills and plugins](#agent-skills-and-plugins) (86)
+- [Agent skills and plugins](#agent-skills-and-plugins) (87)
 - [AI video and animation](#ai-video-and-animation) (50)
 - [AI images and design](#ai-images-and-design) (45)
 - [Front end and UI](#front-end-and-ui) (96)
 - [Developer tools and terminals](#developer-tools-and-terminals) (67)
-- [AI apps and platforms](#ai-apps-and-platforms) (50)
+- [AI apps and platforms](#ai-apps-and-platforms) (51)
 - [Models and benchmarks](#models-and-benchmarks) (5)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
 - [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (39)
@@ -78,6 +78,7 @@ Collects 436 GitHub repositories and 97 X posts, in 12 Categories. Summaries and
 
 ## Agent skills and plugins
 
+- X · [@hodu382759](https://x.com/hodu382759/status/2137061067054612856) — 介绍一个开源 Skill，用 Codex 做完小游戏后可一次覆盖国内外 13 个小游戏发布入口<br><sub>Skill/插件 · Codex · 小游戏</sub>
 - X · [@guochen622](https://x.com/guochen622/status/2136046223929053293) — 分享让 GPT 对项目做极限性能重构的提示词，目标是降内存、缩短加载并提速<br><sub>教程 · Prompt · 重构</sub>
 - [software-mansion/argent](https://github.com/software-mansion/argent) — 给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析<br><sub>TypeScript · Skill/插件 · MCP · 移动端测试</sub>
 - X · [@chasen\_liao](https://x.com/chasen_liao/status/2130896870671315407) — 用直白话讲清 pstack 插件回复里那些英文黑话分别是什么意思<br><sub>教程 · pstack · 插件</sub>
@@ -447,6 +448,7 @@ Collects 436 GitHub repositories and 97 X posts, in 12 Categories. Summaries and
 
 ## AI apps and platforms
 
+- X · [@yetone](https://x.com/yetone/status/2137128605373329872) — 作者称若不用 Sidechat，就意识不到 AI 正在做出非常夸张的事情<br><sub>文章/观点 · AI · Sidechat</sub>
 - X · [@dogxii](https://x.com/dogxii/status/2135398896662925338) — 列出多家正在竞争的 AI 游戏创作与分发平台<br><sub>合集 · AI游戏 · 平台</sub>
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI 的插件示例仓库，用来给 ChatGPT 一类对话助手接入第三方能力<br><sub>JavaScript · 合集 · ChatGPT · 插件</sub>
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 会学习的 Agent 记忆项目，为智能体保存并更新长期记忆<br><sub>Python · 库 · Agent · 记忆</sub>

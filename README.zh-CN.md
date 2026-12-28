@@ -2,19 +2,19 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 97 条 X 帖子，分为 12 个分类。
+收录 436 个 GitHub 仓库和 99 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
 ## 目录
 
 - [AI 编程 Agent](#ai-编程-agent)（50）
-- [Agent 技能与插件](#agent-技能与插件)（86）
+- [Agent 技能与插件](#agent-技能与插件)（87）
 - [AI 视频与动画](#ai-视频与动画)（50）
 - [AI 图像与设计](#ai-图像与设计)（45）
 - [前端与 UI](#前端与-ui)（96）
 - [开发工具与终端](#开发工具与终端)（67）
-- [AI 应用与平台](#ai-应用与平台)（50）
+- [AI 应用与平台](#ai-应用与平台)（51）
 - [模型与评测](#模型与评测)（5）
 - [效率与桌面应用](#效率与桌面应用)（22）
 - [AI 工程方法与观点](#ai-工程方法与观点)（39）
@@ -78,6 +78,7 @@
 
 ## Agent 技能与插件
 
+- X · [@hodu382759](https://x.com/hodu382759/status/2137061067054612856) — 介绍一个开源 Skill，用 Codex 做完小游戏后可一次覆盖国内外 13 个小游戏发布入口<br><sub>Skill/插件 · Codex · 小游戏</sub>
 - X · [@guochen622](https://x.com/guochen622/status/2136046223929053293) — 分享让 GPT 对项目做极限性能重构的提示词，目标是降内存、缩短加载并提速<br><sub>教程 · Prompt · 重构</sub>
 - [software-mansion/argent](https://github.com/software-mansion/argent) — 给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析<br><sub>TypeScript · Skill/插件 · MCP · 移动端测试</sub>
 - X · [@chasen\_liao](https://x.com/chasen_liao/status/2130896870671315407) — 用直白话讲清 pstack 插件回复里那些英文黑话分别是什么意思<br><sub>教程 · pstack · 插件</sub>
@@ -447,6 +448,7 @@
 
 ## AI 应用与平台
 
+- X · [@yetone](https://x.com/yetone/status/2137128605373329872) — 作者称若不用 Sidechat，就意识不到 AI 正在做出非常夸张的事情<br><sub>文章/观点 · AI · Sidechat</sub>
 - X · [@dogxii](https://x.com/dogxii/status/2135398896662925338) — 列出多家正在竞争的 AI 游戏创作与分发平台<br><sub>合集 · AI游戏 · 平台</sub>
 - [openai/plugins](https://github.com/openai/plugins) — OpenAI 的插件示例仓库，用来给 ChatGPT 一类对话助手接入第三方能力<br><sub>JavaScript · 合集 · ChatGPT · 插件</sub>
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 会学习的 Agent 记忆项目，为智能体保存并更新长期记忆<br><sub>Python · 库 · Agent · 记忆</sub>
