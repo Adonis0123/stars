@@ -2,28 +2,30 @@
 
 [English](README.md) | 简体中文
 
-收录 436 个 GitHub 仓库和 99 条 X 帖子，分为 12 个分类。
+收录 443 个 GitHub 仓库和 99 条 X 帖子，分为 12 个分类。
 
 **[打开在线目录 →](https://adonis0123.github.io/stars/)** 可搜索、筛选，按 star 数排序。
 
 ## 目录
 
-- [AI 编程 Agent](#ai-编程-agent)（50）
+- [AI 编程 Agent](#ai-编程-agent)（52）
 - [Agent 技能与插件](#agent-技能与插件)（87）
 - [AI 视频与动画](#ai-视频与动画)（50）
-- [AI 图像与设计](#ai-图像与设计)（45）
+- [AI 图像与设计](#ai-图像与设计)（46）
 - [前端与 UI](#前端与-ui)（96）
 - [开发工具与终端](#开发工具与终端)（67）
 - [AI 应用与平台](#ai-应用与平台)（51）
-- [模型与评测](#模型与评测)（5）
+- [模型与评测](#模型与评测)（6）
 - [效率与桌面应用](#效率与桌面应用)（22）
 - [AI 工程方法与观点](#ai-工程方法与观点)（39）
-- [资料合集](#资料合集)（18）
-- [未分类](#未分类)（5）
+- [资料合集](#资料合集)（20）
+- [未分类](#未分类)（6）
 
 ## AI 编程 Agent
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — 在你睡觉时消耗剩余 AI token，用笔记里的想法驱动编程 Agent 做成项目<br><sub>Rust · 工具 · CLI · coding-agents</sub>
 - X · [@I\_am\_oil\_oil](https://x.com/I_am_oil_oil/status/2136730646139842960) — 讨论 Orca 中 Bot 把任务派给 Worker、自己只做协调，以及长期使用后可能暴露的问题<br><sub>文章/观点 · Orca · Bot</sub>
+- [multica-ai/multica](https://github.com/multica-ai/multica) — 面向团队的编程 Agent 工作区，把 Claude Code、Codex 等接到同一块可自托管的看板上<br><sub>Go · 应用 · coding-agents · 协作</sub>
 - X · [@vikingmute](https://x.com/vikingmute/status/2135730448018055315) — 推荐 Grok Build 技术博客《Bringing order to agents》，介绍用 Agent 大规模合并 PR 的实践<br><sub>文章/观点 · Grok Build · Agent</sub>
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — 极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管<br><sub>Python · 工具 · Agent · CLI</sub>
 - [Tencent/LoopForge](https://github.com/Tencent/LoopForge) — 自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付<br><sub>Go · 工具 · 多 Agent · 工作流</sub>
@@ -230,6 +232,7 @@
 - X · [@Jackmudr](https://x.com/Jackmudr/status/2136139188940710142) — 指出可用苹果、谷歌、微软公开设计说明书，减少用 AI 做网页时反复改审美<br><sub>文章/观点 · 设计规范 · AI网页</sub>
 - X · [@noahduck283](https://x.com/noahduck283/status/2136002183866863973) — 展示顶级游戏美学案例，帮助用 AI 做游戏时选择视觉风格<br><sub>教程 · 游戏美学 · AI游戏</sub>
 - X · [@realchendahuang](https://x.com/realchendahuang/status/2134677260791935092) — 分享 Tone UI 的十一条产品设计原则，包括奥卡姆剃刀和关注点分离<br><sub>教程 · UI/UX · 设计原则</sub>
+- [tt-a1i/html-canvas](https://github.com/tt-a1i/html-canvas) — 在本地画布上对比交互式 HTML 原型，并把钉选反馈交给编程 Agent<br><sub>JavaScript · 工具 · HTML · 原型</sub>
 - X · [@Ethanm876](https://x.com/Ethanm876/status/2134006663183212972) — 列出 2027 年值得收藏的设计资源站点，包括图标库和 UI 技能站<br><sub>合集 · 设计 · UI</sub>
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG<br><sub>HTML · Skill/插件 · 图表 · SVG</sub>
 - [Snailclimb/xg-tech-diagrams](https://github.com/Snailclimb/xg-tech-diagrams) — 两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图<br><sub>HTML · Skill/插件 · 配图 · draw.io</sub>
@@ -504,6 +507,7 @@
 
 ## 模型与评测
 
+- [google/GNM](https://github.com/google/GNM) — Google 开源的参数化人体模型与感知栈，从 GNM Head 头部模型开始<br><sub>Python · 模型 · 数字人 · 3DMM</sub>
 - [AlibabaResearch/cut-craft-bench](https://github.com/AlibabaResearch/cut-craft-bench) — 评测多镜头音视频生成中专业剪辑手法执行能力的基准<br><sub>Python · 模型 · 评测 · 视频生成</sub>
 - [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) — 可在 Mac、AMD、Intel 和 CUDA 上本地运行的音乐生成模型<br><sub>Python · 模型 · 音乐生成 · 本地推理</sub>
 - [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) — 可在 Mac 和多种显卡上本地运行的音乐生成模型<br><sub>Python · 模型 · 音乐生成</sub>
@@ -587,6 +591,8 @@
 
 - X · [@vikingmute](https://x.com/vikingmute/status/2134998443856887905) — 推荐日常阅读 Cloudflare 与 Vercel 的工程博客，覆盖 Rust、Agent 应用和前端<br><sub>合集 · Cloudflare · Vercel</sub>
 - X · [@vikingmute](https://x.com/vikingmute/status/2134631660348191174) — 建议订阅 OpenAI 与 Anthropic 官方博客 Engineering 分类，学习大模型产品的工程落地<br><sub>合集 · OpenAI · Anthropic</sub>
+- [OpenRootdev/toolindex](https://github.com/OpenRootdev/toolindex) — 免费工具目录，收录应用、技能、MCP 服务器和 CLI，每条都链到源码<br><sub>JavaScript · 合集 · 目录 · MCP</sub>
+- [hashgraph-online/awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) — 精选 Claude Code、Codex、Gemini 等 AI 助手插件与技能的 awesome 列表<br><sub>Python · 合集 · awesome · 插件</sub>
 - X · [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN/status/2126262257667420407) — 用 3D 弹珠机展示 16 个免费开源游戏开发工具，覆盖引擎、物理、建模到联机<br><sub>合集 · 游戏开发 · 开源</sub>
 - [JXA-Cookbook/JXA-Cookbook](https://github.com/JXA-Cookbook/JXA-Cookbook) — macOS 上用 JavaScript 做自动化的 JXA 手册<br><sub>Ruby · 教程 · JXA · macOS</sub>
 - [jixserver/free-for-dev](https://github.com/jixserver/free-for-dev) — 收集有免费额度的 SaaS、PaaS 和 IaaS 服务清单<br><sub>合集 · SaaS · 免费</sub>
@@ -608,6 +614,7 @@
 
 ## 未分类
 
+- [anthropics/rattle](https://github.com/anthropics/rattle) — Anthropic 开源的 Rust 仓库，未提供说明，用途待确认<br><sub>Rust · 工具</sub>
 - X · [@aiiii498](https://x.com/aiiii498/status/2129143153848422836) — 整理制作游戏要学的手感术语，包括土狼时间、输入缓冲、受击停顿、打击帧和镜头阻尼<br><sub>文章/观点 · 游戏开发 · 游戏手感</sub>
 - [gaoypeng/3dcodeverse](https://github.com/gaoypeng/3dcodeverse) — 3DCodeVerse 的官方代码库，仓库说明未写明具体用途<br><sub>Python · 库 · 3D</sub>
 - [google-research/harness2](https://github.com/google-research/harness2) — Google Research 的 harness2 代码库，暂无简介<br><sub>Python · 库 · 研究</sub>
