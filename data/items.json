@@ -9,7 +9,7 @@
       "language": "Rust",
       "name": "erkamyaman/sleepytoken",
       "needsReview": false,
-      "stargazers": 2918,
+      "stargazers": 2960,
       "starredAt": "2026-12-28T03:13:21Z",
       "summary": "在你睡觉时消耗剩余 AI token，用笔记里的想法驱动编程 Agent 做成项目。",
       "tags": [
@@ -62,7 +62,7 @@
       "language": "Go",
       "name": "multica-ai/multica",
       "needsReview": false,
-      "stargazers": 62103,
+      "stargazers": 62293,
       "starredAt": "2026-12-24T12:03:46Z",
       "summary": "面向团队的编程 Agent 工作区，把 Claude Code、Codex 等接到同一块可自托管的看板上。",
       "tags": [
@@ -99,7 +99,7 @@
       "language": "Python",
       "name": "microsoft/FreeHand",
       "needsReview": false,
-      "stargazers": 14990,
+      "stargazers": 15188,
       "starredAt": "2026-12-14T03:12:59Z",
       "summary": "极简编程 Agent：只留一个 bash 工具和约两百字提示，上下文、花费和时间交给模型自己管。",
       "tags": [
@@ -128,7 +128,7 @@
       "language": "Go",
       "name": "Tencent/LoopForge",
       "needsReview": false,
-      "stargazers": 7227,
+      "stargazers": 7314,
       "starredAt": "2026-12-09T01:48:54Z",
       "summary": "自托管工作流，用脚本和人工审批编排 CodeBuddy、Codex 与 Claude Code 的交付。",
       "tags": [
@@ -171,7 +171,7 @@
       "language": "TypeScript",
       "name": "pingdotgg/t3code",
       "needsReview": false,
-      "stargazers": 115558,
+      "stargazers": 117104,
       "starredAt": "2026-12-08T01:18:28Z",
       "summary": "从任意电脑或手机控制 Claude Code、Codex 等编程 Agent。",
       "tags": [
@@ -246,7 +246,7 @@
       "language": "Python",
       "name": "edison-land/paragravity",
       "needsReview": false,
-      "stargazers": 423,
+      "stargazers": 422,
       "starredAt": "2026-11-27T13:19:35Z",
       "summary": "为 Google Antigravity 管理多账号并行和沙箱的原生工具。",
       "tags": [
@@ -339,7 +339,7 @@
       "language": "Python",
       "name": "sandbox-quantum/switch",
       "needsReview": true,
-      "stargazers": 5556,
+      "stargazers": 5567,
       "starredAt": "2026-11-19T16:23:59Z",
       "summary": "自托管编排应用，把 Claude Code、Codex 等编程智能体接入 Slack 等聊天工具。",
       "tags": [
@@ -396,7 +396,7 @@
       "language": "TypeScript",
       "name": "deepseek-ai/deepseek-harness",
       "needsReview": true,
-      "stargazers": 301713,
+      "stargazers": 302360,
       "starredAt": "2026-11-10T03:45:54Z",
       "summary": "DeepSeek 的智能体底座，把能力都做成插件。",
       "tags": [
@@ -451,7 +451,7 @@
       "language": "Go",
       "name": "yetone/magpie",
       "needsReview": false,
-      "stargazers": 53087,
+      "stargazers": 53358,
       "starredAt": "2026-10-04T07:38:32Z",
       "summary": "在菜单栏切换模型，让 Codex 和 Claude Code 用不同模型。",
       "tags": [
@@ -489,7 +489,7 @@
       "language": "TypeScript",
       "name": "earendil-works/pi",
       "needsReview": true,
-      "stargazers": 130261,
+      "stargazers": 130513,
       "starredAt": "2026-09-18T13:08:58Z",
       "summary": "含统一模型接口、代理循环、终端界面和编程命令行的 AI 代理工具包。",
       "tags": [
@@ -539,7 +539,7 @@
       "language": "Rust",
       "name": "xai-org/grok-build",
       "needsReview": false,
-      "stargazers": 28459,
+      "stargazers": 28474,
       "starredAt": "2026-08-03T10:51:48Z",
       "summary": "SpaceXAI 的编程 Agent 运行框架和全屏交互终端。",
       "tags": [
@@ -560,7 +560,7 @@
       "language": "TypeScript",
       "name": "cheaper-inference/OmniRoute",
       "needsReview": true,
-      "stargazers": 97372,
+      "stargazers": 97721,
       "starredAt": "2026-08-01T15:09:21Z",
       "summary": "面向 Claude Code、Codex、Cursor 的多模型网关，可自动切换并压缩 token。",
       "tags": [
@@ -602,7 +602,7 @@
       "language": "JavaScript",
       "name": "QoderAI/better-harness",
       "needsReview": true,
-      "stargazers": 2516,
+      "stargazers": 2517,
       "starredAt": "2026-07-28T15:33:41Z",
       "summary": "把编程 Agent 的 Harness 写成代码，并做实验对比和结果检查的平台。",
       "tags": [
@@ -633,7 +633,7 @@
       "language": "TypeScript",
       "name": "stablyai/orca",
       "needsReview": false,
-      "stargazers": 219984,
+      "stargazers": 222946,
       "starredAt": "2026-07-27T13:32:23Z",
       "summary": "用自己的订阅同时调度多台 Claude Code、Codex 等编程 Agent 的应用。",
       "tags": [
@@ -675,7 +675,7 @@
       "language": "Swift",
       "name": "slopus/happy",
       "needsReview": false,
-      "stargazers": 25224,
+      "stargazers": 25236,
       "starredAt": "2026-07-13T08:44:35Z",
       "summary": "在一个应用里编排 Claude、Codex 和 Grok 编程 Agent。",
       "tags": [
@@ -772,7 +772,7 @@
       "language": "Python",
       "name": "browser-use/browser-harness",
       "needsReview": false,
-      "stargazers": 19610,
+      "stargazers": 19624,
       "starredAt": "2026-04-21T19:47:28Z",
       "summary": "让 Claude Code、Codex 或 Cursor 使用你已登录的真实 Chrome。",
       "tags": [
@@ -815,7 +815,7 @@
       "language": "TypeScript",
       "name": "google-gemini/gemini-cli",
       "needsReview": false,
-      "stargazers": 110362,
+      "stargazers": 110391,
       "starredAt": "2026-04-18T07:04:27Z",
       "summary": "把 Gemini 带进终端的开源 AI Agent 命令行。",
       "tags": [
@@ -865,7 +865,7 @@
       "language": "Rust",
       "name": "yologdev/yoyo-evolve",
       "needsReview": false,
-      "stargazers": 1939,
+      "stargazers": 1940,
       "starredAt": "2026-03-31T05:58:39Z",
       "summary": "会自行修改源码的 Rust 编程 Agent，每次改动都由测试把关。",
       "tags": [
@@ -897,7 +897,7 @@
       "language": "Swift",
       "name": "manaflow-ai/cmux",
       "needsReview": false,
-      "stargazers": 29339,
+      "stargazers": 29344,
       "starredAt": "2026-03-30T06:08:14Z",
       "summary": "基于 Ghostty 的 macOS 终端，用垂直标签和通知管理多个 AI 编程 Agent。",
       "tags": [
@@ -972,7 +972,7 @@
       "language": "Python",
       "name": "shareAI-lab/learn-claude-code",
       "needsReview": false,
-      "stargazers": 82129,
+      "stargazers": 82175,
       "starredAt": "2026-03-20T14:35:10Z",
       "summary": "从零讲透如何实现一个类似 Claude Code 的迷你 agent harness。",
       "tags": [
@@ -1004,7 +1004,7 @@
       "language": "Python",
       "name": "langchain-ai/open-swe",
       "needsReview": false,
-      "stargazers": 11368,
+      "stargazers": 11375,
       "starredAt": "2026-03-20T06:07:17Z",
       "summary": "开源异步编程 Agent，用来自动完成软件工程任务。",
       "tags": [
@@ -1075,7 +1075,7 @@
       "language": "Go",
       "name": "Wei-Shaw/sub2api",
       "needsReview": false,
-      "stargazers": 48290,
+      "stargazers": 48345,
       "starredAt": "2026-03-15T02:34:53Z",
       "summary": "把 Claude、OpenAI、Gemini 和 Grok 订阅统一转成 API 的中转服务。",
       "tags": [
@@ -1126,7 +1126,7 @@
       "language": "Elixir",
       "name": "openai/symphony",
       "needsReview": false,
-      "stargazers": 28728,
+      "stargazers": 28746,
       "starredAt": "2026-03-07T15:49:40Z",
       "summary": "把项目工作变成隔离的自主编码任务，让团队管理编程 Agent 的执行。",
       "tags": [
@@ -1147,7 +1147,7 @@
       "language": "TypeScript",
       "name": "paperclipai/paperclip",
       "needsReview": false,
-      "stargazers": 125023,
+      "stargazers": 125279,
       "starredAt": "2026-03-07T15:46:24Z",
       "summary": "在工作中编排和治理多个编程 Agent 的开源应用。",
       "tags": [
@@ -1190,7 +1190,7 @@
       "language": "Rust",
       "name": "anomalyco/opencode",
       "needsReview": false,
-      "stargazers": 237274,
+      "stargazers": 237639,
       "starredAt": "2026-01-11T12:44:46Z",
       "summary": "开源的终端编程 Agent，用来在本地驱动模型写代码。",
       "tags": [
@@ -1211,7 +1211,7 @@
       "language": "TypeScript",
       "name": "anthropics/claude-code",
       "needsReview": false,
-      "stargazers": 160819,
+      "stargazers": 160913,
       "starredAt": "2026-01-04T08:02:01Z",
       "summary": "驻留在终端里的智能编程代理，能理解代码库并协助完成开发任务。",
       "tags": [
@@ -1232,7 +1232,7 @@
       "language": "Rust",
       "name": "farion1231/cc-switch",
       "needsReview": false,
-      "stargazers": 164702,
+      "stargazers": 165014,
       "starredAt": "2025-12-22T15:05:28Z",
       "summary": "为 Claude Code、Codex 等编程代理管理供应商与技能的桌面应用。",
       "tags": [
@@ -1274,7 +1274,7 @@
       "language": "JavaScript",
       "name": "Wei-Shaw/claude-relay-service",
       "needsReview": false,
-      "stargazers": 12890,
+      "stargazers": 12889,
       "starredAt": "2025-12-18T03:37:26Z",
       "summary": "把 Claude、OpenAI、Gemini 等订阅统一接入的编程代理中转服务。",
       "tags": [
@@ -1306,7 +1306,7 @@
       "language": "TypeScript",
       "name": "UfoMiao/zcf",
       "needsReview": false,
-      "stargazers": 6065,
+      "stargazers": 6064,
       "starredAt": "2025-11-27T09:47:55Z",
       "summary": "给 Claude Code 和 Codex 一键配好代码工作流的命令行工具。",
       "tags": [
@@ -1349,7 +1349,7 @@
       "language": "TypeScript",
       "name": "aidenybai/react-grab",
       "needsReview": true,
-      "stargazers": 7805,
+      "stargazers": 7809,
       "starredAt": "2025-11-20T01:49:20Z",
       "summary": "在页面上点选界面元素，复制成编程 Agent 可用的上下文。",
       "tags": [
@@ -1375,7 +1375,7 @@
       "language": "Python",
       "name": "github/spec-kit",
       "needsReview": true,
-      "stargazers": 157403,
+      "stargazers": 157560,
       "starredAt": "2025-11-09T15:01:32Z",
       "summary": "用规格驱动开发流程来带动 AI 编程助手的工具包。",
       "tags": [
@@ -1433,6 +1433,37 @@
       "url": "https://github.com/winfunc/opcode"
     },
     {
+      "addedAt": "2026-12-30T00:17:14.889Z",
+      "author": "jiege2288",
+      "category": "Agent 技能与插件",
+      "needsReview": false,
+      "postedAt": "2026-12-29T08:42:00.271Z",
+      "summary": "一个开源 Skill，帮助用 AI 开发的小游戏一次开发后发布到国内外 13 个平台入口。",
+      "tags": [
+        "Skill/插件",
+        "小游戏",
+        "游戏发布",
+        "Codex",
+        "开源"
+      ],
+      "url": "https://x.com/jiege2288/status/2137831487525523917"
+    },
+    {
+      "addedAt": "2026-12-30T00:17:14.889Z",
+      "author": "poteto",
+      "category": "Agent 技能与插件",
+      "needsReview": false,
+      "postedAt": "2026-12-28T19:23:02.656Z",
+      "summary": "分享三个用于新项目的 Skill，分别负责决策原则、项目成功衡量和新需求调研。",
+      "tags": [
+        "Skill/插件",
+        "项目规划",
+        "决策原则",
+        "需求调研"
+      ],
+      "url": "https://x.com/poteto/status/2137630422595231887"
+    },
+    {
       "addedAt": "2026-12-28T00:17:15.127Z",
       "author": "hodu382759",
       "category": "Agent 技能与插件",
@@ -1472,7 +1503,7 @@
       "language": "TypeScript",
       "name": "software-mansion/argent",
       "needsReview": false,
-      "stargazers": 3448,
+      "stargazers": 3452,
       "starredAt": "2026-12-10T08:26:59Z",
       "summary": "给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析。",
       "tags": [
@@ -1531,7 +1562,7 @@
       "language": "TypeScript",
       "name": "backnotprop/pstack",
       "needsReview": true,
-      "stargazers": 9729,
+      "stargazers": 9973,
       "starredAt": "2026-12-09T08:26:18Z",
       "summary": "给 Claude Code、Codex 等用的技能与原则，讲如何做严谨的 AI 辅助工程。",
       "tags": [
@@ -1566,7 +1597,7 @@
       "language": "Rust",
       "name": "openai/mcpfs",
       "needsReview": false,
-      "stargazers": 4298,
+      "stargazers": 4303,
       "starredAt": "2026-12-06T14:00:40Z",
       "summary": "OpenAI 的 MCP 文件系统工具，供编程 Agent 读写本地文件。",
       "tags": [
@@ -1621,7 +1652,7 @@
       "language": "TypeScript",
       "name": "getsentry/dotagents",
       "needsReview": true,
-      "stargazers": 282,
+      "stargazers": 284,
       "starredAt": "2026-11-30T08:12:25Z",
       "summary": "Sentry 的 TypeScript 项目 dotagents，仓库未提供简介。",
       "tags": [
@@ -1643,7 +1674,7 @@
       "language": "TypeScript",
       "name": "dyoshikawa/rulesync",
       "needsReview": false,
-      "stargazers": 1781,
+      "stargazers": 1784,
       "starredAt": "2026-11-30T08:11:12Z",
       "summary": "在多款 AI 编程 Agent 之间同步规则、技能和 MCP 配置的命令行工具。",
       "tags": [
@@ -1673,7 +1704,7 @@
       "language": "JavaScript",
       "name": "google-gemini/demolab",
       "needsReview": false,
-      "stargazers": 11667,
+      "stargazers": 11894,
       "starredAt": "2026-11-29T09:00:35Z",
       "summary": "用来搭建和复现 Gemini 模型演示的技能、提示词和脚本。",
       "tags": [
@@ -1708,7 +1739,7 @@
       "language": "JavaScript",
       "name": "yuhuan-dev/antigravity-usage-monitor",
       "needsReview": false,
-      "stargazers": 1403,
+      "stargazers": 1405,
       "starredAt": "2026-11-28T14:25:06Z",
       "summary": "实时查看 Google Antigravity 的 token、配额、上下文和子代理用量。",
       "tags": [
@@ -1747,7 +1778,7 @@
       "language": null,
       "name": "cloudflare/agent-skills-discovery-rfc",
       "needsReview": true,
-      "stargazers": 421,
+      "stargazers": 422,
       "starredAt": "2026-11-26T16:58:26Z",
       "summary": "提议用 .well-known 路径发现 Agent Skills 的规范。",
       "tags": [
@@ -1834,7 +1865,7 @@
       "language": "JavaScript",
       "name": "QingYunA/answer-me-with-html",
       "needsReview": false,
-      "stargazers": 7154,
+      "stargazers": 7192,
       "starredAt": "2026-11-17T16:32:24Z",
       "summary": "让编程智能体用一页可读 HTML 回答复杂问题的技能。",
       "tags": [
@@ -1869,7 +1900,7 @@
       "language": null,
       "name": "GoogleChrome/modern-web-guidance",
       "needsReview": true,
-      "stargazers": 31988,
+      "stargazers": 32043,
       "starredAt": "2026-11-11T15:59:49Z",
       "summary": "让编程智能体跟上最新 Web 最佳实践的指导工具。",
       "tags": [
@@ -1890,7 +1921,7 @@
       "language": "Python",
       "name": "wshobson/agents",
       "needsReview": false,
-      "stargazers": 44219,
+      "stargazers": 44262,
       "starredAt": "2026-11-10T05:36:05Z",
       "summary": "用 Markdown 编写、可适配多种编程智能体的插件与技能集。",
       "tags": [
@@ -1932,7 +1963,7 @@
       "language": "TypeScript",
       "name": "cursor/plugins",
       "needsReview": false,
-      "stargazers": 28409,
+      "stargazers": 30333,
       "starredAt": "2026-11-09T16:20:24Z",
       "summary": "Cursor 的插件规范与官方插件。",
       "tags": [
@@ -1969,7 +2000,7 @@
       "language": null,
       "name": "unclebob/ub-mode",
       "needsReview": true,
-      "stargazers": 9678,
+      "stargazers": 9687,
       "starredAt": "2026-10-28T13:22:21Z",
       "summary": "Uncle Bob 的 ub-mode 仓库，暂无简介。",
       "tags": [
@@ -2018,7 +2049,7 @@
       "language": "TypeScript",
       "name": "morluto/rea",
       "needsReview": true,
-      "stargazers": 514073,
+      "stargazers": 515618,
       "starredAt": "2026-10-21T09:25:23Z",
       "summary": "借助 Agent 逆向应用行为和本地二进制的工具。",
       "tags": [
@@ -2061,7 +2092,7 @@
       "language": "JavaScript",
       "name": "davebcn87/pi-autoresearch",
       "needsReview": false,
-      "stargazers": 8604,
+      "stargazers": 8607,
       "starredAt": "2026-09-23T14:49:04Z",
       "summary": "给 pi 编程代理加的自主实验循环扩展。",
       "tags": [
@@ -2108,7 +2139,7 @@
       "language": "Swift",
       "name": "alchaincyf/huashu-mac-use",
       "needsReview": false,
-      "stargazers": 357,
+      "stargazers": 358,
       "starredAt": "2026-09-06T16:15:52Z",
       "summary": "让编程代理操控没有接口的 Mac 原生应用，读写留证且尽量不打扰。",
       "tags": [
@@ -2143,7 +2174,7 @@
       "language": "TypeScript",
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "needsReview": false,
-      "stargazers": 64914,
+      "stargazers": 64965,
       "starredAt": "2026-08-12T03:05:03Z",
       "summary": "供编程 Agent 调用 Chrome DevTools 调试网页的 MCP 服务。",
       "tags": [
@@ -2173,7 +2204,7 @@
       "language": "Python",
       "name": "oil-oil/oil-motion",
       "needsReview": false,
-      "stargazers": 3446,
+      "stargazers": 3450,
       "starredAt": "2026-08-09T00:38:30Z",
       "summary": "让 Claude Code 和 Codex 制作滚动与鼠标交互动画的技能。",
       "tags": [
@@ -2214,7 +2245,7 @@
       "language": "JavaScript",
       "name": "tt-a1i/archify",
       "needsReview": false,
-      "stargazers": 115010,
+      "stargazers": 115416,
       "starredAt": "2026-08-08T01:31:41Z",
       "summary": "把想法、计划或代码库变成交互式架构图的 Agent 技能。",
       "tags": [
@@ -2256,7 +2287,7 @@
       "language": "Python",
       "name": "ayghri/i-have-adhd",
       "needsReview": false,
-      "stargazers": 68065,
+      "stargazers": 68156,
       "starredAt": "2026-08-01T14:51:07Z",
       "summary": "让编程 Agent 先写结论、避免把答案埋进长文的输出技能。",
       "tags": [
@@ -2310,7 +2341,7 @@
       "language": "Markdown",
       "name": "emilkowalski/skills",
       "needsReview": true,
-      "stargazers": 68985,
+      "stargazers": 69201,
       "starredAt": "2026-07-16T08:30:30Z",
       "summary": "面向设计师和工程师的编程 Agent 技能集合。",
       "tags": [
@@ -2339,7 +2370,7 @@
       "language": "Python",
       "name": "bradautomates/claude-video",
       "needsReview": false,
-      "stargazers": 24596,
+      "stargazers": 24674,
       "starredAt": "2026-07-07T00:34:03Z",
       "summary": "给 Claude 增加看视频的能力，自动下载、抽帧并转写。",
       "tags": [
@@ -2360,7 +2391,7 @@
       "language": "Python",
       "name": "op7418/Humanizer-zh",
       "needsReview": false,
-      "stargazers": 25818,
+      "stargazers": 25901,
       "starredAt": "2026-06-15T00:36:57Z",
       "summary": "Claude Code 技能的汉化版，用来消除文本里的 AI 生成痕迹。",
       "tags": [
@@ -2381,7 +2412,7 @@
       "language": null,
       "name": "greensock/gsap-skills",
       "needsReview": true,
-      "stargazers": 20605,
+      "stargazers": 20672,
       "starredAt": "2026-06-01T02:59:14Z",
       "summary": "GSAP 官方技能，教编程 Agent 正确使用这个动画库。",
       "tags": [
@@ -2402,7 +2433,7 @@
       "language": "Python",
       "name": "anthropics/knowledge-work-plugins",
       "needsReview": true,
-      "stargazers": 38745,
+      "stargazers": 38781,
       "starredAt": "2026-05-28T00:59:26Z",
       "summary": "供知识工作者在 Claude Cowork 里使用的开源插件。",
       "tags": [
@@ -2423,7 +2454,7 @@
       "language": "JavaScript",
       "name": "ConardLi/garden-skills",
       "needsReview": false,
-      "stargazers": 17241,
+      "stargazers": 17270,
       "starredAt": "2026-05-24T14:15:21Z",
       "summary": "涵盖网页设计、知识检索和图像生成的 Agent 技能合集。",
       "tags": [
@@ -2521,7 +2552,7 @@
       "language": "TypeScript",
       "name": "thedotmack/claude-mem",
       "needsReview": false,
-      "stargazers": 124448,
+      "stargazers": 124557,
       "starredAt": "2026-04-28T16:20:27Z",
       "summary": "记录编程 Agent 的会话，并在之后回注相关上下文。",
       "tags": [
@@ -2563,7 +2594,7 @@
       "language": "JavaScript",
       "name": "addyosmani/agent-skills",
       "needsReview": false,
-      "stargazers": 127192,
+      "stargazers": 127430,
       "starredAt": "2026-04-21T05:17:02Z",
       "summary": "给 AI 编程 Agent 用的一套生产级工程技能。",
       "tags": [
@@ -2591,7 +2622,7 @@
       "language": null,
       "name": "multica-ai/andrej-karpathy-skills",
       "needsReview": false,
-      "stargazers": 243669,
+      "stargazers": 243932,
       "starredAt": "2026-04-16T00:59:07Z",
       "summary": "一份依据 Karpathy 对大模型编程问题的观察写成的 CLAUDE.md。",
       "tags": [
@@ -2611,7 +2642,7 @@
       "language": "TypeScript",
       "name": "JCodesMore/ai-website-cloner-template",
       "needsReview": false,
-      "stargazers": 41604,
+      "stargazers": 41640,
       "starredAt": "2026-04-13T08:38:46Z",
       "summary": "供 AI 编程 Agent 一条命令克隆任意网站的模板。",
       "tags": [
@@ -2674,7 +2705,7 @@
       "language": "Python",
       "name": "Graphify-Labs/graphify",
       "needsReview": false,
-      "stargazers": 166010,
+      "stargazers": 166495,
       "starredAt": "2026-04-08T15:24:55Z",
       "summary": "把代码库、文档和配置变成可查询知识图谱的编程 Agent 技能。",
       "tags": [
@@ -2717,7 +2748,7 @@
       "language": "Python",
       "name": "alchaincyf/nuwa-skill",
       "needsReview": false,
-      "stargazers": 41496,
+      "stargazers": 41592,
       "starredAt": "2026-04-06T11:26:26Z",
       "summary": "把他人的思维方式、决策习惯和表达风格蒸馏成 Agent 技能。",
       "tags": [
@@ -2781,7 +2812,7 @@
       "language": "JavaScript",
       "name": "gsd-build/get-shit-done",
       "needsReview": false,
-      "stargazers": 63991,
+      "stargazers": 63987,
       "starredAt": "2026-04-01T16:29:59Z",
       "summary": "给 Claude Code 用的元提示与规格驱动开发系统，用来做上下文工程。",
       "tags": [
@@ -2807,7 +2838,7 @@
       "language": "JavaScript",
       "name": "openai/codex-plugin-cc",
       "needsReview": false,
-      "stargazers": 36275,
+      "stargazers": 36301,
       "starredAt": "2026-03-31T03:24:49Z",
       "summary": "Claude Code 插件，可把代码审查和任务委派给 Codex。",
       "tags": [
@@ -2827,7 +2858,7 @@
       "language": "Python",
       "name": "googleanalytics/google-analytics-mcp",
       "needsReview": false,
-      "stargazers": 4066,
+      "stargazers": 4069,
       "starredAt": "2026-03-30T08:37:39Z",
       "summary": "供 AI Agent 查询 Google Analytics 数据的官方 MCP 服务。",
       "tags": [
@@ -2913,7 +2944,7 @@
       "language": "TypeScript",
       "name": "garrytan/gstack",
       "needsReview": false,
-      "stargazers": 146226,
+      "stargazers": 146407,
       "starredAt": "2026-03-21T04:07:09Z",
       "summary": "Garry Tan 的 Claude Code 配置，含产品、设计、工程和发布等角色工具。",
       "tags": [
@@ -2939,7 +2970,7 @@
       "language": "JavaScript",
       "name": "jarrodwatts/claude-hud",
       "needsReview": false,
-      "stargazers": 29455,
+      "stargazers": 29456,
       "starredAt": "2026-03-18T16:14:31Z",
       "summary": "Claude Code 插件，展示上下文、工具、子 Agent 和待办进度。",
       "tags": [
@@ -2967,7 +2998,7 @@
       "language": "Shell",
       "name": "uditgoenka/autoresearch",
       "needsReview": false,
-      "stargazers": 7010,
+      "stargazers": 7020,
       "starredAt": "2026-03-16T15:07:07Z",
       "summary": "Claude Code 技能，按修改、验证、取舍的循环自主迭代。",
       "tags": [
@@ -2997,7 +3028,7 @@
       "language": "Shell",
       "name": "mattpocock/skills",
       "needsReview": false,
-      "stargazers": 359409,
+      "stargazers": 360771,
       "starredAt": "2026-03-15T02:47:19Z",
       "summary": "面向工程师的 Agent 技能集，来自作者自己的 agents 目录。",
       "tags": [
@@ -3016,7 +3047,7 @@
       "language": "Shell",
       "name": "addyosmani/web-quality-skills",
       "needsReview": false,
-      "stargazers": 3376,
+      "stargazers": 3379,
       "starredAt": "2026-03-15T02:47:02Z",
       "summary": "按 Lighthouse 和 Core Web Vitals 优化网页质量的 Agent 技能。",
       "tags": [
@@ -3045,7 +3076,7 @@
       "language": "JavaScript",
       "name": "pasky/chrome-cdp-skill",
       "needsReview": false,
-      "stargazers": 3292,
+      "stargazers": 3291,
       "starredAt": "2026-03-15T02:37:22Z",
       "summary": "让 AI Agent 连接你已经打开的 Chrome 标签页。",
       "tags": [
@@ -3065,7 +3096,7 @@
       "language": "TypeScript",
       "name": "JimLiu/baoyu-skills",
       "needsReview": false,
-      "stargazers": 28803,
+      "stargazers": 28824,
       "starredAt": "2026-03-08T05:09:05Z",
       "summary": "供 Claude、Codex 等编程 Agent 使用的技能包。",
       "tags": [
@@ -3091,7 +3122,7 @@
       "language": "Shell",
       "name": "msitarzewski/agency-agents",
       "needsReview": true,
-      "stargazers": 178672,
+      "stargazers": 178957,
       "starredAt": "2026-03-05T15:07:53Z",
       "summary": "一组带人设、流程和交付标准的专业 Agent 角色定义。",
       "tags": [
@@ -3132,7 +3163,7 @@
       "language": "TypeScript",
       "name": "vercel-labs/skills",
       "needsReview": false,
-      "stargazers": 45535,
+      "stargazers": 45694,
       "starredAt": "2026-02-16T10:28:52Z",
       "summary": "用 npx skills 安装和管理 Agent 技能的命令行工具。",
       "tags": [
@@ -3212,7 +3243,7 @@
       "language": "Shell",
       "name": "obra/superpowers",
       "needsReview": false,
-      "stargazers": 345067,
+      "stargazers": 345585,
       "starredAt": "2026-02-01T16:04:16Z",
       "summary": "可落地的 Agent 技能框架与软件开发方法。",
       "tags": [
@@ -3283,7 +3314,7 @@
       "language": "TypeScript",
       "name": "antfu/skills",
       "needsReview": false,
-      "stargazers": 6179,
+      "stargazers": 6178,
       "starredAt": "2026-01-29T01:39:42Z",
       "summary": "Anthony Fu 整理的 Agent 技能合集。",
       "tags": [
@@ -3305,7 +3336,7 @@
       "language": null,
       "name": "awesome-skills/first-principles-skill",
       "needsReview": false,
-      "stargazers": 177,
+      "stargazers": 178,
       "starredAt": "2026-01-21T13:16:29Z",
       "summary": "用第一性原理分析设计并质疑假设的 Claude Code 技能。",
       "tags": [
@@ -3345,7 +3376,7 @@
       "language": "HTML",
       "name": "awesome-skills/code-review-skill",
       "needsReview": false,
-      "stargazers": 2480,
+      "stargazers": 2484,
       "starredAt": "2026-01-21T13:15:09Z",
       "summary": "覆盖多种前端与系统技术栈的 Claude Code 代码审查技能。",
       "tags": [
@@ -3398,7 +3429,7 @@
       "language": "Python",
       "name": "anthropics/skills",
       "needsReview": false,
-      "stargazers": 213184,
+      "stargazers": 213511,
       "starredAt": "2026-01-16T02:47:29Z",
       "summary": "Anthropic 官方公开的 Agent 技能仓库。",
       "tags": [
@@ -3462,7 +3493,7 @@
       "language": "JavaScript",
       "name": "vercel-labs/agent-skills",
       "needsReview": false,
-      "stargazers": 36488,
+      "stargazers": 36520,
       "starredAt": "2026-01-15T02:23:45Z",
       "summary": "Vercel 官方整理的 Agent 技能合集。",
       "tags": [
@@ -3510,7 +3541,7 @@
       "language": "TypeScript",
       "name": "microsoft/playwright-mcp",
       "needsReview": false,
-      "stargazers": 41609,
+      "stargazers": 41654,
       "starredAt": "2025-09-28T15:33:53Z",
       "summary": "供编码 Agent 通过 MCP 调用 Playwright 控制浏览器的服务。",
       "tags": [
@@ -3613,7 +3644,7 @@
       "language": "TypeScript",
       "name": "intellectronica/ruler",
       "needsReview": false,
-      "stargazers": 3032,
+      "stargazers": 3034,
       "starredAt": "2025-08-25T11:25:02Z",
       "summary": "把同一套规则同步应用到多种编码 Agent 的工具。",
       "tags": [
@@ -3645,7 +3676,7 @@
       "language": "TypeScript",
       "name": "upstash/context7",
       "needsReview": false,
-      "stargazers": 67082,
+      "stargazers": 67134,
       "starredAt": "2025-07-21T14:55:03Z",
       "summary": "给编程 Agent 提供最新版本文档的 MCP 服务，避免按过时 API 写代码。",
       "tags": [
@@ -3718,7 +3749,7 @@
       "language": "C++",
       "name": "petergpt/cpp-3d-styles",
       "needsReview": false,
-      "stargazers": 3214,
+      "stargazers": 3288,
       "starredAt": "2026-12-13T14:46:41Z",
       "summary": "C++ 动画风格库，收录约 630 种风格和 15 部短片，可挑镜头并改代码做新场景。",
       "tags": [
@@ -3769,7 +3800,7 @@
       "language": "JavaScript",
       "name": "GordenSun/marble-drop-mv",
       "needsReview": false,
-      "stargazers": 205,
+      "stargazers": 206,
       "starredAt": "2026-12-03T10:35:05Z",
       "summary": "一条命令把歌曲做成小球沿墙弹跳的卡点 MV，歌词逐字上墙。",
       "tags": [
@@ -3811,7 +3842,7 @@
       "language": "Python",
       "name": "JuneYaooo/rea-video",
       "needsReview": false,
-      "stargazers": 22579,
+      "stargazers": 22826,
       "starredAt": "2026-11-20T01:19:18Z",
       "summary": "逐镜头逆向拆解实拍、AI 或代码视频，并说明如何复刻。",
       "tags": [
@@ -3851,7 +3882,7 @@
       "language": "TypeScript",
       "name": "nexu-io/openmotion",
       "needsReview": false,
-      "stargazers": 21284,
+      "stargazers": 21555,
       "starredAt": "2026-11-20T01:04:13Z",
       "summary": "把参考视频做成可编辑动效并导出短视频的开源智能视频工作室。",
       "tags": [
@@ -3894,7 +3925,7 @@
       "language": "Python",
       "name": "lemomo-ai/lemo-animi",
       "needsReview": false,
-      "stargazers": 759,
+      "stargazers": 776,
       "starredAt": "2026-11-18T14:49:28Z",
       "summary": "用 Codex 把一句话做成定格动画短片的智能体技能。",
       "tags": [
@@ -3956,7 +3987,7 @@
       "language": "TypeScript",
       "name": "alexgreensh/anidoodle",
       "needsReview": true,
-      "stargazers": 3449,
+      "stargazers": 3473,
       "starredAt": "2026-11-10T05:20:09Z",
       "summary": "用代码做插画、循环动效、发布片和配乐影片的创意编程技能。",
       "tags": [
@@ -3998,7 +4029,7 @@
       "language": "Python",
       "name": "threerocks/sweety-handdraw-video",
       "needsReview": false,
-      "stargazers": 1419,
+      "stargazers": 1421,
       "starredAt": "2026-11-09T16:33:15Z",
       "summary": "把主题或文章做成手绘讲解视频的制作工具。",
       "tags": [
@@ -4019,7 +4050,7 @@
       "language": "Python",
       "name": "lemomo-ai/lemo-wake",
       "needsReview": false,
-      "stargazers": 487,
+      "stargazers": 488,
       "starredAt": "2026-11-07T00:40:07Z",
       "summary": "把一张静图做成约五秒无缝循环动图的 Claude Code 插件。",
       "tags": [
@@ -4049,7 +4080,7 @@
       "language": "TypeScript",
       "name": "shinyobjectz/raea",
       "needsReview": true,
-      "stargazers": 6929,
+      "stargazers": 7757,
       "starredAt": "2026-11-06T10:48:55Z",
       "summary": "用 React 和 TypeScript 在本地 GPU 上渲染视频、动效、三维和游戏的引擎。",
       "tags": [
@@ -4106,7 +4137,7 @@
       "language": "Python",
       "name": "higgsfield-ai/skills",
       "needsReview": true,
-      "stargazers": 2273,
+      "stargazers": 2311,
       "starredAt": "2026-10-28T01:22:38Z",
       "summary": "Higgsfield 的 skills 仓库，暂无简介。",
       "tags": [
@@ -4156,7 +4187,7 @@
       "language": "JavaScript",
       "name": "tuzhechen2005/opus-video-skills",
       "needsReview": false,
-      "stargazers": 662,
+      "stargazers": 664,
       "starredAt": "2026-10-14T01:23:10Z",
       "summary": "在 Claude Code 里用代码做视频的技能，覆盖手绘和动效字幕。",
       "tags": [
@@ -4191,7 +4222,7 @@
       "language": "JavaScript",
       "name": "lemomo-ai/lemo-opuscar",
       "needsReview": false,
-      "stargazers": 34168,
+      "stargazers": 34450,
       "starredAt": "2026-10-12T09:47:38Z",
       "summary": "用代码做短片的风格工具箱，含 99 种现成风格。",
       "tags": [
@@ -4256,7 +4287,7 @@
       "language": "JavaScript",
       "name": "alchaincyf/huashu-art-motion",
       "needsReview": false,
-      "stargazers": 9237,
+      "stargazers": 9282,
       "starredAt": "2026-10-06T13:59:04Z",
       "summary": "用代码做艺术动画的技能，含多种风格和解说语法。",
       "tags": [
@@ -4290,7 +4321,7 @@
       "language": "TypeScript",
       "name": "Vincentwei1021/video-shotcraft",
       "needsReview": false,
-      "stargazers": 29635,
+      "stargazers": 29840,
       "starredAt": "2026-10-01T13:20:45Z",
       "summary": "给 Claude Code 和 Codex 的产品宣传片技能，含分镜配方、运镜预览和剪映导出。",
       "tags": [
@@ -4327,7 +4358,7 @@
       "language": null,
       "name": "yihui-dev/awesome-opus5-5-videos",
       "needsReview": false,
-      "stargazers": 18253,
+      "stargazers": 18282,
       "starredAt": "2026-09-27T15:50:37Z",
       "summary": "收集 Claude Opus 5.5 做出的爆款视频和对应提示词，并可对照在线重制。",
       "tags": [
@@ -4359,7 +4390,7 @@
       "language": "Python",
       "name": "feitangyuan/onetake",
       "needsReview": false,
-      "stargazers": 5414,
+      "stargazers": 5426,
       "starredAt": "2026-09-27T11:18:20Z",
       "summary": "用编程代理做一镜到底的产品发布片，镜头连续生长并校验连续性。",
       "tags": [
@@ -4388,7 +4419,7 @@
       "language": "Python",
       "name": "op7418/guizang-product-video-skill",
       "needsReview": false,
-      "stargazers": 1047,
+      "stargazers": 1049,
       "starredAt": "2026-09-25T17:30:46Z",
       "summary": "复用真实产品组件，用代码制作软件更新宣传片的技能，含分镜、配乐和渲染。",
       "tags": [
@@ -4421,7 +4452,7 @@
       "language": "Rust",
       "name": "iterative-computer/powermove",
       "needsReview": false,
-      "stargazers": 680,
+      "stargazers": 682,
       "starredAt": "2026-09-20T18:54:51Z",
       "summary": "会按对话就地改写自身的视频编辑器，改动可以撤销。",
       "tags": [
@@ -4440,7 +4471,7 @@
       "language": null,
       "name": "huangbai-AI/post-production-skill",
       "needsReview": false,
-      "stargazers": 285,
+      "stargazers": 284,
       "starredAt": "2026-09-19T14:22:01Z",
       "summary": "用于 AI 视频后期的技能，可生成电影级特效、转场、镜头和合成提示词。",
       "tags": [
@@ -4462,7 +4493,7 @@
       "language": "TypeScript",
       "name": "0xsline/OpenChatCut",
       "needsReview": false,
-      "stargazers": 3864,
+      "stargazers": 3911,
       "starredAt": "2026-09-19T02:32:41Z",
       "summary": "本地优先的对话式 AI 视频编辑器，带多轨时间线、技能接入和 Remotion 渲染。",
       "tags": [
@@ -4505,7 +4536,7 @@
       "language": "TypeScript",
       "name": "JimLiu/baocut",
       "needsReview": false,
-      "stargazers": 2028,
+      "stargazers": 2030,
       "starredAt": "2026-09-19T02:23:34Z",
       "summary": "带可编辑时间线的 AI 视频代理，能转写、字幕、翻译、配音和剪辑。",
       "tags": [
@@ -4534,7 +4565,7 @@
       "language": "TypeScript",
       "name": "hypit-ai/hypit",
       "needsReview": false,
-      "stargazers": 33740,
+      "stargazers": 33818,
       "starredAt": "2026-09-16T15:47:42Z",
       "summary": "用 AI 代理整条复刻爆款视频，可换脸、换词、换素材并批量出片。",
       "tags": [
@@ -4597,7 +4628,7 @@
       "language": "Python",
       "name": "blixvip/MotionClone",
       "needsReview": false,
-      "stargazers": 787,
+      "stargazers": 794,
       "starredAt": "2026-09-14T16:54:20Z",
       "summary": "把参考视频还原成可编辑的 HyperFrames 项目，对照原片并导出 MP4。",
       "tags": [
@@ -4640,7 +4671,7 @@
       "language": "TypeScript",
       "name": "vnve/vnve",
       "needsReview": false,
-      "stargazers": 276,
+      "stargazers": 277,
       "starredAt": "2026-08-24T03:52:28Z",
       "summary": "在浏览器中用 AI 制作视觉小说视频的在线编辑器。",
       "tags": [
@@ -4672,7 +4703,7 @@
       "language": "HTML",
       "name": "gnipbao/story-to-handdrawn-video",
       "needsReview": false,
-      "stargazers": 2647,
+      "stargazers": 2654,
       "starredAt": "2026-08-15T14:12:44Z",
       "summary": "把中文故事或图片做成手绘日记漫画动画的 Agent 技能。",
       "tags": [
@@ -4693,7 +4724,7 @@
       "language": "JavaScript",
       "name": "MartinDelophy/ai-video-editor",
       "needsReview": false,
-      "stargazers": 1093,
+      "stargazers": 1097,
       "starredAt": "2026-07-31T15:27:33Z",
       "summary": "创作者与 AI Agent 共用真实时间线的本地视频编辑器。",
       "tags": [
@@ -4735,7 +4766,7 @@
       "language": "TypeScript",
       "name": "Augani/openreel-video",
       "needsReview": false,
-      "stargazers": 6898,
+      "stargazers": 6912,
       "starredAt": "2026-07-28T07:15:20Z",
       "summary": "完全在浏览器中运行的开源视频编辑器，可作为 CapCut 的替代。",
       "tags": [
@@ -4781,7 +4812,7 @@
       "language": "Python",
       "name": "Agents365-ai/video-podcast-maker",
       "needsReview": false,
-      "stargazers": 1767,
+      "stargazers": 1769,
       "starredAt": "2026-06-03T05:49:33Z",
       "summary": "给编程 Agent 用的技能，把主题做成带旁白的 4K 视频。",
       "tags": [
@@ -4816,7 +4847,7 @@
       "language": "TypeScript",
       "name": "YouMind-OpenLab/awesome-seedance-2-prompts",
       "needsReview": false,
-      "stargazers": 2322,
+      "stargazers": 2323,
       "starredAt": "2026-05-17T03:30:21Z",
       "summary": "两千多条 Seedance 2.0 视频生成提示词的精选合集。",
       "tags": [
@@ -4848,7 +4879,7 @@
       "language": "TypeScript",
       "name": "heygen-com/hyperframes",
       "needsReview": false,
-      "stargazers": 115671,
+      "stargazers": 116354,
       "starredAt": "2026-04-18T03:21:12Z",
       "summary": "开源 AI 视频编辑器，按描述生成可逐帧修改的视频项目。",
       "tags": [
@@ -4891,7 +4922,7 @@
       "language": "TypeScript",
       "name": "UllrAI/CineGen-ShortDrama",
       "needsReview": false,
-      "stargazers": 604,
+      "stargazers": 606,
       "starredAt": "2026-03-21T07:57:22Z",
       "summary": "开源 AI 漫剧与短剧生成系统，覆盖动漫、分镜和动态漫。",
       "tags": [
@@ -4959,7 +4990,7 @@
       "language": "Python",
       "name": "harry0703/MoneyPrinterTurbo",
       "needsReview": false,
-      "stargazers": 151175,
+      "stargazers": 151323,
       "starredAt": "2026-03-21T07:36:40Z",
       "summary": "按主题或关键词，用 AI 工作流自动生成高清短视频。",
       "tags": [
@@ -5025,7 +5056,7 @@
       "language": "TypeScript",
       "name": "waooAI/waoowaoo",
       "needsReview": false,
-      "stargazers": 15145,
+      "stargazers": 15147,
       "starredAt": "2026-03-02T05:59:17Z",
       "summary": "覆盖分镜到成片的工业级 AI 影视生产平台。",
       "tags": [
@@ -5152,7 +5183,7 @@
       "language": "JavaScript",
       "name": "tt-a1i/html-canvas",
       "needsReview": true,
-      "stargazers": 325,
+      "stargazers": 347,
       "starredAt": "2026-12-19T12:39:36Z",
       "summary": "在本地画布上对比交互式 HTML 原型，并把钉选反馈交给编程 Agent。",
       "tags": [
@@ -5189,7 +5220,7 @@
       "language": "HTML",
       "name": "cathrynlavery/diagram-design",
       "needsReview": false,
-      "stargazers": 84535,
+      "stargazers": 84718,
       "starredAt": "2026-12-17T12:33:47Z",
       "summary": "面向多种编程 Agent 的图表设计技能，覆盖 54 种图，输出无阴影的独立 HTML 与 SVG。",
       "tags": [
@@ -5219,7 +5250,7 @@
       "language": "HTML",
       "name": "Snailclimb/xg-tech-diagrams",
       "needsReview": false,
-      "stargazers": 161,
+      "stargazers": 163,
       "starredAt": "2026-12-17T10:16:51Z",
       "summary": "两个给技术文章配图的 Agent Skill，可调用多种绘图模型，并生成可编辑的 draw.io 流程图。",
       "tags": [
@@ -5240,7 +5271,7 @@
       "language": "JavaScript",
       "name": "xikhar/papercraft",
       "needsReview": true,
-      "stargazers": 5380,
+      "stargazers": 5492,
       "starredAt": "2026-12-10T09:29:28Z",
       "summary": "编程 Agent 技能，用手工立体纸艺风格做游戏、互动场景、网页和动画。",
       "tags": [
@@ -5293,7 +5324,7 @@
       "language": "TypeScript",
       "name": "google-labs-code/design.md",
       "needsReview": false,
-      "stargazers": 30322,
+      "stargazers": 30352,
       "starredAt": "2026-12-05T12:42:55Z",
       "summary": "给编程 Agent 用的设计系统格式，用 DESIGN.md 持续描述一套视觉规范。",
       "tags": [
@@ -5481,7 +5512,7 @@
       "language": "CSS",
       "name": "Nutlope/hallmark",
       "needsReview": false,
-      "stargazers": 73437,
+      "stargazers": 73655,
       "starredAt": "2026-11-21T01:31:05Z",
       "summary": "给 Claude Code、Cursor 和 Codex 用的反 AI 俗套设计技能。",
       "tags": [
@@ -5502,7 +5533,7 @@
       "language": "TypeScript",
       "name": "google-labs-code/stitch-skills",
       "needsReview": true,
-      "stargazers": 19123,
+      "stargazers": 19159,
       "starredAt": "2026-11-19T01:05:35Z",
       "summary": "配合 Stitch MCP 的智能体技能库，供编程智能体做界面设计。",
       "tags": [
@@ -5565,7 +5596,7 @@
       "language": "TypeScript",
       "name": "guanmo-ai/design-style",
       "needsReview": true,
-      "stargazers": 739,
+      "stargazers": 741,
       "starredAt": "2026-11-07T00:51:51Z",
       "summary": "按天发布设计风格、动效短片、风格图和可编辑源码的合集。",
       "tags": [
@@ -5608,7 +5639,7 @@
       "language": "JavaScript",
       "name": "heydamir/unslop",
       "needsReview": false,
-      "stargazers": 34837,
+      "stargazers": 35234,
       "starredAt": "2026-11-01T12:21:53Z",
       "summary": "把 AI 味界面改成有设计感界面的 Claude 技能。",
       "tags": [
@@ -5657,7 +5688,7 @@
       "language": "HTML",
       "name": "yang0/handraw-style",
       "needsReview": false,
-      "stargazers": 9082,
+      "stargazers": 9100,
       "starredAt": "2026-10-31T17:02:24Z",
       "summary": "手绘风格画廊，附带中英双语提示词的技能。",
       "tags": [
@@ -5678,7 +5709,7 @@
       "language": "Python",
       "name": "elayadesign/ai-design-skills",
       "needsReview": false,
-      "stargazers": 18024,
+      "stargazers": 18056,
       "starredAt": "2026-10-25T17:11:35Z",
       "summary": "给 AI 使用的设计技能集合。",
       "tags": [
@@ -5698,7 +5729,7 @@
       "language": "HTML",
       "name": "kaankiziltug/logo-design-skill",
       "needsReview": false,
-      "stargazers": 10206,
+      "stargazers": 10321,
       "starredAt": "2026-10-07T10:22:54Z",
       "summary": "面向各编程 Agent 的 Logo 设计技能与参考库。",
       "tags": [
@@ -5728,7 +5759,7 @@
       "language": "TypeScript",
       "name": "open-pencil/open-pencil",
       "needsReview": false,
-      "stargazers": 11686,
+      "stargazers": 11773,
       "starredAt": "2026-07-24T04:56:01Z",
       "summary": "开源的 AI 原生设计编辑器，可作为 Figma 的替代品。",
       "tags": [
@@ -5760,7 +5791,7 @@
       "language": "Python",
       "name": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
       "needsReview": false,
-      "stargazers": 17483,
+      "stargazers": 17484,
       "starredAt": "2026-04-28T17:34:31Z",
       "summary": "GPT-Image-2 的接口说明和图像生成提示词合集。",
       "tags": [
@@ -5802,7 +5833,7 @@
       "language": "TypeScript",
       "name": "YouMind-OpenLab/awesome-gpt-image-2",
       "needsReview": false,
-      "stargazers": 10429,
+      "stargazers": 10432,
       "starredAt": "2026-04-24T17:05:30Z",
       "summary": "每日更新的 GPT Image 2 提示词库，收录两千多条带预览的多语言提示词。",
       "tags": [
@@ -5841,7 +5872,7 @@
       "language": "JavaScript",
       "name": "joeseesun/qiaomu-design",
       "needsReview": false,
-      "stargazers": 712,
+      "stargazers": 713,
       "starredAt": "2026-04-09T15:47:53Z",
       "summary": "给 Claude Code 的设计顾问技能，覆盖去 AI 味界面和真实站点设计系统。",
       "tags": [
@@ -5869,7 +5900,7 @@
       "language": null,
       "name": "VoltAgent/awesome-design-md",
       "needsReview": false,
-      "stargazers": 147932,
+      "stargazers": 148770,
       "starredAt": "2026-04-06T06:52:25Z",
       "summary": "汇总知名品牌 DESIGN.md，让编程 Agent 按同一设计系统生成界面。",
       "tags": [
@@ -5900,7 +5931,7 @@
       "language": "TypeScript",
       "name": "Nutlope/logocreator",
       "needsReview": false,
-      "stargazers": 9049,
+      "stargazers": 9048,
       "starredAt": "2026-03-23T15:22:28Z",
       "summary": "用 Flux 模型免费生成 Logo 的开源应用。",
       "tags": [
@@ -5959,7 +5990,7 @@
       "language": "Rust",
       "name": "pbakaus/impeccable",
       "needsReview": false,
-      "stargazers": 132205,
+      "stargazers": 132996,
       "starredAt": "2026-03-11T16:27:27Z",
       "summary": "给编程 Agent 的设计词汇技能，用来打磨界面并发现 AI 味。",
       "tags": [
@@ -6005,7 +6036,7 @@
       "language": "Python",
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "needsReview": false,
-      "stargazers": 174794,
+      "stargazers": 175774,
       "starredAt": "2026-01-07T09:45:59Z",
       "summary": "为多平台界面提供专业 UI/UX 设计判断的 AI 技能。",
       "tags": [
@@ -6157,7 +6188,7 @@
       "language": "TypeScript",
       "name": "made-in-common/icones",
       "needsReview": false,
-      "stargazers": 7691,
+      "stargazers": 7692,
       "starredAt": "2026-12-11T09:06:45Z",
       "summary": "基于 Iconify 的图标浏览器，用 Vue 3 做即时搜索，方便查找大量图标集。",
       "tags": [
@@ -6217,7 +6248,7 @@
       "language": "TypeScript",
       "name": "bilalgursen/liquid-glass",
       "needsReview": false,
-      "stargazers": 8328,
+      "stargazers": 8392,
       "starredAt": "2026-12-07T01:31:26Z",
       "summary": "React 玻璃控件库，按钮、开关和滑块都是带弹簧物理的 WebGL 折射镜头。",
       "tags": [
@@ -6243,7 +6274,7 @@
       "language": "TypeScript",
       "name": "crisjavr/reactdrops",
       "needsReview": true,
-      "stargazers": 327,
+      "stargazers": 328,
       "starredAt": "2026-12-06T13:44:26Z",
       "summary": "无简介的 TypeScript 仓库，名称像 React 前端组件库。",
       "tags": [
@@ -6294,7 +6325,7 @@
       "language": "GLSL",
       "name": "gl-transitions/gl-transitions",
       "needsReview": false,
-      "stargazers": 2329,
+      "stargazers": 2331,
       "starredAt": "2026-11-18T08:09:18Z",
       "summary": "用 GLSL 编写的开源 WebGL 转场效果集合。",
       "tags": [
@@ -6320,7 +6351,7 @@
       "language": "JavaScript",
       "name": "finktheartist/rubber-hose-ui",
       "needsReview": false,
-      "stargazers": 277,
+      "stargazers": 279,
       "starredAt": "2026-11-17T16:21:49Z",
       "summary": "把常见界面控件画成橡皮管卡通角色的无依赖前端组件。",
       "tags": [
@@ -6341,7 +6372,7 @@
       "language": "TypeScript",
       "name": "vercel-labs/ui",
       "needsReview": false,
-      "stargazers": 9325,
+      "stargazers": 9347,
       "starredAt": "2026-11-13T13:51:08Z",
       "summary": "供智能体构建下一代界面的无头行为与组件库。",
       "tags": [
@@ -6381,7 +6412,7 @@
       "language": "TypeScript",
       "name": "kevintngo/looseleaf",
       "needsReview": false,
-      "stargazers": 907,
+      "stargazers": 922,
       "starredAt": "2026-11-07T00:43:45Z",
       "summary": "手绘纸感、可访问的 React 组件库，兼容 shadcn 注册表。",
       "tags": [
@@ -6402,7 +6433,7 @@
       "language": "TypeScript",
       "name": "benjitaylor/agentation",
       "needsReview": true,
-      "stargazers": 5756,
+      "stargazers": 5764,
       "starredAt": "2026-09-23T16:46:57Z",
       "summary": "嵌在页面上的可视化反馈工具，把界面批注交给编程代理。",
       "tags": [
@@ -6428,7 +6459,7 @@
       "language": "JavaScript",
       "name": "mozilla/pdf.js",
       "needsReview": false,
-      "stargazers": 54329,
+      "stargazers": 54332,
       "starredAt": "2026-09-15T13:58:29Z",
       "summary": "用 JavaScript 在浏览器中解析和渲染 PDF 的阅读器库。",
       "tags": [
@@ -6448,7 +6479,7 @@
       "language": "JavaScript",
       "name": "quickdrawjs/quickdraw",
       "needsReview": false,
-      "stargazers": 680,
+      "stargazers": 692,
       "starredAt": "2026-08-07T09:37:39Z",
       "summary": "开源无限画布白板 SDK，支持 React、React Native 和原生 JS。",
       "tags": [
@@ -6489,7 +6520,7 @@
       "language": "TypeScript",
       "name": "guillermolg00/morphicons",
       "needsReview": false,
-      "stargazers": 3341,
+      "stargazers": 3342,
       "starredAt": "2026-08-06T02:59:55Z",
       "summary": "让描边图标以弹簧动画互相形变的轻量前端库。",
       "tags": [
@@ -6613,7 +6644,7 @@
       "language": "TypeScript",
       "name": "chenglou/pretext",
       "needsReview": false,
-      "stargazers": 51249,
+      "stargazers": 51251,
       "starredAt": "2026-03-30T05:54:18Z",
       "summary": "高速文本测量与排版库，处理断行、遮挡和虚拟化。",
       "tags": [
@@ -6696,7 +6727,7 @@
       "language": "TypeScript",
       "name": "shuding/nextra",
       "needsReview": false,
-      "stargazers": 13952,
+      "stargazers": 13953,
       "starredAt": "2026-03-14T14:53:25Z",
       "summary": "基于 Next.js 的文档站与静态站点生成框架。",
       "tags": [
@@ -6724,7 +6755,7 @@
       "language": "TypeScript",
       "name": "t3-oss/create-t3-turbo",
       "needsReview": false,
-      "stargazers": 6113,
+      "stargazers": 6114,
       "starredAt": "2026-03-01T11:05:29Z",
       "summary": "结合 T3 技术栈与 Expo 的 Web 和 React Native 起始模板。",
       "tags": [
@@ -6845,7 +6876,7 @@
       "language": "TypeScript",
       "name": "formkit/auto-animate",
       "needsReview": false,
-      "stargazers": 14038,
+      "stargazers": 14039,
       "starredAt": "2026-01-30T16:22:11Z",
       "summary": "为网页应用零配置添加平滑过渡动画的库。",
       "tags": [
@@ -6873,7 +6904,7 @@
       "language": "TypeScript",
       "name": "puckeditor/puck",
       "needsReview": false,
-      "stargazers": 13913,
+      "stargazers": 13915,
       "starredAt": "2026-01-17T15:01:27Z",
       "summary": "用拖拽搭建页面的 React 可视化编辑器。",
       "tags": [
@@ -6905,7 +6936,7 @@
       "language": "TypeScript",
       "name": "embedpdf/embed-pdf-viewer",
       "needsReview": false,
-      "stargazers": 4743,
+      "stargazers": 4742,
       "starredAt": "2026-01-09T01:20:27Z",
       "summary": "可嵌入任意 JavaScript 项目的 PDF 查看器。",
       "tags": [
@@ -6985,7 +7016,7 @@
       "language": "TypeScript",
       "name": "crashmax-dev/fireworks-js",
       "needsReview": false,
-      "stargazers": 1391,
+      "stargazers": 1392,
       "starredAt": "2025-12-26T09:17:04Z",
       "summary": "可在 React、Vue 等多种框架中使用的网页烟花动画库。",
       "tags": [
@@ -7026,7 +7057,7 @@
       "language": "JavaScript",
       "name": "chokcoco/iCSS",
       "needsReview": false,
-      "stargazers": 20595,
+      "stargazers": 20596,
       "starredAt": "2025-12-23T15:55:09Z",
       "summary": "汇集 CSS 技巧与视觉效果示例的样式合集。",
       "tags": [
@@ -7049,7 +7080,7 @@
       "language": "TypeScript",
       "name": "vercel/swr",
       "needsReview": false,
-      "stargazers": 32504,
+      "stargazers": 32507,
       "starredAt": "2025-12-22T13:00:39Z",
       "summary": "用 React Hooks 做数据请求、缓存和重新验证。",
       "tags": [
@@ -7084,7 +7115,7 @@
       "language": "TypeScript",
       "name": "arhamkhnz/next-shadcn-admin-dashboard",
       "needsReview": false,
-      "stargazers": 3442,
+      "stargazers": 3444,
       "starredAt": "2025-12-14T14:59:52Z",
       "summary": "使用 Next.js 和 shadcn 搭建的管理后台模板。",
       "tags": [
@@ -7118,7 +7149,7 @@
       "language": "TypeScript",
       "name": "TanStack/table",
       "needsReview": false,
-      "stargazers": 28916,
+      "stargazers": 28922,
       "starredAt": "2025-12-09T16:21:35Z",
       "summary": "为 React、Vue 等框架提供表格和数据网格的无头组件库。",
       "tags": [
@@ -7241,7 +7272,7 @@
       "language": "TypeScript",
       "name": "vercel/ai-elements",
       "needsReview": false,
-      "stargazers": 2556,
+      "stargazers": 2559,
       "starredAt": "2025-11-10T02:30:07Z",
       "summary": "基于 shadcn/ui、用来更快搭建 AI 应用界面的组件库。",
       "tags": [
@@ -7430,7 +7461,7 @@
       "language": "TypeScript",
       "name": "Jonghakseo/chrome-extension-boilerplate-react-vite",
       "needsReview": false,
-      "stargazers": 4883,
+      "stargazers": 4881,
       "starredAt": "2025-09-27T12:59:14Z",
       "summary": "使用 React、Vite 与 TypeScript 开发 Chrome 扩展的起始模板。",
       "tags": [
@@ -7452,7 +7483,7 @@
       "language": "TypeScript",
       "name": "mdx-editor/editor",
       "needsReview": false,
-      "stargazers": 3744,
+      "stargazers": 3742,
       "starredAt": "2025-09-19T01:39:39Z",
       "summary": "可嵌入页面的 React Markdown 富文本编辑器组件。",
       "tags": [
@@ -7586,7 +7617,7 @@
       "language": "TypeScript",
       "name": "vercel/streamdown",
       "needsReview": false,
-      "stargazers": 5836,
+      "stargazers": 5838,
       "starredAt": "2025-08-20T05:37:22Z",
       "summary": "可替换 react-markdown 的 React 库，专门渲染 AI 的流式 Markdown。",
       "tags": [
@@ -7883,7 +7914,7 @@
       "language": "JavaScript",
       "name": "DavidHDev/react-bits",
       "needsReview": false,
-      "stargazers": 55287,
+      "stargazers": 55456,
       "starredAt": "2025-01-20T05:50:25Z",
       "summary": "大量可定制的动画与交互 React 组件库。",
       "tags": [
@@ -7970,7 +8001,7 @@
       "language": "TypeScript",
       "name": "davidjerleke/embla-carousel",
       "needsReview": false,
-      "stargazers": 8721,
+      "stargazers": 8724,
       "starredAt": "2024-08-28T13:59:08Z",
       "summary": "轻量、滑动顺滑的轮播组件库，支持多种前端框架。",
       "tags": [
@@ -8049,7 +8080,7 @@
       "language": "TypeScript",
       "name": "markmap/markmap",
       "needsReview": false,
-      "stargazers": 13438,
+      "stargazers": 13440,
       "starredAt": "2024-08-16T01:12:44Z",
       "summary": "用纯文本生成思维导图的 TypeScript 库。",
       "tags": [
@@ -8094,7 +8125,7 @@
       "language": "TypeScript",
       "name": "pmndrs/zustand",
       "needsReview": false,
-      "stargazers": 59176,
+      "stargazers": 59164,
       "starredAt": "2024-08-15T01:52:07Z",
       "summary": "React 的轻量状态管理库。",
       "tags": [
@@ -8158,7 +8189,7 @@
       "language": "TypeScript",
       "name": "bubkoo/html-to-image",
       "needsReview": false,
-      "stargazers": 7282,
+      "stargazers": 7283,
       "starredAt": "2024-08-14T08:28:52Z",
       "summary": "把 DOM 节点通过 canvas 和 SVG 导出成图片的库。",
       "tags": [
@@ -8235,7 +8266,7 @@
       "language": "TypeScript",
       "name": "t3-oss/create-t3-app",
       "needsReview": false,
-      "stargazers": 29293,
+      "stargazers": 29296,
       "starredAt": "2024-08-03T16:23:53Z",
       "summary": "用于创建类型安全 Next.js 全栈应用的脚手架。",
       "tags": [
@@ -8319,7 +8350,7 @@
       "language": "JavaScript",
       "name": "michalsnik/aos",
       "needsReview": false,
-      "stargazers": 28049,
+      "stargazers": 28050,
       "starredAt": "2024-02-02T07:27:24Z",
       "summary": "滚动进入可视区域时触发动画的前端库。",
       "tags": [
@@ -8451,7 +8482,7 @@
       "language": "TypeScript",
       "name": "steven-tey/novel",
       "needsReview": false,
-      "stargazers": 16472,
+      "stargazers": 16471,
       "starredAt": "2023-06-27T03:30:38Z",
       "summary": "带 AI 自动补全的 Notion 风格所见即所得编辑器。",
       "tags": [
@@ -8619,7 +8650,7 @@
       "language": "Vue",
       "name": "PanJiaChen/vue-element-admin",
       "needsReview": false,
-      "stargazers": 90014,
+      "stargazers": 90010,
       "starredAt": "2020-07-22T09:50:18Z",
       "summary": "基于 Vue 和 Element UI 的中后台管理系统模板。",
       "tags": [
@@ -8681,7 +8712,7 @@
       "language": "Rust",
       "name": "gitkb/meta",
       "needsReview": true,
-      "stargazers": 2607,
+      "stargazers": 2609,
       "starredAt": "2026-12-12T02:35:39Z",
       "summary": "多仓库管理工具，让多仓库架构用起来像 monorepo，又避开单体仓库的缺点。",
       "tags": [
@@ -8716,7 +8747,7 @@
       "language": "Rust",
       "name": "zed-industries/zed",
       "needsReview": false,
-      "stargazers": 97756,
+      "stargazers": 97835,
       "starredAt": "2026-12-05T04:50:52Z",
       "summary": "Atom 与 Tree-sitter 团队做的高性能多人协作代码编辑器。",
       "tags": [
@@ -8741,7 +8772,7 @@
       "language": "C#",
       "name": "sourcegit-org/sourcegit",
       "needsReview": false,
-      "stargazers": 6931,
+      "stargazers": 6947,
       "starredAt": "2026-12-05T04:11:59Z",
       "summary": "跨平台 Git 图形客户端，支持 Windows、macOS 和 Linux。",
       "tags": [
@@ -8766,7 +8797,7 @@
       "language": "TypeScript",
       "name": "google/three-live",
       "needsReview": false,
-      "stargazers": 663,
+      "stargazers": 667,
       "starredAt": "2026-11-16T03:16:59Z",
       "summary": "面向安卓、苹果和网页的原生三维与 CAD 运行时及即时编译器。",
       "tags": [
@@ -8800,7 +8831,7 @@
       "language": "Rust",
       "name": "expo/exact",
       "needsReview": false,
-      "stargazers": 6527,
+      "stargazers": 6545,
       "starredAt": "2026-11-13T16:54:20Z",
       "summary": "一次编写即可在网页、macOS、iOS 和 Linux 上原生运行的应用框架。",
       "tags": [
@@ -8835,7 +8866,7 @@
       "language": "Haxe",
       "name": "deepnight/ldtk",
       "needsReview": false,
-      "stargazers": 5243,
+      "stargazers": 5247,
       "starredAt": "2026-11-11T00:52:52Z",
       "summary": "轻量高效的二维游戏关卡编辑器。",
       "tags": [
@@ -8863,7 +8894,7 @@
       "language": "Rust",
       "name": "loro-dev/loro",
       "needsReview": false,
-      "stargazers": 6394,
+      "stargazers": 6398,
       "starredAt": "2026-10-08T09:56:36Z",
       "summary": "用 CRDT 让 JSON 数据支持协作编辑和版本管理。",
       "tags": [
@@ -8892,7 +8923,7 @@
       "language": "TypeScript",
       "name": "rocicorp/mono",
       "needsReview": true,
-      "stargazers": 3475,
+      "stargazers": 3476,
       "starredAt": "2026-09-17T12:56:20Z",
       "summary": "以近乎零延迟查询为卖点的 TypeScript 代码仓库。",
       "tags": [
@@ -8913,7 +8944,7 @@
       "language": "TypeScript",
       "name": "wxt-dev/wxt",
       "needsReview": false,
-      "stargazers": 10890,
+      "stargazers": 10892,
       "starredAt": "2026-09-15T12:24:05Z",
       "summary": "开发浏览器扩展的框架，自带开发服务器和热更新。",
       "tags": [
@@ -8940,7 +8971,7 @@
       "language": "JavaScript",
       "name": "yjs/yjs",
       "needsReview": false,
-      "stargazers": 23234,
+      "stargazers": 23236,
       "starredAt": "2026-09-14T09:46:32Z",
       "summary": "基于 CRDT 的共享数据类型库，用来构建可离线的实时协同软件。",
       "tags": [
@@ -8972,7 +9003,7 @@
       "language": "Rust",
       "name": "zvec-ai/zvec-grep",
       "needsReview": true,
-      "stargazers": 4459,
+      "stargazers": 4466,
       "starredAt": "2026-09-04T01:19:56Z",
       "summary": "给人和 AI 代理用的本地工作区搜索，支持全文与向量检索。",
       "tags": [
@@ -9005,7 +9036,7 @@
       "language": "TypeScript",
       "name": "vercel-labs/vgpu",
       "needsReview": true,
-      "stargazers": 2996,
+      "stargazers": 3000,
       "starredAt": "2026-09-03T08:39:41Z",
       "summary": "跨运行时的 WebGPU 库，覆盖着色器、三维场景、张量和数学可视化。",
       "tags": [
@@ -9027,7 +9058,7 @@
       "language": "Rust",
       "name": "firecrawl/anydoc",
       "needsReview": false,
-      "stargazers": 24115,
+      "stargazers": 24126,
       "starredAt": "2026-08-22T03:33:27Z",
       "summary": "把 Word、PPT、Excel、PDF 等文档转成 Markdown 的 Rust 库。",
       "tags": [
@@ -9048,7 +9079,7 @@
       "language": "TypeScript",
       "name": "rrweb-io/rrweb",
       "needsReview": false,
-      "stargazers": 20585,
+      "stargazers": 20591,
       "starredAt": "2026-08-06T08:35:17Z",
       "summary": "用于录制并回放网页操作的会话回放库。",
       "tags": [
@@ -9074,7 +9105,7 @@
       "language": "Go",
       "name": "alibaba/open-code-review",
       "needsReview": false,
-      "stargazers": 62262,
+      "stargazers": 62339,
       "starredAt": "2026-07-28T08:17:48Z",
       "summary": "用确定性检查加 LLM 做行级评论的代码审查工具。",
       "tags": [
@@ -9168,7 +9199,7 @@
       "language": "TypeScript",
       "name": "made-in-common/taze",
       "needsReview": false,
-      "stargazers": 4316,
+      "stargazers": 4315,
       "starredAt": "2026-06-01T03:00:19Z",
       "summary": "检查并更新项目依赖的现代命令行工具。",
       "tags": [
@@ -9215,7 +9246,7 @@
       "language": "Rust",
       "name": "ajeetdsouza/zoxide",
       "needsReview": false,
-      "stargazers": 41330,
+      "stargazers": 41343,
       "starredAt": "2026-04-22T02:55:12Z",
       "summary": "支持多种 Shell 的智能目录跳转命令，用来更快地切换路径。",
       "tags": [
@@ -9257,7 +9288,7 @@
       "language": "Rust",
       "name": "tauri-apps/tauri",
       "needsReview": false,
-      "stargazers": 114333,
+      "stargazers": 114358,
       "starredAt": "2026-04-18T14:48:14Z",
       "summary": "用 Web 前端构建更小、更快、更安全的桌面和移动应用框架。",
       "tags": [
@@ -9289,7 +9320,7 @@
       "language": "Rust",
       "name": "starship/starship",
       "needsReview": false,
-      "stargazers": 61466,
+      "stargazers": 61490,
       "starredAt": "2026-04-15T02:07:58Z",
       "summary": "适用于多种 Shell 的轻量、快速、可高度定制的命令行提示符。",
       "tags": [
@@ -9323,7 +9354,7 @@
       "language": "Go",
       "name": "larksuite/cli",
       "needsReview": false,
-      "stargazers": 18513,
+      "stargazers": 18525,
       "starredAt": "2026-03-28T15:02:01Z",
       "summary": "飞书官方命令行工具，覆盖消息、文档、表格等，并附带一批 Agent Skill。",
       "tags": [
@@ -9344,7 +9375,7 @@
       "language": "Rust",
       "name": "wezterm/wezterm",
       "needsReview": false,
-      "stargazers": 30132,
+      "stargazers": 30161,
       "starredAt": "2026-03-18T02:29:42Z",
       "summary": "用 Rust 编写的 GPU 加速跨平台终端模拟器。",
       "tags": [
@@ -9371,7 +9402,7 @@
       "language": "Zig",
       "name": "ghostty-org/ghostty",
       "needsReview": false,
-      "stargazers": 65527,
+      "stargazers": 65573,
       "starredAt": "2026-03-18T02:09:29Z",
       "summary": "采用原生界面和 GPU 加速的跨平台终端模拟器。",
       "tags": [
@@ -9416,7 +9447,7 @@
       "language": "TypeScript",
       "name": "rahuldkjain/github-profile-readme-generator",
       "needsReview": false,
-      "stargazers": 24512,
+      "stargazers": 24509,
       "starredAt": "2026-02-17T10:43:37Z",
       "summary": "用简洁网页生成带统计组件的 GitHub 个人主页 README。",
       "tags": [
@@ -9445,7 +9476,7 @@
       "language": "JavaScript",
       "name": "anuraghazra/github-readme-stats",
       "needsReview": false,
-      "stargazers": 79843,
+      "stargazers": 79840,
       "starredAt": "2026-02-17T10:23:44Z",
       "summary": "为 GitHub README 动态生成统计图的服务。",
       "tags": [
@@ -9472,7 +9503,7 @@
       "language": "TypeScript",
       "name": "middleapi/orpc",
       "needsReview": false,
-      "stargazers": 5852,
+      "stargazers": 5855,
       "starredAt": "2026-02-09T12:58:22Z",
       "summary": "用 TypeScript 编写端到端类型安全 API 的 RPC 库。",
       "tags": [
@@ -9544,7 +9575,7 @@
       "language": "TypeScript",
       "name": "supabase/supabase",
       "needsReview": false,
-      "stargazers": 116569,
+      "stargazers": 116604,
       "starredAt": "2026-02-05T14:52:19Z",
       "summary": "提供 Postgres 数据库、认证和实时能力的后端开发平台。",
       "tags": [
@@ -9616,7 +9647,7 @@
       "language": "TypeScript",
       "name": "Rich-Harris/degit",
       "needsReview": false,
-      "stargazers": 7970,
+      "stargazers": 7971,
       "starredAt": "2026-01-15T15:24:15Z",
       "summary": "直接拉取仓库做项目脚手架的命令行工具。",
       "tags": [
@@ -9783,7 +9814,7 @@
       "language": "TypeScript",
       "name": "better-auth/better-auth",
       "needsReview": false,
-      "stargazers": 31251,
+      "stargazers": 31262,
       "starredAt": "2025-12-17T01:21:07Z",
       "summary": "支持多种登录协议的 TypeScript 认证框架。",
       "tags": [
@@ -9813,7 +9844,7 @@
       "language": "JavaScript",
       "name": "jsdom/jsdom",
       "needsReview": false,
-      "stargazers": 21790,
+      "stargazers": 21792,
       "starredAt": "2025-12-04T15:32:33Z",
       "summary": "在 Node.js 里实现浏览器 DOM 等 Web 标准的库。",
       "tags": [
@@ -9840,7 +9871,7 @@
       "language": "TypeScript",
       "name": "ReactiveX/rxjs",
       "needsReview": false,
-      "stargazers": 31758,
+      "stargazers": 31750,
       "starredAt": "2025-12-01T15:29:43Z",
       "summary": "面向 JavaScript 的响应式编程库，用可观察序列处理异步数据。",
       "tags": [
@@ -9864,7 +9895,7 @@
       "language": "TypeScript",
       "name": "toss/es-toolkit",
       "needsReview": false,
-      "stargazers": 11424,
+      "stargazers": 11428,
       "starredAt": "2025-10-31T12:16:26Z",
       "summary": "比 lodash 更快、体积更小的现代 JavaScript 工具库。",
       "tags": [
@@ -9884,7 +9915,7 @@
       "language": "TypeScript",
       "name": "openreplay/openreplay",
       "needsReview": false,
-      "stargazers": 13347,
+      "stargazers": 13352,
       "starredAt": "2025-10-31T09:12:13Z",
       "summary": "可自托管的会话回放、协同浏览和产品分析平台。",
       "tags": [
@@ -9987,7 +10018,7 @@
       "language": "TypeScript",
       "name": "rolldown/tsdown",
       "needsReview": false,
-      "stargazers": 4394,
+      "stargazers": 4396,
       "starredAt": "2025-09-29T13:15:29Z",
       "summary": "基于 Rolldown、面向库开发的 TypeScript 打包工具。",
       "tags": [
@@ -10014,7 +10045,7 @@
       "language": "Rust",
       "name": "rolldown/rolldown",
       "needsReview": false,
-      "stargazers": 14196,
+      "stargazers": 14201,
       "starredAt": "2025-09-29T13:14:55Z",
       "summary": "用 Rust 编写、API 兼容 Rollup 的 JavaScript 与 TypeScript 快速打包器。",
       "tags": [
@@ -10095,7 +10126,7 @@
       "language": "TypeScript",
       "name": "mattpocock/ts-reset",
       "needsReview": false,
-      "stargazers": 8661,
+      "stargazers": 8660,
       "starredAt": "2025-03-21T02:29:41Z",
       "summary": "改善常见 JavaScript API 类型定义的 TypeScript 重置库。",
       "tags": [
@@ -10159,7 +10190,7 @@
       "language": "TypeScript",
       "name": "sindresorhus/type-fest",
       "needsReview": false,
-      "stargazers": 17583,
+      "stargazers": 17586,
       "starredAt": "2025-02-20T01:32:27Z",
       "summary": "汇集常用 TypeScript 类型定义的工具类型库。",
       "tags": [
@@ -10206,7 +10237,7 @@
       "language": "TypeScript",
       "name": "DoneDeal0/superdiff",
       "needsReview": false,
-      "stargazers": 1140,
+      "stargazers": 1139,
       "starredAt": "2025-02-10T03:33:29Z",
       "summary": "为数组、对象、代码和文本提供可读差异对比的 TypeScript 库。",
       "tags": [
@@ -10285,7 +10316,7 @@
       "language": "JavaScript",
       "name": "html-to-text/node-html-to-text",
       "needsReview": false,
-      "stargazers": 1764,
+      "stargazers": 1765,
       "starredAt": "2024-11-04T01:28:17Z",
       "summary": "把 HTML 转成纯文本的 Node.js 转换库。",
       "tags": [
@@ -10442,7 +10473,7 @@
       "language": "JavaScript",
       "name": "krisk/Fuse",
       "needsReview": false,
-      "stargazers": 20570,
+      "stargazers": 20572,
       "starredAt": "2024-03-07T01:42:07Z",
       "summary": "JavaScript 轻量模糊搜索库。",
       "tags": [
@@ -10467,7 +10498,7 @@
       "language": "Shell",
       "name": "ohmyzsh/ohmyzsh",
       "needsReview": false,
-      "stargazers": 191784,
+      "stargazers": 191816,
       "starredAt": "2023-07-09T14:50:27Z",
       "summary": "管理 zsh 配置、插件和主题的社区框架。",
       "tags": [
@@ -10553,7 +10584,7 @@
       "language": "JavaScript",
       "name": "openai/plugins",
       "needsReview": true,
-      "stargazers": 13449,
+      "stargazers": 13553,
       "starredAt": "2026-12-15T08:59:22Z",
       "summary": "OpenAI 的插件示例仓库，用来给 ChatGPT 一类对话助手接入第三方能力。",
       "tags": [
@@ -10573,7 +10604,7 @@
       "language": "Python",
       "name": "hindsightai/hindsight",
       "needsReview": false,
-      "stargazers": 76893,
+      "stargazers": 77093,
       "starredAt": "2026-12-04T12:03:04Z",
       "summary": "会学习的 Agent 记忆项目，为智能体保存并更新长期记忆。",
       "tags": [
@@ -10599,7 +10630,7 @@
       "language": "Rust",
       "name": "trycua/cua",
       "needsReview": false,
-      "stargazers": 37298,
+      "stargazers": 37390,
       "starredAt": "2026-12-02T04:49:29Z",
       "summary": "开源计算机使用方案，含跨系统沙箱、驱动和评测，用于训练桌面 Agent。",
       "tags": [
@@ -10639,7 +10670,7 @@
       "language": "TypeScript",
       "name": "WhiteTowerAI/ohmygame",
       "needsReview": false,
-      "stargazers": 6990,
+      "stargazers": 7022,
       "starredAt": "2026-12-02T01:03:36Z",
       "summary": "开源单人 AI 游戏工作室，一个应用里用画布和自备密钥做游戏。",
       "tags": [
@@ -10676,7 +10707,7 @@
       "language": "Go",
       "name": "google-gemini/gemini-api-cli",
       "needsReview": false,
-      "stargazers": 5940,
+      "stargazers": 5987,
       "starredAt": "2026-11-24T03:37:27Z",
       "summary": "调用 Gemini API 的实验性命令行工具。",
       "tags": [
@@ -10731,7 +10762,7 @@
       "language": "Rust",
       "name": "vercel-labs/agent-desktop",
       "needsReview": false,
-      "stargazers": 29686,
+      "stargazers": 29724,
       "starredAt": "2026-11-01T12:11:33Z",
       "summary": "供 AI Agent 使用的电脑桌面操作命令行工具。",
       "tags": [
@@ -10766,7 +10797,7 @@
       "language": "TypeScript",
       "name": "deepseek-ai/dsh-superagent-prototype",
       "needsReview": true,
-      "stargazers": 25845,
+      "stargazers": 25871,
       "starredAt": "2026-10-31T13:50:08Z",
       "summary": "探索更自主 Agent 系统的 DeepSeek 原型。",
       "tags": [
@@ -10830,7 +10861,7 @@
       "language": "TypeScript",
       "name": "modelcontextprotocol/ext-apps",
       "needsReview": false,
-      "stargazers": 3317,
+      "stargazers": 3319,
       "starredAt": "2026-10-08T12:47:47Z",
       "summary": "在 AI 聊天中嵌入界面的 MCP Apps 协议与 SDK。",
       "tags": [
@@ -10859,7 +10890,7 @@
       "language": "TypeScript",
       "name": "vercel/ai",
       "needsReview": false,
-      "stargazers": 28777,
+      "stargazers": 28793,
       "starredAt": "2026-09-18T01:28:18Z",
       "summary": "Vercel 的 TypeScript AI SDK，用来构建生成式应用和代理。",
       "tags": [
@@ -10896,7 +10927,7 @@
       "language": "TypeScript",
       "name": "firecrawl/firecrawl",
       "needsReview": false,
-      "stargazers": 225027,
+      "stargazers": 225513,
       "starredAt": "2026-08-22T03:30:27Z",
       "summary": "给 Agent 用的网页搜索、抓取与多数据源聚合接口。",
       "tags": [
@@ -10938,7 +10969,7 @@
       "language": "TypeScript",
       "name": "basketikun/infinite-canvas",
       "needsReview": true,
-      "stargazers": 11522,
+      "stargazers": 11559,
       "starredAt": "2026-08-14T05:39:03Z",
       "summary": "集生图、视频、提示词和多 Agent 于一体的无限画布创作台。",
       "tags": [
@@ -10964,7 +10995,7 @@
       "language": "TypeScript",
       "name": "cloudflare/cloudflare-os",
       "needsReview": false,
-      "stargazers": 12240,
+      "stargazers": 12244,
       "starredAt": "2026-08-07T14:39:18Z",
       "summary": "在 Cloudflare Workers 上写文档、做应用并运行 Agent 的工作台。",
       "tags": [
@@ -10985,7 +11016,7 @@
       "language": "TypeScript",
       "name": "TencentCloud/TencentDB-Agent-Memory",
       "needsReview": false,
-      "stargazers": 31727,
+      "stargazers": 31745,
       "starredAt": "2026-08-06T01:49:26Z",
       "summary": "把对话、文档和代码变成可共享记忆的团队级 Agent 记忆服务。",
       "tags": [
@@ -11016,7 +11047,7 @@
       "language": "TypeScript",
       "name": "vellum-ai/vellum-assistant",
       "needsReview": false,
-      "stargazers": 1551,
+      "stargazers": 1553,
       "starredAt": "2026-08-04T01:09:55Z",
       "summary": "记得你的偏好、能持续干活的 AI 助手，覆盖桌面端和聊天渠道。",
       "tags": [
@@ -11055,7 +11086,7 @@
       "language": "JavaScript",
       "name": "citrolabs/ego-lite",
       "needsReview": true,
-      "stargazers": 30185,
+      "stargazers": 30417,
       "starredAt": "2026-08-01T15:11:54Z",
       "summary": "给 Codex、Claude Code 等 Agent 做浏览器自动化的轻量浏览器。",
       "tags": [
@@ -11167,7 +11198,7 @@
       "language": "TypeScript",
       "name": "vercel-labs/open-agents",
       "needsReview": false,
-      "stargazers": 5952,
+      "stargazers": 5953,
       "starredAt": "2026-04-14T15:27:18Z",
       "summary": "用来构建云端 Agent 的开源模板。",
       "tags": [
@@ -11193,7 +11224,7 @@
       "language": "Python",
       "name": "yizhiyanhua-ai/fireworks-tech-graph",
       "needsReview": false,
-      "stargazers": 12260,
+      "stargazers": 12269,
       "starredAt": "2026-04-13T15:31:31Z",
       "summary": "用自然语言生成可投产的 SVG 和 PNG 技术图，支持 UML 与多种风格。",
       "tags": [
@@ -11222,7 +11253,7 @@
       "language": "Python",
       "name": "camel-ai/owl",
       "needsReview": false,
-      "stargazers": 20211,
+      "stargazers": 20212,
       "starredAt": "2026-04-09T15:56:50Z",
       "summary": "面向真实世界任务自动化的通用多智能体协作框架。",
       "tags": [
@@ -11249,7 +11280,7 @@
       "language": "Python",
       "name": "HKUDS/AgentPilot",
       "needsReview": true,
-      "stargazers": 8221,
+      "stargazers": 8223,
       "starredAt": "2026-03-26T01:05:51Z",
       "summary": "声称能让 Agent 跑得更好更快的 Python 项目，简介没有具体做法。",
       "tags": [
@@ -11269,7 +11300,7 @@
       "language": "Python",
       "name": "bytedance/deer-flow",
       "needsReview": true,
-      "stargazers": 87104,
+      "stargazers": 87465,
       "starredAt": "2026-03-25T16:25:21Z",
       "summary": "长程超级 Agent 框架，能做研究、写代码，并调度沙箱和子 Agent。",
       "tags": [
@@ -11309,7 +11340,7 @@
       "language": "TypeScript",
       "name": "epiral/bb-browser",
       "needsReview": true,
-      "stargazers": 6267,
+      "stargazers": 6266,
       "starredAt": "2026-03-20T15:29:52Z",
       "summary": "命令行加 MCP，让 AI Agent 带着本机登录态控制 Chrome。",
       "tags": [
@@ -11330,7 +11361,7 @@
       "language": "TypeScript",
       "name": "nanocoai/nanoclaw",
       "needsReview": true,
-      "stargazers": 31362,
+      "stargazers": 31371,
       "starredAt": "2026-03-13T02:49:38Z",
       "summary": "自托管常驻 AI 助手，在容器中运行编程 Agent，并通过聊天软件对话。",
       "tags": [
@@ -11361,7 +11392,7 @@
       "language": "TypeScript",
       "name": "alibaba/page-agent",
       "needsReview": false,
-      "stargazers": 29825,
+      "stargazers": 29832,
       "starredAt": "2026-03-13T02:20:58Z",
       "summary": "嵌入网页的 JavaScript GUI Agent，用自然语言操作页面。",
       "tags": [
@@ -11390,7 +11421,7 @@
       "language": "C#",
       "name": "AIDotNet/OpenDeepWiki",
       "needsReview": false,
-      "stargazers": 3715,
+      "stargazers": 3718,
       "starredAt": "2026-03-11T16:12:36Z",
       "summary": "开源 DeepWiki，提供 AI 知识管理与协作文档平台。",
       "tags": [
@@ -11415,7 +11446,7 @@
       "language": "TypeScript",
       "name": "abhigyanpatwari/GitNexus",
       "needsReview": true,
-      "stargazers": 49335,
+      "stargazers": 49340,
       "starredAt": "2026-03-08T10:00:02Z",
       "summary": "无需服务器、在本地运行的代码智能引擎。",
       "tags": [
@@ -11435,7 +11466,7 @@
       "language": "Shell",
       "name": "appsail/Gemini-in-Chrome",
       "needsReview": true,
-      "stargazers": 497,
+      "stargazers": 496,
       "starredAt": "2026-03-08T08:48:52Z",
       "summary": "让 Gemini 在 Chrome 中使用的项目，仓库没有简介。",
       "tags": [
@@ -11455,7 +11486,7 @@
       "language": "TypeScript",
       "name": "netease-youdao/LobsterAI",
       "needsReview": false,
-      "stargazers": 7041,
+      "stargazers": 7055,
       "starredAt": "2026-02-19T13:43:02Z",
       "summary": "能处理数据、文档、幻灯片、视频和检索，并可从手机下指令的桌面 AI 助手。",
       "tags": [
@@ -11491,7 +11522,7 @@
       "language": "TypeScript",
       "name": "vercel-labs/json-render",
       "needsReview": true,
-      "stargazers": 20238,
+      "stargazers": 20258,
       "starredAt": "2026-01-23T06:06:50Z",
       "summary": "把模型生成的 JSON 界面描述渲染成可交互 UI 的框架。",
       "tags": [
@@ -11511,7 +11542,7 @@
       "language": "Rust",
       "name": "vercel-labs/agent-browser",
       "needsReview": false,
-      "stargazers": 56989,
+      "stargazers": 57049,
       "starredAt": "2026-01-14T01:27:16Z",
       "summary": "供 AI Agent 控制浏览器完成自动化操作的命令行工具。",
       "tags": [
@@ -11532,7 +11563,7 @@
       "language": "Python",
       "name": "Anionex/banana-slides",
       "needsReview": false,
-      "stargazers": 16287,
+      "stargazers": 16293,
       "starredAt": "2025-12-18T07:54:54Z",
       "summary": "根据一句话、大纲或模板图生成可编辑幻灯片的 AI 应用。",
       "tags": [
@@ -11564,7 +11595,7 @@
       "language": "TypeScript",
       "name": "DayuanJiang/next-ai-draw-io",
       "needsReview": true,
-      "stargazers": 37751,
+      "stargazers": 37766,
       "starredAt": "2025-12-09T01:21:11Z",
       "summary": "通过和 AI 对话来绘制、编辑 draw.io 图表的应用。",
       "tags": [
@@ -11603,7 +11634,7 @@
       "language": "Python",
       "name": "BerriAI/litellm",
       "needsReview": false,
-      "stargazers": 66312,
+      "stargazers": 66374,
       "starredAt": "2025-12-07T05:18:59Z",
       "summary": "用统一接口调用多家大模型，并带计费与流量调度的 AI 网关。",
       "tags": [
@@ -11641,7 +11672,7 @@
       "language": "TypeScript",
       "name": "vercel/workflow",
       "needsReview": false,
-      "stargazers": 2591,
+      "stargazers": 2595,
       "starredAt": "2025-10-30T11:31:16Z",
       "summary": "用 TypeScript 构建持久、可观测应用和 AI Agent 的工作流 SDK。",
       "tags": [
@@ -11670,7 +11701,7 @@
       "language": "TypeScript",
       "name": "mastra-ai/mastra",
       "needsReview": false,
-      "stargazers": 30411,
+      "stargazers": 30422,
       "starredAt": "2025-10-24T09:15:30Z",
       "summary": "用来构建 AI 应用和 Agent 的 TypeScript 框架。",
       "tags": [
@@ -11705,7 +11736,7 @@
       "language": "TypeScript",
       "name": "ag-ui-protocol/ag-ui",
       "needsReview": false,
-      "stargazers": 24071,
+      "stargazers": 24106,
       "starredAt": "2025-10-21T13:05:56Z",
       "summary": "把 AI Agent 接进前端应用的人机交互协议。",
       "tags": [
@@ -11732,7 +11763,7 @@
       "language": "TypeScript",
       "name": "agno-agi/agent-ui",
       "needsReview": false,
-      "stargazers": 1895,
+      "stargazers": 1896,
       "starredAt": "2025-09-27T10:13:46Z",
       "summary": "基于 Next.js、可自托管的 AI Agent 聊天界面。",
       "tags": [
@@ -11759,7 +11790,7 @@
       "language": "TypeScript",
       "name": "CopilotKit/CopilotKit",
       "needsReview": false,
-      "stargazers": 39442,
+      "stargazers": 39462,
       "starredAt": "2025-09-26T01:58:19Z",
       "summary": "把 Agent 和生成式界面嵌入 React 等前端的开发库。",
       "tags": [
@@ -11802,7 +11833,7 @@
       "language": "TypeScript",
       "name": "vercel/chatbot",
       "needsReview": false,
-      "stargazers": 21130,
+      "stargazers": 21136,
       "starredAt": "2025-09-05T05:41:13Z",
       "summary": "Vercel 出品、基于 Next.js 可改造的全功能 AI 聊天机器人模板。",
       "tags": [
@@ -11831,7 +11862,7 @@
       "language": "TypeScript",
       "name": "web-infra-dev/midscene",
       "needsReview": false,
-      "stargazers": 16108,
+      "stargazers": 16120,
       "starredAt": "2025-08-24T12:01:48Z",
       "summary": "用自然语言做端到端测试的 GUI Agent，能像人一样操作网页和手机界面。",
       "tags": [
@@ -11857,7 +11888,7 @@
       "language": "TypeScript",
       "name": "sansan0/TrendRadar",
       "needsReview": false,
-      "stargazers": 64909,
+      "stargazers": 64956,
       "starredAt": "2025-08-10T13:17:00Z",
       "summary": "聚合多平台热点和 RSS 的 AI 舆情监控应用，可筛选新闻、生成简报并推送到常用渠道。",
       "tags": [
@@ -11900,7 +11931,7 @@
       "language": "Python",
       "name": "microsoft/autogen",
       "needsReview": false,
-      "stargazers": 62047,
+      "stargazers": 62041,
       "starredAt": "2025-07-16T14:37:51Z",
       "summary": "微软开源的智能体开发框架，用来构建可互相协作的 AI Agent。",
       "tags": [
@@ -11932,7 +11963,7 @@
       "language": "Go",
       "name": "infiniflow/ragflow",
       "needsReview": false,
-      "stargazers": 96259,
+      "stargazers": 96659,
       "starredAt": "2025-01-15T01:25:54Z",
       "summary": "面向智能体的检索增强生成引擎与上下文基础设施。",
       "tags": [
@@ -11970,7 +12001,7 @@
       "language": "Python",
       "name": "google/GNM",
       "needsReview": false,
-      "stargazers": 11034,
+      "stargazers": 11384,
       "starredAt": "2026-12-27T05:33:01Z",
       "summary": "Google 开源的参数化人体模型与感知栈，从 GNM Head 头部模型开始。",
       "tags": [
@@ -11997,7 +12028,7 @@
       "language": "Python",
       "name": "AlibabaResearch/cut-craft-bench",
       "needsReview": false,
-      "stargazers": 45,
+      "stargazers": 46,
       "starredAt": "2026-11-05T03:02:44Z",
       "summary": "评测多镜头音视频生成中专业剪辑手法执行能力的基准。",
       "tags": [
@@ -12018,7 +12049,7 @@
       "language": "Python",
       "name": "ACE-Music/ACE-Step-1.5",
       "needsReview": false,
-      "stargazers": 16870,
+      "stargazers": 16964,
       "starredAt": "2026-10-25T14:52:02Z",
       "summary": "可在 Mac、AMD、Intel 和 CUDA 上本地运行的音乐生成模型。",
       "tags": [
@@ -12063,7 +12094,7 @@
       "language": "Jupyter Notebook",
       "name": "facebookresearch/segment-anything",
       "needsReview": false,
-      "stargazers": 55333,
+      "stargazers": 55327,
       "starredAt": "2026-01-24T03:01:56Z",
       "summary": "提供推理代码与权重的 Segment Anything 图像分割模型。",
       "tags": [
@@ -12083,7 +12114,7 @@
       "language": "TypeScript",
       "name": "anomalyco/models.dev",
       "needsReview": false,
-      "stargazers": 8177,
+      "stargazers": 8194,
       "starredAt": "2025-11-09T02:52:51Z",
       "summary": "汇总各类 AI 模型信息的开源数据库。",
       "tags": [
@@ -12103,7 +12134,7 @@
       "language": "Swift",
       "name": "robbietilton/Editroom",
       "needsReview": true,
-      "stargazers": 3585,
+      "stargazers": 3637,
       "starredAt": "2026-11-28T01:03:47Z",
       "summary": "面向 Mac 的快速视频剪辑应用。",
       "tags": [
@@ -12124,7 +12155,7 @@
       "language": "Kotlin",
       "name": "pppscn/SmsForwarder",
       "needsReview": false,
-      "stargazers": 29864,
+      "stargazers": 29890,
       "starredAt": "2026-10-02T14:30:45Z",
       "summary": "把安卓短信、来电和通知按规则转发到其他渠道的应用。",
       "tags": [
@@ -12185,7 +12216,7 @@
       "language": "Rust",
       "name": "wm94i/Work-Review",
       "needsReview": false,
-      "stargazers": 1876,
+      "stargazers": 1877,
       "starredAt": "2026-03-29T14:18:34Z",
       "summary": "自动记录每天用过的应用、访问的网站和各应用停留时长。",
       "tags": [
@@ -12216,7 +12247,7 @@
       "language": "C#",
       "name": "2dust/v2rayN",
       "needsReview": false,
-      "stargazers": 123961,
+      "stargazers": 124061,
       "starredAt": "2026-03-14T09:10:52Z",
       "summary": "支持 Xray 和 sing-box 的跨平台代理图形客户端。",
       "tags": [
@@ -12300,7 +12331,7 @@
       "language": "Swift",
       "name": "tddworks/ClaudeBar",
       "needsReview": false,
-      "stargazers": 1631,
+      "stargazers": 1630,
       "starredAt": "2026-02-26T07:36:21Z",
       "summary": "在 macOS 菜单栏查看 Claude、Codex、Gemini 等编程助手的用量配额。",
       "tags": [
@@ -12330,7 +12361,7 @@
       "language": "Swift",
       "name": "steipete/CodexBar",
       "needsReview": false,
-      "stargazers": 23953,
+      "stargazers": 23976,
       "starredAt": "2026-02-24T10:24:26Z",
       "summary": "无需登录即可查看 OpenAI Codex 和 Claude Code 用量的应用。",
       "tags": [
@@ -12357,7 +12388,7 @@
       "language": "C#",
       "name": "Tichau/FileConverter",
       "needsReview": false,
-      "stargazers": 16023,
+      "stargazers": 16028,
       "starredAt": "2025-10-30T15:36:21Z",
       "summary": "在 Windows 资源管理器右键里转换和压缩文件的工具。",
       "tags": [
@@ -12403,7 +12434,7 @@
       "language": "Rust",
       "name": "eythaann/Seelen-UI",
       "needsReview": false,
-      "stargazers": 19271,
+      "stargazers": 19323,
       "starredAt": "2025-09-19T01:29:16Z",
       "summary": "面向 Windows 10 与 11、可完全自定义的桌面环境。",
       "tags": [
@@ -12469,7 +12500,7 @@
       "language": "C#",
       "name": "TGSAN/CMWTAT_Digital_Edition",
       "needsReview": false,
-      "stargazers": 19896,
+      "stargazers": 19903,
       "starredAt": "2025-04-23T12:11:29Z",
       "summary": "开源的 Windows 10 和 11 数字许可证激活工具。",
       "tags": [
@@ -12519,7 +12550,7 @@
       "language": "JavaScript",
       "name": "louislam/uptime-kuma",
       "needsReview": false,
-      "stargazers": 96025,
+      "stargazers": 96068,
       "starredAt": "2025-03-13T11:37:14Z",
       "summary": "界面美观的自托管服务可用性监控应用。",
       "tags": [
@@ -12618,7 +12649,7 @@
       "language": "Go",
       "name": "ayangweb/EcoPaste",
       "needsReview": false,
-      "stargazers": 7819,
+      "stargazers": 7828,
       "starredAt": "2025-02-13T01:51:05Z",
       "summary": "基于 Tauri 的跨平台剪贴板管理应用，支持 macOS、Windows 和 Linux。",
       "tags": [
@@ -12676,7 +12707,7 @@
       "language": "Rust",
       "name": "clash-verge-rev/clash-verge-rev",
       "needsReview": false,
-      "stargazers": 168356,
+      "stargazers": 168732,
       "starredAt": "2024-08-22T03:50:59Z",
       "summary": "基于 Tauri 的跨平台 Clash 代理图形客户端。",
       "tags": [
@@ -12706,7 +12737,7 @@
       "language": "Kotlin",
       "name": "gkd-kit/gkd",
       "needsReview": true,
-      "stargazers": 46959,
+      "stargazers": 46998,
       "starredAt": "2024-01-16T06:15:37Z",
       "summary": "基于无障碍和订阅规则的安卓自动点击应用。",
       "tags": [
@@ -12730,6 +12761,22 @@
         "webassembly"
       ],
       "url": "https://github.com/gkd-kit/gkd"
+    },
+    {
+      "addedAt": "2026-12-30T00:17:14.889Z",
+      "author": "vineerpasam",
+      "category": "AI 工程方法与观点",
+      "needsReview": false,
+      "postedAt": "2026-12-27T12:04:05.745Z",
+      "summary": "汇总与 AI Agent 协作时常用的工程词汇，涵盖左移、隐式不变量、确定性检查和形式化验证等。",
+      "tags": [
+        "合集",
+        "提示词",
+        "AI Agent",
+        "形式化验证",
+        "测试"
+      ],
+      "url": "https://x.com/vineerpasam/status/2137157569718468858"
     },
     {
       "addedAt": "2026-12-27T00:17:15.920Z",
@@ -13143,7 +13190,7 @@
       "language": "Python",
       "name": "bojieli/ai-agent-book",
       "needsReview": false,
-      "stargazers": 62443,
+      "stargazers": 62511,
       "starredAt": "2026-08-07T14:40:41Z",
       "summary": "系统讲解 AI Agent 设计原理与工程实践的开源书和示例代码。",
       "tags": [
@@ -13178,7 +13225,7 @@
       "language": "Jupyter Notebook",
       "name": "evoiz/Agentic-Design-Patterns",
       "needsReview": true,
-      "stargazers": 4291,
+      "stargazers": 4294,
       "starredAt": "2026-05-28T06:00:17Z",
       "summary": "用 Jupyter 笔记本讲解智能体设计模式的教程资料。",
       "tags": [
@@ -13199,7 +13246,7 @@
       "language": "HTML",
       "name": "shanraisshan/claude-code-best-practice",
       "needsReview": false,
-      "stargazers": 76702,
+      "stargazers": 76923,
       "starredAt": "2026-04-13T15:43:10Z",
       "summary": "从 vibe coding 走向 agentic engineering 的 Claude Code 实践指南。",
       "tags": [
@@ -13241,7 +13288,7 @@
       "language": "JavaScript",
       "name": "andrewyng/context-hub",
       "needsReview": true,
-      "stargazers": 14006,
+      "stargazers": 14005,
       "starredAt": "2026-03-21T08:26:05Z",
       "summary": "context-hub 仓库，简介为空，从名称看与上下文工程有关。",
       "tags": [
@@ -13260,7 +13307,7 @@
       "language": "Python",
       "name": "shareAI-lab/claw0",
       "needsReview": true,
-      "stargazers": 3474,
+      "stargazers": 3475,
       "starredAt": "2026-03-20T16:06:38Z",
       "summary": "从零讲解如何搭建 OpenClaw 风格 AI Agent 的分步教程。",
       "tags": [
@@ -13280,7 +13327,7 @@
       "language": "Java",
       "name": "microwind/design-patterns",
       "needsReview": false,
-      "stargazers": 322,
+      "stargazers": 323,
       "starredAt": "2026-03-20T01:37:00Z",
       "summary": "用多种语言实现设计模式与架构原则，服务 AI 时代的架构决策。",
       "tags": [
@@ -13322,7 +13369,7 @@
       "language": "TypeScript",
       "name": "Fission-AI/OpenSpec",
       "needsReview": false,
-      "stargazers": 78001,
+      "stargazers": 78071,
       "starredAt": "2026-03-10T16:54:51Z",
       "summary": "面向 AI 编程助手的规格驱动开发工具。",
       "tags": [
@@ -13353,7 +13400,7 @@
       "language": "Python",
       "name": "zebbern/claude-code-guide",
       "needsReview": true,
-      "stargazers": 4766,
+      "stargazers": 4767,
       "starredAt": "2025-08-17T12:33:35Z",
       "summary": "面向初学者到高阶用户的 Claude Code 指南，涵盖安装、命令、工作流、Agent 与技能技巧。",
       "tags": [
@@ -13396,7 +13443,7 @@
       "language": "Python",
       "name": "bmad-code-org/BMAD-METHOD",
       "needsReview": true,
-      "stargazers": 57484,
+      "stargazers": 57512,
       "starredAt": "2025-08-10T13:43:01Z",
       "summary": "一套敏捷 AI 驱动开发方法，强调上下文工程和规格驱动，并配套可安装的智能体工作流。",
       "tags": [
@@ -13423,7 +13470,7 @@
       "language": "Jupyter Notebook",
       "name": "anthropics/prompt-eng-interactive-tutorial",
       "needsReview": false,
-      "stargazers": 41037,
+      "stargazers": 41054,
       "starredAt": "2025-07-21T14:07:29Z",
       "summary": "Anthropic 的交互式提示词工程教程，用笔记本带你练习写提示。",
       "tags": [
@@ -13443,7 +13490,7 @@
       "language": "Python",
       "name": "coleam00/context-engineering-intro",
       "needsReview": false,
-      "stargazers": 13946,
+      "stargazers": 13945,
       "starredAt": "2025-07-16T14:28:25Z",
       "summary": "讲解上下文工程的入门教程，说明怎样让 Claude Code 等编程助手稳定完成任务。",
       "tags": [
@@ -13514,7 +13561,7 @@
       "language": "JavaScript",
       "name": "OpenRootdev/toolindex",
       "needsReview": false,
-      "stargazers": 145,
+      "stargazers": 160,
       "starredAt": "2026-12-20T10:04:28Z",
       "summary": "免费工具目录，收录应用、技能、MCP 服务器和 CLI，每条都链到源码。",
       "tags": [
@@ -13548,7 +13595,7 @@
       "language": "Python",
       "name": "hashgraph-online/awesome-ai-plugins",
       "needsReview": false,
-      "stargazers": 1368,
+      "stargazers": 1376,
       "starredAt": "2026-12-20T10:02:01Z",
       "summary": "精选 Claude Code、Codex、Gemini 等 AI 助手插件与技能的 awesome 列表。",
       "tags": [
@@ -13636,7 +13683,7 @@
       "language": null,
       "name": "jixserver/free-for-dev",
       "needsReview": false,
-      "stargazers": 5724,
+      "stargazers": 5725,
       "starredAt": "2026-10-03T03:02:19Z",
       "summary": "收集有免费额度的 SaaS、PaaS 和 IaaS 服务清单。",
       "tags": [
@@ -13657,7 +13704,7 @@
       "language": "HTML",
       "name": "eternity4719/HowToLiveBetter",
       "needsReview": false,
-      "stargazers": 80330,
+      "stargazers": 80412,
       "starredAt": "2026-09-30T12:54:31Z",
       "summary": "按成本、收益和证据等级整理的人生指南，覆盖健康、理财、法律、社保和育儿。",
       "tags": [
@@ -13679,7 +13726,7 @@
       "language": "JavaScript",
       "name": "lgwebdream/FE-Interview",
       "needsReview": false,
-      "stargazers": 7196,
+      "stargazers": 7198,
       "starredAt": "2025-12-25T14:59:36Z",
       "summary": "收录大量前端面试真题与题解的刷题合集。",
       "tags": [
@@ -13735,7 +13782,7 @@
       "language": "JavaScript",
       "name": "qdleader/qdleader",
       "needsReview": false,
-      "stargazers": 1503,
+      "stargazers": 1504,
       "starredAt": "2025-11-15T15:02:50Z",
       "summary": "持续更新的前端面试知识点、题库和周刊合集。",
       "tags": [
@@ -13755,7 +13802,7 @@
       "language": "TypeScript",
       "name": "birobirobiro/awesome-shadcn-ui",
       "needsReview": false,
-      "stargazers": 21003,
+      "stargazers": 21011,
       "starredAt": "2025-10-25T16:17:45Z",
       "summary": "一份精选的 shadcn/ui 相关资源清单。",
       "tags": [
@@ -13785,7 +13832,7 @@
       "language": "Python",
       "name": "hesreallyhim/awesome-claude-code",
       "needsReview": false,
-      "stargazers": 60986,
+      "stargazers": 61052,
       "starredAt": "2025-09-30T07:32:24Z",
       "summary": "精选 Claude Code 技能、插件、Agent 与配套工具的资源合集。",
       "tags": [
@@ -13826,7 +13873,7 @@
       "language": "JavaScript",
       "name": "ChanceYu/front-end-rss",
       "needsReview": true,
-      "stargazers": 2901,
+      "stargazers": 2902,
       "starredAt": "2025-09-22T15:25:33Z",
       "summary": "订阅 RSS 并自动分类最新前端技术文章的合集。",
       "tags": [
@@ -13860,7 +13907,7 @@
       "language": null,
       "name": "ruanyf/weekly",
       "needsReview": false,
-      "stargazers": 111640,
+      "stargazers": 111744,
       "starredAt": "2025-09-13T11:18:15Z",
       "summary": "阮一峰维护的科技爱好者周刊，每周五发布科技文章与链接。",
       "tags": [
@@ -13904,7 +13951,7 @@
       "language": "Swift",
       "name": "jaywcjlove/awesome-mac",
       "needsReview": false,
-      "stargazers": 121984,
+      "stargazers": 122050,
       "starredAt": "2025-03-03T05:43:09Z",
       "summary": "按类别整理的优质 macOS 软件清单。",
       "tags": [
@@ -13945,7 +13992,7 @@
       "language": null,
       "name": "sindresorhus/awesome",
       "needsReview": false,
-      "stargazers": 560176,
+      "stargazers": 560831,
       "starredAt": "2025-03-03T05:42:51Z",
       "summary": "汇集各主题 Awesome 清单的总目录。",
       "tags": [
@@ -13971,7 +14018,7 @@
       "language": null,
       "name": "GitHubDaily/GitHubDaily",
       "needsReview": false,
-      "stargazers": 48807,
+      "stargazers": 48814,
       "starredAt": "2025-02-18T16:16:19Z",
       "summary": "持续收录 GitHub 上优质开源项目、教程与开发者资讯的合集。",
       "tags": [
@@ -14028,7 +14075,7 @@
       "language": "Rust",
       "name": "anthropics/rattle",
       "needsReview": true,
-      "stargazers": 34115,
+      "stargazers": 34357,
       "starredAt": "2026-12-19T11:42:01Z",
       "summary": "Anthropic 开源的 Rust 仓库，未提供说明，用途待确认。",
       "tags": [
@@ -14062,7 +14109,7 @@
       "language": "Python",
       "name": "gaoypeng/3dcodeverse",
       "needsReview": true,
-      "stargazers": 450,
+      "stargazers": 451,
       "starredAt": "2026-11-02T05:38:30Z",
       "summary": "3DCodeVerse 的官方代码库，仓库说明未写明具体用途。",
       "tags": [
@@ -14082,7 +14129,7 @@
       "language": "Python",
       "name": "google-research/harness2",
       "needsReview": true,
-      "stargazers": 33916,
+      "stargazers": 34003,
       "starredAt": "2026-10-28T01:42:58Z",
       "summary": "Google Research 的 harness2 代码库，暂无简介。",
       "tags": [

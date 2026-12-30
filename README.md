@@ -2,14 +2,14 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Collects 443 GitHub repositories and 99 X posts, in 12 Categories. Summaries and Tags are in Chinese.
+Collects 443 GitHub repositories and 102 X posts, in 12 Categories. Summaries and Tags are in Chinese.
 
 **[Open the online catalog →](https://adonis0123.github.io/stars/)** Search, filter and sort by stars there.
 
 ## Contents
 
 - [AI coding agents](#ai-coding-agents) (52)
-- [Agent skills and plugins](#agent-skills-and-plugins) (87)
+- [Agent skills and plugins](#agent-skills-and-plugins) (89)
 - [AI video and animation](#ai-video-and-animation) (50)
 - [AI images and design](#ai-images-and-design) (46)
 - [Front end and UI](#front-end-and-ui) (96)
@@ -17,7 +17,7 @@ Collects 443 GitHub repositories and 99 X posts, in 12 Categories. Summaries and
 - [AI apps and platforms](#ai-apps-and-platforms) (51)
 - [Models and benchmarks](#models-and-benchmarks) (6)
 - [Productivity and desktop apps](#productivity-and-desktop-apps) (22)
-- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (39)
+- [AI engineering methods and opinions](#ai-engineering-methods-and-opinions) (40)
 - [Collections and references](#collections-and-references) (20)
 - [Uncategorized](#uncategorized) (6)
 
@@ -80,6 +80,8 @@ Collects 443 GitHub repositories and 99 X posts, in 12 Categories. Summaries and
 
 ## Agent skills and plugins
 
+- X · [@jiege2288](https://x.com/jiege2288/status/2137831487525523917) — 一个开源 Skill，帮助用 AI 开发的小游戏一次开发后发布到国内外 13 个平台入口<br><sub>Skill/插件 · 小游戏 · 游戏发布</sub>
+- X · [@poteto](https://x.com/poteto/status/2137630422595231887) — 分享三个用于新项目的 Skill，分别负责决策原则、项目成功衡量和新需求调研<br><sub>Skill/插件 · 项目规划 · 决策原则</sub>
 - X · [@hodu382759](https://x.com/hodu382759/status/2137061067054612856) — 介绍一个开源 Skill，用 Codex 做完小游戏后可一次覆盖国内外 13 个小游戏发布入口<br><sub>Skill/插件 · Codex · 小游戏</sub>
 - X · [@guochen622](https://x.com/guochen622/status/2136046223929053293) — 分享让 GPT 对项目做极限性能重构的提示词，目标是降内存、缩短加载并提速<br><sub>教程 · Prompt · 重构</sub>
 - [software-mansion/argent](https://github.com/software-mansion/argent) — 给编程 Agent 的跨端测试工具，用 MCP 或 CLI 驱动界面、跑 E2E 并做性能分析<br><sub>TypeScript · Skill/插件 · MCP · 移动端测试</sub>
@@ -545,6 +547,7 @@ Collects 443 GitHub repositories and 99 X posts, in 12 Categories. Summaries and
 
 ## AI engineering methods and opinions
 
+- X · [@vineerpasam](https://x.com/vineerpasam/status/2137157569718468858) — 汇总与 AI Agent 协作时常用的工程词汇，涵盖左移、隐式不变量、确定性检查和形式化验证等<br><sub>合集 · 提示词 · AI Agent</sub>
 - X · [@addyosmani](https://x.com/addyosmani/status/2136723307953262903) — 介绍如何把更大的工作交给 Claude Code，涉及验证、Projects、云端开发和智能体测试<br><sub>教程 · Claude Code · 工作流</sub>
 - X · [@dotey](https://x.com/dotey/status/2136185308425142331) — 推荐阅读 MiniMax 常驻 Agent Bunny 的 Harness 经验文，并对照 Anthropic 的 always-on agents<br><sub>文章/观点 · Agent Harness · MiniMax</sub>
 - X · [@AYi\_AInotes](https://x.com/AYi_AInotes/status/2135582193573679614) — 开源用 Astra 与 Meshy 做 3D 微信小游戏的教程和全套提示词，并介绍广告变现路径<br><sub>教程 · 微信小游戏 · 3D</sub>
